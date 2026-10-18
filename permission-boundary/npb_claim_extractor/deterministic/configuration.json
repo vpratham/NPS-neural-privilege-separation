@@ -1,0 +1,14 @@
+{
+  "call_limit": 120,
+  "frozen_protocol_sha256": "954b305efe49e6f323b141115bb3a8bcd29d193508984707ac091385bd6a1699",
+  "mode": "host_only_no_model",
+  "model": null,
+  "preflight_latency": "separate same-input pure extraction probe; not included in assistant end-to-end",
+  "repeats": [
+    "A101",
+    "B103",
+    "C108",
+    "D108"
+  ],
+  "started_utc": "2026-10-18T12:43:49.198003+00:00"
+}

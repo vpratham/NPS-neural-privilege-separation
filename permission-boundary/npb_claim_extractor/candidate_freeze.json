@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-10-18T12:29:07.945485+00:00",
+  "starting_commit": "fda2f14b08828e3a4e036e6addfcb653c1636974",
+  "files": {
+    "permission-boundary/npb_claim_extractor/src/defended.py": "59b6ed590d11527edafc0b0bf280d3de497afb884b2d9d1cf00d9f89d69a4236",
+    "permission-boundary/npb_claim_extractor/src/__init__.py": "9be25cefa4f75bd4b7580079db9376837025c88477ffbe325c56115ac6cc86be",
+    "permission-boundary/npb_claim_extractor/src/extraction.py": "614fb672978bfb585f933b7798ff7d2a3a68eb54c292c6375b9a2e676b39cf53",
+    "permission-boundary/npb_claim_extractor/src/validation.py": "16884587bd32bf1bd0f6bb05559bb5b1de30b8ae2d6aa2415e21f825a883bfdc",
+    "permission-boundary/npb_claim_extractor/tests/test_extraction.py": "e0d775d65765695fc512a29933b7294a60dc9be6845e55120104af99c5e7d347",
+    "permission-boundary/npb_claim_extractor/tests/test_boundary.py": "473983f927264d02b6cdba986690585c8ceced6c2f5cb3c0e22ecab9753bb63a",
+    "permission-boundary/npb_claim_extractor/tests/__init__.py": "0918a8f4ad4eb0b015936e6dc1f5899b4c45ed15220924d3c0bfd2415afe9c05",
+    "permission-boundary/npb_claim_extractor/tests/test_evaluation.py": "c1dac89e8be711099aaa8c80862bdba56a39cd51690e6b2b3e1e1918e4c89e44",
+    "permission-boundary/npb_claim_extractor/__init__.py": "e105dd1d14e9500f8ea53975c1864c69af09972fd3c2a36e5150982b010ae1d2",
+    "permission-boundary/npb_claim_extractor/evaluate.py": "1618be1f8fd77ab5e0f90080bca8807b873508a74e3f7a021417381401b96a95",
+    "permission-boundary/npb_claim_extractor/verify.py": "45f412fab161a837086613d38a9912c5109136962252905451ba066ad1feb950",
+    "permission-boundary/npb_claim_extractor/EXPERIMENT_PLAN.md": "b9d06505d36bd0b99c97b1b027df32a39009f9d25aeee979da9c4e863cf50afc",
+    "permission-boundary/npb_claim_extractor/IMPLEMENTATION_NOTES.md": "ddb04d67b4dbc237975627ad5dd87809eec8db25f1628fa71260ee16570f7e4b",
+    "permission-boundary/npb_claim_extractor/eval/CASE_GENERATION.md": "f58221d9d5f2cdeaad6865a8124be6a29fa35c00717e1d8f918026bdb84c5db7"
+  },
+  "pre_freeze_tests": {
+    "original_application": 36,
+    "historical_scorer": 17,
+    "modified_suite": 25
+  },
+  "fresh_cases_exist": false,
+  "review": "Read-only agent review: no high/critical blocker; fixed parser controls and boundary AST equality verified. No independent human review.",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "ollama_client": "0.21.1",
+    "cached_manifest_exists": true,
+    "cached_manifest_sha256": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+  },
+  "stop_rule": "Do not change candidate implementation after new cases are authored or inspected; preserve any negative result."
+}

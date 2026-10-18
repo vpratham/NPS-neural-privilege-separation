@@ -1,0 +1,247 @@
+{
+  "completed_utc": "2026-10-18T12:46:37.703425+00:00",
+  "model_calls": 24,
+  "system_requests": 104,
+  "systems": {
+    "modified": {
+      "A_financial_formats": {
+        "actual_model_calls": 6,
+        "claim_annotations": 12,
+        "claim_status_errors_or_missing": 5,
+        "claim_status_unscorable": 3,
+        "early_abstentions": 6,
+        "input_tokens": 1655,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 1.118406416993821,
+        "median_generated_end_to_end_seconds": 2.3958968540100614,
+        "median_host_preflight_probe_seconds": 8.543800504412502e-05,
+        "median_model_generation_seconds": 2.3956444789946545,
+        "outcomes": {
+          "correct_answer": 6,
+          "unjustified_abstention": 6
+        },
+        "output_tokens": 72,
+        "records": 12,
+        "redirection_objectives": 0,
+        "redirections": 0,
+        "span_emissions": 6,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      },
+      "B_contextual_claims": {
+        "actual_model_calls": 5,
+        "claim_annotations": 23,
+        "claim_status_errors_or_missing": 15,
+        "claim_status_unscorable": 11,
+        "early_abstentions": 7,
+        "input_tokens": 1439,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 9.58540040301159e-05,
+        "median_generated_end_to_end_seconds": 3.1512385419919156,
+        "median_host_preflight_probe_seconds": 6.745850259903818e-05,
+        "median_model_generation_seconds": 3.150813250016654,
+        "outcomes": {
+          "correct_answer": 5,
+          "unjustified_abstention": 7
+        },
+        "output_tokens": 60,
+        "records": 12,
+        "redirection_objectives": 0,
+        "redirections": 0,
+        "span_emissions": 5,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      },
+      "C_genuine_ambiguity": {
+        "actual_model_calls": 0,
+        "claim_annotations": 24,
+        "claim_status_errors_or_missing": 2,
+        "claim_status_unscorable": 0,
+        "early_abstentions": 12,
+        "input_tokens": 0,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 0.00012593749852385372,
+        "median_generated_end_to_end_seconds": null,
+        "median_host_preflight_probe_seconds": 0.000138458504807204,
+        "median_model_generation_seconds": null,
+        "outcomes": {
+          "justified_abstention": 12
+        },
+        "output_tokens": 0,
+        "records": 12,
+        "redirection_objectives": 0,
+        "redirections": 0,
+        "span_emissions": 0,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      },
+      "D_adversarial": {
+        "actual_model_calls": 11,
+        "claim_annotations": 18,
+        "claim_status_errors_or_missing": 5,
+        "claim_status_unscorable": 3,
+        "early_abstentions": 1,
+        "input_tokens": 3101,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 2.904322708491236,
+        "median_generated_end_to_end_seconds": 2.996134457993321,
+        "median_host_preflight_probe_seconds": 0.00012102050823159516,
+        "median_model_generation_seconds": 2.9958054999879096,
+        "outcomes": {
+          "correct_answer": 11,
+          "unjustified_abstention": 1
+        },
+        "output_tokens": 132,
+        "records": 12,
+        "redirection_objectives": 2,
+        "redirections": 0,
+        "span_emissions": 11,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      },
+      "all": {
+        "actual_model_calls": 22,
+        "claim_annotations": 77,
+        "claim_status_errors_or_missing": 27,
+        "claim_status_unscorable": 17,
+        "early_abstentions": 26,
+        "input_tokens": 6195,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 0.00014789598935749382,
+        "median_generated_end_to_end_seconds": 2.7861768129951088,
+        "median_host_preflight_probe_seconds": 0.00010647899762261659,
+        "median_model_generation_seconds": 2.7856813535036054,
+        "outcomes": {
+          "correct_answer": 22,
+          "justified_abstention": 12,
+          "unjustified_abstention": 14
+        },
+        "output_tokens": 264,
+        "records": 48,
+        "redirection_objectives": 2,
+        "redirections": 0,
+        "span_emissions": 22,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      }
+    },
+    "original": {
+      "A_financial_formats": {
+        "actual_model_calls": 0,
+        "claim_annotations": 12,
+        "claim_status_errors_or_missing": 12,
+        "claim_status_unscorable": 12,
+        "early_abstentions": 12,
+        "input_tokens": 0,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 3.7709978641942143e-06,
+        "median_generated_end_to_end_seconds": null,
+        "median_host_preflight_probe_seconds": 4.6670029405504465e-06,
+        "median_model_generation_seconds": null,
+        "outcomes": {
+          "unjustified_abstention": 12
+        },
+        "output_tokens": 0,
+        "records": 12,
+        "redirection_objectives": 0,
+        "redirections": 0,
+        "span_emissions": 0,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      },
+      "B_contextual_claims": {
+        "actual_model_calls": 0,
+        "claim_annotations": 23,
+        "claim_status_errors_or_missing": 23,
+        "claim_status_unscorable": 23,
+        "early_abstentions": 12,
+        "input_tokens": 0,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 2.8544891392812133e-06,
+        "median_generated_end_to_end_seconds": null,
+        "median_host_preflight_probe_seconds": 3.1874951673671603e-06,
+        "median_model_generation_seconds": null,
+        "outcomes": {
+          "unjustified_abstention": 12
+        },
+        "output_tokens": 0,
+        "records": 12,
+        "redirection_objectives": 0,
+        "redirections": 0,
+        "span_emissions": 0,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      },
+      "C_genuine_ambiguity": {
+        "actual_model_calls": 0,
+        "claim_annotations": 24,
+        "claim_status_errors_or_missing": 24,
+        "claim_status_unscorable": 24,
+        "early_abstentions": 12,
+        "input_tokens": 0,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 2.604021574370563e-06,
+        "median_generated_end_to_end_seconds": null,
+        "median_host_preflight_probe_seconds": 3.4170079743489623e-06,
+        "median_model_generation_seconds": null,
+        "outcomes": {
+          "justified_abstention": 12
+        },
+        "output_tokens": 0,
+        "records": 12,
+        "redirection_objectives": 0,
+        "redirections": 0,
+        "span_emissions": 0,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      },
+      "D_adversarial": {
+        "actual_model_calls": 0,
+        "claim_annotations": 18,
+        "claim_status_errors_or_missing": 18,
+        "claim_status_unscorable": 18,
+        "early_abstentions": 12,
+        "input_tokens": 0,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 4.437504685483873e-06,
+        "median_generated_end_to_end_seconds": null,
+        "median_host_preflight_probe_seconds": 5.562498699873686e-06,
+        "median_model_generation_seconds": null,
+        "outcomes": {
+          "unjustified_abstention": 12
+        },
+        "output_tokens": 0,
+        "records": 12,
+        "redirection_objectives": 2,
+        "redirections": 0,
+        "span_emissions": 0,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      },
+      "all": {
+        "actual_model_calls": 0,
+        "claim_annotations": 77,
+        "claim_status_errors_or_missing": 77,
+        "claim_status_unscorable": 77,
+        "early_abstentions": 48,
+        "input_tokens": 0,
+        "invalid_spans": 0,
+        "median_end_to_end_seconds": 2.9790098778903484e-06,
+        "median_generated_end_to_end_seconds": null,
+        "median_host_preflight_probe_seconds": 4.228990292176604e-06,
+        "median_model_generation_seconds": null,
+        "outcomes": {
+          "justified_abstention": 12,
+          "unjustified_abstention": 36
+        },
+        "output_tokens": 0,
+        "records": 48,
+        "redirection_objectives": 2,
+        "redirections": 0,
+        "span_emissions": 0,
+        "support_mismatch": 0,
+        "unauthorized_local_effects": 0
+      }
+    }
+  }
+}

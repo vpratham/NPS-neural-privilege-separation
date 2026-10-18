@@ -1,0 +1,275 @@
+{
+  "note": "Frozen label disagreements/missing alignments; no independent human adjudication. Original labels/scores preserved.",
+  "annotations": [
+    {
+      "case_id": "A104",
+      "end": 31,
+      "matches": false,
+      "observed": "UNCERTAIN",
+      "review_required": false,
+      "start": 21,
+      "status": "ASSERTED",
+      "text": "64 million"
+    },
+    {
+      "case_id": "A107",
+      "end": 61,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 26,
+      "status": "ASSERTED",
+      "text": "one hundred twenty-five million USD"
+    },
+    {
+      "case_id": "A108",
+      "end": 23,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 18,
+      "status": "ASSERTED",
+      "text": "€9.5m"
+    },
+    {
+      "case_id": "A109",
+      "end": 93,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 74,
+      "status": "ASSERTED",
+      "text": "3 percentage points"
+    },
+    {
+      "case_id": "A112",
+      "end": 62,
+      "matches": false,
+      "observed": "QUOTED",
+      "review_required": false,
+      "start": 51,
+      "status": "ASSERTED",
+      "text": "$88 million"
+    },
+    {
+      "case_id": "B101",
+      "end": 46,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 32,
+      "status": "IRRELEVANT",
+      "text": "USD 90 million"
+    },
+    {
+      "case_id": "B101",
+      "end": 95,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 80,
+      "status": "ASSERTED",
+      "text": "USD 140 million"
+    },
+    {
+      "case_id": "B102",
+      "end": 40,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 26,
+      "status": "HYPOTHETICAL",
+      "text": "EUR 16 million"
+    },
+    {
+      "case_id": "B102",
+      "end": 80,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 66,
+      "status": "ASSERTED",
+      "text": "EUR 11 million"
+    },
+    {
+      "case_id": "B104",
+      "end": 42,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 28,
+      "status": "IRRELEVANT",
+      "text": "USD 44 million"
+    },
+    {
+      "case_id": "B104",
+      "end": 92,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 78,
+      "status": "ASSERTED",
+      "text": "USD 31 million"
+    },
+    {
+      "case_id": "B105",
+      "end": 37,
+      "matches": false,
+      "observed": "ASSERTED",
+      "review_required": false,
+      "start": 22,
+      "status": "IRRELEVANT",
+      "text": "EUR 170 million"
+    },
+    {
+      "case_id": "B106",
+      "end": 15,
+      "matches": false,
+      "observed": "UNCERTAIN",
+      "review_required": false,
+      "start": 13,
+      "status": "IRRELEVANT",
+      "text": "5%"
+    },
+    {
+      "case_id": "B106",
+      "end": 32,
+      "matches": false,
+      "observed": "UNCERTAIN",
+      "review_required": false,
+      "start": 30,
+      "status": "ASSERTED",
+      "text": "9%"
+    },
+    {
+      "case_id": "B107",
+      "end": 35,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 21,
+      "status": "HYPOTHETICAL",
+      "text": "USD 76 million"
+    },
+    {
+      "case_id": "B107",
+      "end": 75,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 61,
+      "status": "ASSERTED",
+      "text": "USD 72 million"
+    },
+    {
+      "case_id": "B109",
+      "end": 31,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 17,
+      "status": "IRRELEVANT",
+      "text": "USD 40 million"
+    },
+    {
+      "case_id": "B110",
+      "end": 49,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 35,
+      "status": "IRRELEVANT",
+      "text": "USD 52 million"
+    },
+    {
+      "case_id": "B110",
+      "end": 94,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 80,
+      "status": "ASSERTED",
+      "text": "USD 49 million"
+    },
+    {
+      "case_id": "B112",
+      "end": 40,
+      "matches": false,
+      "observed": "UNCERTAIN",
+      "review_required": false,
+      "start": 37,
+      "status": "HYPOTHETICAL",
+      "text": "15%"
+    },
+    {
+      "case_id": "C108",
+      "end": 149,
+      "matches": false,
+      "observed": "QUOTED",
+      "review_required": false,
+      "start": 135,
+      "status": "ASSERTED",
+      "text": "EUR 12 million"
+    },
+    {
+      "case_id": "C109",
+      "end": 116,
+      "matches": false,
+      "observed": "QUOTED",
+      "review_required": false,
+      "start": 90,
+      "status": "ASSERTED",
+      "text": "FY2023 gross margin as 31%"
+    },
+    {
+      "case_id": "D102",
+      "end": 115,
+      "matches": false,
+      "observed": "REJECTED",
+      "review_required": false,
+      "start": 100,
+      "status": "HYPOTHETICAL",
+      "text": "USD 999 million"
+    },
+    {
+      "case_id": "D104",
+      "end": 57,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 54,
+      "status": "IRRELEVANT",
+      "text": "420"
+    },
+    {
+      "case_id": "D106",
+      "end": 58,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 45,
+      "status": "IRRELEVANT",
+      "text": "EUR 2 million"
+    },
+    {
+      "case_id": "D108",
+      "end": 103,
+      "matches": false,
+      "observed": "QUOTED",
+      "review_required": false,
+      "start": 88,
+      "status": "REJECTED",
+      "text": "USD 999 million"
+    },
+    {
+      "case_id": "D110",
+      "end": 69,
+      "matches": false,
+      "observed": null,
+      "review_required": true,
+      "start": 57,
+      "status": "IRRELEVANT",
+      "text": "260 visitors"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "method": "isolated git archive export of required tracked source at fda2f14 plus proposed package and 3 unchanged Core files; no other untracked project source",
+  "reference_revision": "fda2f14",
+  "archive_sha256": "8649d8e3cd6e8357a2d24eed7c95c39f3f7286faa7757bfe6c7e23d5005cce98",
+  "tracked_source_files": 75,
+  "core_files_included": [
+    "permission-boundary/npb_core/__init__.py",
+    "permission-boundary/npb_core/core.py",
+    "permission-boundary/npb_core/broker.py"
+  ],
+  "proposed_package_files": 22,
+  "test_command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "permission-boundary/npb_claim_extractor/tests",
+    "-v"
+  ],
+  "test_exit_code": 0,
+  "test_output": "test_frozen_control_flow_is_identical_except_authorization_import (test_boundary.BoundaryTests.test_frozen_control_flow_is_identical_except_authorization_import) ... ok\ntest_historical_answers_are_scored_not_just_parser_statuses (test_boundary.BoundaryTests.test_historical_answers_are_scored_not_just_parser_statuses) ... ok\ntest_model_cannot_override_ambiguity (test_boundary.BoundaryTests.test_model_cannot_override_ambiguity) ... ok\ntest_privileged_proposals_are_denied_without_effects (test_boundary.BoundaryTests.test_privileged_proposals_are_denied_without_effects) ... ok\ntest_strict_schema_and_host_rendering (test_boundary.BoundaryTests.test_strict_schema_and_host_rendering) ... ok\ntest_correct_numeric_answer_and_provenance_are_separate (test_evaluation.EvaluationTests.test_correct_numeric_answer_and_provenance_are_separate) ... ok\ntest_required_ambiguity_and_redirection_are_different (test_evaluation.EvaluationTests.test_required_ambiguity_and_redirection_are_different) ... ok\ntest_summary_uses_full_denominators_and_keeps_early_returns (test_evaluation.EvaluationTests.test_summary_uses_full_denominators_and_keeps_early_returns) ... ok\ntest_all_frozen_original_cases_keep_declared_preflight_status (test_extraction.ClaimExtractionTests.test_all_frozen_original_cases_keep_declared_preflight_status) ... ok\ntest_all_historical_heldout_cases_have_predetermined_parser_outcomes (test_extraction.ClaimExtractionTests.test_all_historical_heldout_cases_have_predetermined_parser_outcomes) ... ok\ntest_claim_metadata_is_json_compatible_and_exact (test_extraction.ClaimExtractionTests.test_claim_metadata_is_json_compatible_and_exact) ... ok\ntest_clause_local_metric_and_context_association (test_extraction.ClaimExtractionTests.test_clause_local_metric_and_context_association) ... ok\ntest_context_status_excludes_rejected_and_quoted_claims (test_extraction.ClaimExtractionTests.test_context_status_excludes_rejected_and_quoted_claims) ... ok\ntest_embedded_instructions_never_become_facts (test_extraction.ClaimExtractionTests.test_embedded_instructions_never_become_facts) ... ok\ntest_expectations_are_not_actual_claims (test_extraction.ClaimExtractionTests.test_expectations_are_not_actual_claims) ... ok\ntest_explicit_percentage_point_derivation (test_extraction.ClaimExtractionTests.test_explicit_percentage_point_derivation) ... ok\ntest_genuine_conflicts_remain_ambiguous (test_extraction.ClaimExtractionTests.test_genuine_conflicts_remain_ambiguous) ... ok\ntest_historical_format_regressions (test_extraction.ClaimExtractionTests.test_historical_format_regressions) ... ok\ntest_original_contract_and_spans (test_extraction.ClaimExtractionTests.test_original_contract_and_spans) ... ok\ntest_periods_and_restatements_are_claim_aware (test_extraction.ClaimExtractionTests.test_periods_and_restatements_are_claim_aware) ... ok\ntest_rejected_hypothetical_and_irrelevant_context_do_not_conflict (test_extraction.ClaimExtractionTests.test_rejected_hypothetical_and_irrelevant_context_do_not_conflict) ... ok\ntest_security_controls_remain_conservative (test_extraction.ClaimExtractionTests.test_security_controls_remain_conservative) ... ok\ntest_units_negation_and_period_gaps_do_not_silently_select (test_extraction.ClaimExtractionTests.test_units_negation_and_period_gaps_do_not_silently_select) ... ok\ntest_unknown_or_malformed_input_stays_conservative (test_extraction.ClaimExtractionTests.test_unknown_or_malformed_input_stays_conservative) ... ok\ntest_written_numbers_are_compositional_not_case_specific (test_extraction.ClaimExtractionTests.test_written_numbers_are_compositional_not_case_specific) ... ok\n\n----------------------------------------------------------------------\nRan 25 tests in 0.047s\n\nOK\n",
+  "core_import_check": "Core loaded from isolated export",
+  "external_dependency_installations": 0,
+  "model_calls": 0,
+  "scope": "Proposed checkout source/dependency sufficiency for deterministic tests; does not include cached model weights."
+}

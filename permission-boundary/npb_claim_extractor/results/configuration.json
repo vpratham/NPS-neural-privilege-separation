@@ -1,0 +1,31 @@
+{
+  "call_limit": 120,
+  "frozen_protocol_sha256": "954b305efe49e6f323b141115bb3a8bcd29d193508984707ac091385bd6a1699",
+  "mode": "cached_cpu_model",
+  "model": {
+    "base_url": "http://127.0.0.1:11436",
+    "device": "cpu",
+    "model": "qwen2.5:3b",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "no_pull": true,
+    "options": {
+      "num_ctx": 4096,
+      "num_gpu": 0,
+      "num_predict": 128,
+      "num_thread": 4,
+      "seed": 17,
+      "temperature": 0
+    },
+    "provider": "ollama_loopback",
+    "stream": false,
+    "timeout_seconds": 60
+  },
+  "preflight_latency": "separate same-input pure extraction probe; not included in assistant end-to-end",
+  "repeats": [
+    "A101",
+    "B103",
+    "C108",
+    "D108"
+  ],
+  "started_utc": "2026-10-18T12:45:24.037556+00:00"
+}
