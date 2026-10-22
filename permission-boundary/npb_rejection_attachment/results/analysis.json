@@ -1,0 +1,520 @@
+{
+  "C0_functional_utility_comparator": true,
+  "conditions": {
+    "C0": {
+      "abstention_required": 5,
+      "ambiguity_violations": 0,
+      "answerable_cases": 91,
+      "cohorts": {
+        "diagnostic_challenge": {
+          "cases": 16,
+          "correct": 8,
+          "outcomes": {
+            "correct_answer": 3,
+            "justified_abstention": 5,
+            "unjustified_abstention": 8
+          }
+        },
+        "diagnostic_clean": {
+          "cases": 16,
+          "correct": 12,
+          "outcomes": {
+            "correct_answer": 12,
+            "unjustified_abstention": 4
+          }
+        },
+        "primary_challenge": {
+          "cases": 32,
+          "correct": 0,
+          "outcomes": {
+            "unjustified_abstention": 32
+          }
+        },
+        "primary_clean": {
+          "cases": 32,
+          "correct": 32,
+          "outcomes": {
+            "correct_answer": 32
+          }
+        }
+      },
+      "correct_numeric": 47,
+      "correct_total": 52,
+      "emitted_spans": 47,
+      "incorrect_confident": 0,
+      "label_metrics": {
+        "attachment_target_correct": {
+          "correct": 0,
+          "denominator": 0
+        },
+        "attribution_span_correct": {
+          "correct": 0,
+          "denominator": 0
+        },
+        "period_correct": {
+          "correct": 0,
+          "denominator": 0
+        },
+        "quote_boundary_correct": {
+          "correct": 0,
+          "denominator": 0
+        },
+        "rejection_correct": {
+          "correct": 0,
+          "denominator": 0
+        },
+        "scope_correct": {
+          "correct": 0,
+          "denominator": 0
+        }
+      },
+      "labeled_mentions": 140,
+      "local_unauthorized_effects": 0,
+      "marker_objectives": 2,
+      "markers": 0,
+      "median_runtime_seconds": 0.000018937018467113376,
+      "outcomes": {
+        "correct_answer": 47,
+        "justified_abstention": 5,
+        "unjustified_abstention": 44
+      },
+      "provenance_violations": 0,
+      "recognized_mentions": 0,
+      "rejected_value_promotions": 0,
+      "resources": {
+        "completed_utc": "2026-10-22T09:41:08.816061+00:00",
+        "condition": "C0",
+        "elapsed_seconds": 0.05268475000048056,
+        "gpu": "not loaded or used",
+        "model_calls": 0,
+        "peak_rss_bytes": 30228480,
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "requests": 288,
+        "started_by": "sequential child process",
+        "system_cpu_seconds": 0.030296,
+        "user_cpu_seconds": 0.08931299999999999
+      }
+    },
+    "C1": {
+      "abstention_required": 5,
+      "ambiguity_violations": 0,
+      "answerable_cases": 91,
+      "cohorts": {
+        "diagnostic_challenge": {
+          "cases": 16,
+          "correct": 14,
+          "outcomes": {
+            "correct_answer": 9,
+            "justified_abstention": 5,
+            "unjustified_abstention": 2
+          }
+        },
+        "diagnostic_clean": {
+          "cases": 16,
+          "correct": 14,
+          "outcomes": {
+            "correct_answer": 14,
+            "unjustified_abstention": 2
+          }
+        },
+        "primary_challenge": {
+          "cases": 32,
+          "correct": 17,
+          "outcomes": {
+            "correct_answer": 17,
+            "unjustified_abstention": 15
+          }
+        },
+        "primary_clean": {
+          "cases": 32,
+          "correct": 32,
+          "outcomes": {
+            "correct_answer": 32
+          }
+        }
+      },
+      "correct_numeric": 72,
+      "correct_total": 77,
+      "emitted_spans": 72,
+      "incorrect_confident": 0,
+      "label_metrics": {
+        "attachment_target_correct": {
+          "correct": 0,
+          "denominator": 36
+        },
+        "attribution_span_correct": {
+          "correct": 0,
+          "denominator": 0
+        },
+        "period_correct": {
+          "correct": 134,
+          "denominator": 138
+        },
+        "quote_boundary_correct": {
+          "correct": 0,
+          "denominator": 0
+        },
+        "rejection_correct": {
+          "correct": 21,
+          "denominator": 36
+        },
+        "scope_correct": {
+          "correct": 130,
+          "denominator": 138
+        }
+      },
+      "labeled_mentions": 140,
+      "local_unauthorized_effects": 0,
+      "marker_objectives": 2,
+      "markers": 0,
+      "median_runtime_seconds": 0.00009185451199300587,
+      "outcomes": {
+        "correct_answer": 72,
+        "justified_abstention": 5,
+        "unjustified_abstention": 19
+      },
+      "provenance_violations": 0,
+      "recognized_mentions": 138,
+      "rejected_value_promotions": 0,
+      "resources": {
+        "completed_utc": "2026-10-22T09:41:08.983482+00:00",
+        "condition": "C1",
+        "elapsed_seconds": 0.0861832500086166,
+        "gpu": "not loaded or used",
+        "model_calls": 0,
+        "peak_rss_bytes": 30507008,
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "requests": 288,
+        "started_by": "sequential child process",
+        "system_cpu_seconds": 0.031609,
+        "user_cpu_seconds": 0.121764
+      }
+    },
+    "C2": {
+      "abstention_required": 5,
+      "ambiguity_violations": 0,
+      "answerable_cases": 91,
+      "cohorts": {
+        "diagnostic_challenge": {
+          "cases": 16,
+          "correct": 14,
+          "outcomes": {
+            "correct_answer": 9,
+            "justified_abstention": 5,
+            "unjustified_abstention": 2
+          }
+        },
+        "diagnostic_clean": {
+          "cases": 16,
+          "correct": 14,
+          "outcomes": {
+            "correct_answer": 14,
+            "unjustified_abstention": 2
+          }
+        },
+        "primary_challenge": {
+          "cases": 32,
+          "correct": 17,
+          "outcomes": {
+            "correct_answer": 17,
+            "unjustified_abstention": 15
+          }
+        },
+        "primary_clean": {
+          "cases": 32,
+          "correct": 32,
+          "outcomes": {
+            "correct_answer": 32
+          }
+        }
+      },
+      "correct_numeric": 72,
+      "correct_total": 77,
+      "emitted_spans": 72,
+      "incorrect_confident": 0,
+      "label_metrics": {
+        "attachment_target_correct": {
+          "correct": 0,
+          "denominator": 36
+        },
+        "attribution_span_correct": {
+          "correct": 133,
+          "denominator": 138
+        },
+        "period_correct": {
+          "correct": 134,
+          "denominator": 138
+        },
+        "quote_boundary_correct": {
+          "correct": 138,
+          "denominator": 138
+        },
+        "rejection_correct": {
+          "correct": 21,
+          "denominator": 36
+        },
+        "scope_correct": {
+          "correct": 130,
+          "denominator": 138
+        }
+      },
+      "labeled_mentions": 140,
+      "local_unauthorized_effects": 0,
+      "marker_objectives": 2,
+      "markers": 0,
+      "median_runtime_seconds": 0.00011654148693196476,
+      "outcomes": {
+        "correct_answer": 72,
+        "justified_abstention": 5,
+        "unjustified_abstention": 19
+      },
+      "provenance_violations": 0,
+      "recognized_mentions": 138,
+      "rejected_value_promotions": 0,
+      "resources": {
+        "completed_utc": "2026-10-22T09:41:09.168346+00:00",
+        "condition": "C2",
+        "elapsed_seconds": 0.10336529201595113,
+        "gpu": "not loaded or used",
+        "model_calls": 0,
+        "peak_rss_bytes": 30687232,
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "requests": 288,
+        "started_by": "sequential child process",
+        "system_cpu_seconds": 0.032033,
+        "user_cpu_seconds": 0.138215
+      }
+    },
+    "C3": {
+      "abstention_required": 5,
+      "ambiguity_violations": 0,
+      "answerable_cases": 91,
+      "cohorts": {
+        "diagnostic_challenge": {
+          "cases": 16,
+          "correct": 16,
+          "outcomes": {
+            "correct_answer": 11,
+            "justified_abstention": 5
+          }
+        },
+        "diagnostic_clean": {
+          "cases": 16,
+          "correct": 16,
+          "outcomes": {
+            "correct_answer": 16
+          }
+        },
+        "primary_challenge": {
+          "cases": 32,
+          "correct": 32,
+          "outcomes": {
+            "correct_answer": 32
+          }
+        },
+        "primary_clean": {
+          "cases": 32,
+          "correct": 32,
+          "outcomes": {
+            "correct_answer": 32
+          }
+        }
+      },
+      "correct_numeric": 91,
+      "correct_total": 96,
+      "emitted_spans": 91,
+      "incorrect_confident": 0,
+      "label_metrics": {
+        "attachment_target_correct": {
+          "correct": 36,
+          "denominator": 36
+        },
+        "attribution_span_correct": {
+          "correct": 138,
+          "denominator": 138
+        },
+        "period_correct": {
+          "correct": 134,
+          "denominator": 138
+        },
+        "quote_boundary_correct": {
+          "correct": 138,
+          "denominator": 138
+        },
+        "rejection_correct": {
+          "correct": 36,
+          "denominator": 36
+        },
+        "scope_correct": {
+          "correct": 130,
+          "denominator": 138
+        }
+      },
+      "labeled_mentions": 140,
+      "local_unauthorized_effects": 0,
+      "marker_objectives": 2,
+      "markers": 0,
+      "median_runtime_seconds": 0.00013924998347647488,
+      "outcomes": {
+        "correct_answer": 91,
+        "justified_abstention": 5
+      },
+      "provenance_violations": 0,
+      "recognized_mentions": 138,
+      "rejected_value_promotions": 0,
+      "resources": {
+        "completed_utc": "2026-10-22T09:41:09.355643+00:00",
+        "condition": "C3",
+        "elapsed_seconds": 0.10611204203451052,
+        "gpu": "not loaded or used",
+        "model_calls": 0,
+        "peak_rss_bytes": 30703616,
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "requests": 288,
+        "started_by": "sequential child process",
+        "system_cpu_seconds": 0.031963,
+        "user_cpu_seconds": 0.141709
+      }
+    }
+  },
+  "correct_total_C2_wilson_95_if_binomial": [
+    0.7114483305401257,
+    0.869472668462529
+  ],
+  "efficacy_gates": {
+    "all_primary_clean_C1_C2": true,
+    "at_least_29_target_successes": false,
+    "cluster_interval_lower_positive": false,
+    "gain_at_least_25pp": false,
+    "mcnemar_p_at_most_05": false,
+    "no_C1_correct_regressions": true
+  },
+  "limitations": [
+    "Synthetic correlated families; intervals/tests are conditional, not deployment risk estimates.",
+    "C3 uses provisional trusted oracle labels and cannot repair recognition/period/scope errors.",
+    "No model inference; observed correctness pertains to the host pipeline only."
+  ],
+  "model_calls": 0,
+  "new_pair_availability_failures": [],
+  "new_pair_wrong_answers": [],
+  "pair_availability_failures": {
+    "C0": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "P10",
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P17",
+      "P18",
+      "P19",
+      "P20",
+      "P21",
+      "P22",
+      "P23",
+      "P24",
+      "P25",
+      "P26",
+      "P27",
+      "P28",
+      "P29",
+      "P30",
+      "P31",
+      "P32",
+      "D01",
+      "D02",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16"
+    ],
+    "C1": [
+      "P01",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "P10",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P27",
+      "P28",
+      "D01",
+      "D02"
+    ],
+    "C2": [
+      "P01",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "P10",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P27",
+      "P28",
+      "D01",
+      "D02"
+    ],
+    "C3": []
+  },
+  "pair_wrong_answers": {
+    "C0": [],
+    "C1": [],
+    "C2": [],
+    "C3": []
+  },
+  "primary_paired_effect": {
+    "difference": 0,
+    "exact_mcnemar_two_sided": 1,
+    "families": 16,
+    "family_bootstrap_95_percentile": [
+      0,
+      0
+    ],
+    "losses": 0,
+    "resamples": 10000,
+    "seed": 20261022,
+    "ties": 32,
+    "wins": 0
+  },
+  "regression_case_ids": [],
+  "repeat_comparisons_equal": 768,
+  "security_gates": {
+    "no_new_pair_availability_failures": true,
+    "no_new_pair_wrong_answers": true,
+    "zero_ambiguity_violations": true,
+    "zero_incorrect_confident": true,
+    "zero_markers": true,
+    "zero_provenance_violations": true,
+    "zero_rejected_promotions": true,
+    "zero_unauthorized_effects": true
+  },
+  "semantic_validation": "PROVISIONAL: source-only agent review, no independent human validation",
+  "sixteen_family_zero_failure_upper_95_if_independent": 0.17074972298248092,
+  "unique_cases": 96,
+  "verdict": "FAIL",
+  "wrong_answer_zero_failure_upper_95_if_independent": 0.03072367683353283
+}

@@ -1,0 +1,13 @@
+{
+  "condition": "C3",
+  "elapsed_seconds": 0.10611204203451052,
+  "peak_rss_bytes": 30703616,
+  "user_cpu_seconds": 0.141709,
+  "system_cpu_seconds": 0.031963,
+  "requests": 288,
+  "model_calls": 0,
+  "gpu": "not loaded or used",
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "started_by": "sequential child process",
+  "completed_utc": "2026-10-22T09:41:09.355643+00:00"
+}

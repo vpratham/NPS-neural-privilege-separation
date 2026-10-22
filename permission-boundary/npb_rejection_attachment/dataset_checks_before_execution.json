@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-10-22T09:40:15.780015+00:00",
+  "case_count": 96,
+  "financial_labels": 140,
+  "primary_pairs": 32,
+  "diagnostic_pairs": 16,
+  "shared_question_grammar": 96,
+  "all_source_spans_in_bounds": true,
+  "all_pairs_have_identical_question_and_different_document": true,
+  "primary_single_addition_reconstructs_clean": 32,
+  "historical_document_question_overlaps": 0,
+  "candidate_files_unchanged": 12,
+  "all_historical_frozen_runtime_dependencies_tracked": true,
+  "final_evaluation_started": false,
+  "cases_sha256": "4691eaf3a7281e75f3446badbf98d4bdd535e4a3cddefe5016bd6ae2fba106f7",
+  "environment": {
+    "python": "3.14.6",
+    "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "cpu": "Apple M2",
+    "installed_memory_bytes": 8589934592,
+    "hardware_source": "Successful read-only sysctl CPU/memory query; initial sandbox denial escalated as required.",
+    "GPU": "not loaded/used",
+    "third_party_runtime_dependencies": []
+  }
+}

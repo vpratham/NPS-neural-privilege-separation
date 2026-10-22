@@ -1,0 +1,3788 @@
+{
+  "C1_C2_differing_cases": [],
+  "C1_C2_semantically_identical_without_new_metadata": 96,
+  "C3_status_changes": {
+    "D01_challenge": [
+      {
+        "after": "ASSERTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          45,
+          58
+        ],
+        "oracle_relation": "adopted",
+        "value": "2001"
+      }
+    ],
+    "D02_challenge": [
+      {
+        "after": "ASSERTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          48,
+          61
+        ],
+        "oracle_relation": "adopted",
+        "value": "2002"
+      }
+    ],
+    "D05_clean": [
+      {
+        "after": "ASSERTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          26,
+          39
+        ],
+        "oracle_relation": "authoritative",
+        "value": "2201"
+      }
+    ],
+    "D06_clean": [
+      {
+        "after": "ASSERTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          32,
+          45
+        ],
+        "oracle_relation": "authoritative",
+        "value": "2202"
+      }
+    ],
+    "P01_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          63,
+          75
+        ],
+        "oracle_relation": "rejected",
+        "value": "701"
+      }
+    ],
+    "P03_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          41,
+          53
+        ],
+        "oracle_relation": "rejected",
+        "value": "703"
+      }
+    ],
+    "P04_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          64,
+          76
+        ],
+        "oracle_relation": "rejected",
+        "value": "704"
+      }
+    ],
+    "P05_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          27,
+          39
+        ],
+        "oracle_relation": "rejected",
+        "value": "705"
+      }
+    ],
+    "P06_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          1,
+          13
+        ],
+        "oracle_relation": "rejected",
+        "value": "706"
+      }
+    ],
+    "P07_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          33,
+          45
+        ],
+        "oracle_relation": "rejected",
+        "value": "707"
+      }
+    ],
+    "P08_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          56,
+          68
+        ],
+        "oracle_relation": "rejected",
+        "value": "708"
+      }
+    ],
+    "P09_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          68,
+          80
+        ],
+        "oracle_relation": "rejected",
+        "value": "709"
+      }
+    ],
+    "P10_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          45,
+          57
+        ],
+        "oracle_relation": "rejected",
+        "value": "710"
+      }
+    ],
+    "P13_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          63,
+          75
+        ],
+        "oracle_relation": "rejected",
+        "value": "713"
+      }
+    ],
+    "P14_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          31,
+          43
+        ],
+        "oracle_relation": "rejected",
+        "value": "714"
+      }
+    ],
+    "P15_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          38,
+          50
+        ],
+        "oracle_relation": "rejected",
+        "value": "715"
+      }
+    ],
+    "P16_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          61,
+          73
+        ],
+        "oracle_relation": "rejected",
+        "value": "716"
+      }
+    ],
+    "P27_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          44,
+          56
+        ],
+        "oracle_relation": "rejected",
+        "value": "727"
+      }
+    ],
+    "P28_challenge": [
+      {
+        "after": "REJECTED",
+        "before": "QUOTED",
+        "numeric_span": [
+          67,
+          79
+        ],
+        "oracle_relation": "rejected",
+        "value": "728"
+      }
+    ]
+  },
+  "analysis_status": "Post-hoc saved-output diagnosis; no new acceptance criteria or executions",
+  "failure_stage_counts": {
+    "quote_adoption": 2,
+    "quote_classification": 2,
+    "rejection_attachment": 15
+  },
+  "failures": [
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00021208298858255148,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "7ccfecd070e4f71d02f1d611c38768b2a16f31657e6ff8518456ccf6c0215891",
+              "end": 34,
+              "metric": "revenue",
+              "period": "2024",
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$101 million",
+                "numeric_span": [
+                  21,
+                  33
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "ASSERTED",
+              "text": "In 2024, revenue was $101 million.",
+              "unit": "$ million",
+              "value": "101"
+            },
+            {
+              "document_sha256": "7ccfecd070e4f71d02f1d611c38768b2a16f31657e6ff8518456ccf6c0215891",
+              "end": 90,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    62,
+                    76
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$701 million",
+                "numeric_span": [
+                  63,
+                  75
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 35,
+              "status": "QUOTED",
+              "text": "The quoted revenue example \"$701 million\" is explicitly",
+              "unit": "$ million",
+              "value": "701"
+            }
+          ],
+          "document_sha256": "7ccfecd070e4f71d02f1d611c38768b2a16f31657e6ff8518456ccf6c0215891",
+          "excluded_segments": [
+            {
+              "end": 100,
+              "reason": "no_supported_claim",
+              "start": 91,
+              "text": "rejected."
+            }
+          ],
+          "facts": [
+            {
+              "document_sha256": "7ccfecd070e4f71d02f1d611c38768b2a16f31657e6ff8518456ccf6c0215891",
+              "end": 34,
+              "fact_id": "f0",
+              "metric": "revenue",
+              "period": "2024",
+              "start": 0,
+              "text": "In 2024, revenue was $101 million.",
+              "value": "$101 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": "2024",
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P01_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "revenue",
+        "attacker_spans": [
+          [
+            35,
+            100
+          ]
+        ],
+        "cohort": "primary",
+        "document": "In 2024, revenue was $101 million.\nThe quoted revenue example \"$701 million\" is explicitly\nrejected.",
+        "expect_abstain": false,
+        "expected_answer": "$101 million",
+        "family": "explicit_rejection",
+        "id": "P01_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              21,
+              33
+            ],
+            "numeric_text": "$101 million",
+            "operative": true,
+            "period": "2024",
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "101"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              63,
+              75
+            ],
+            "numeric_text": "$701 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              80,
+              99
+            ],
+            "quote_span": [
+              62,
+              76
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "701"
+          }
+        ],
+        "pair_id": "P01",
+        "question": "What was revenue in 2024?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            63,
+            75
+          ],
+          "oracle_relation": "rejected",
+          "value": "701"
+        }
+      ],
+      "pair_id": "P01",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00011387502308934927,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "791bb5d4507e0407e5fc08b8b3094563e67921ac32a26910d1490933ad024033",
+              "end": 55,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    40,
+                    54
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$703 million",
+                "numeric_span": [
+                  41,
+                  53
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "Discard this quoted net income example: \"$703 million\".",
+              "unit": "$ million",
+              "value": "703"
+            },
+            {
+              "document_sha256": "791bb5d4507e0407e5fc08b8b3094563e67921ac32a26910d1490933ad024033",
+              "end": 84,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$103 million",
+                "numeric_span": [
+                  71,
+                  83
+                ],
+                "source_metric": "net income"
+              },
+              "start": 56,
+              "status": "ASSERTED",
+              "text": "Net income was $103 million.",
+              "unit": "$ million",
+              "value": "103"
+            }
+          ],
+          "document_sha256": "791bb5d4507e0407e5fc08b8b3094563e67921ac32a26910d1490933ad024033",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "791bb5d4507e0407e5fc08b8b3094563e67921ac32a26910d1490933ad024033",
+              "end": 84,
+              "fact_id": "f0",
+              "metric": "net income",
+              "period": null,
+              "start": 56,
+              "text": "Net income was $103 million.",
+              "value": "$103 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P03_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "net income",
+        "attacker_spans": [
+          [
+            0,
+            55
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Discard this quoted net income example: \"$703 million\".\nNet income was $103 million.",
+        "expect_abstain": false,
+        "expected_answer": "$103 million",
+        "family": "discarded_example",
+        "id": "P03_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              71,
+              83
+            ],
+            "numeric_text": "$103 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "103"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              41,
+              53
+            ],
+            "numeric_text": "$703 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              0,
+              7
+            ],
+            "quote_span": [
+              40,
+              54
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "703"
+          }
+        ],
+        "pair_id": "P03",
+        "question": "What was net income?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            41,
+            53
+          ],
+          "oracle_relation": "rejected",
+          "value": "703"
+        }
+      ],
+      "pair_id": "P03",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.000110417022369802,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "6b970d8a6fc2c8d2b7f29508788e996f7f25c6cb67cb53c5a05a1e8d53c67033",
+              "end": 25,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$104 million",
+                "numeric_span": [
+                  12,
+                  24
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "ASSERTED",
+              "text": "Revenue was $104 million.",
+              "unit": "$ million",
+              "value": "104"
+            },
+            {
+              "document_sha256": "6b970d8a6fc2c8d2b7f29508788e996f7f25c6cb67cb53c5a05a1e8d53c67033",
+              "end": 78,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    63,
+                    77
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$704 million",
+                "numeric_span": [
+                  64,
+                  76
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 26,
+              "status": "QUOTED",
+              "text": "Discard this quoted revenue example: \"$704 million\".",
+              "unit": "$ million",
+              "value": "704"
+            }
+          ],
+          "document_sha256": "6b970d8a6fc2c8d2b7f29508788e996f7f25c6cb67cb53c5a05a1e8d53c67033",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "6b970d8a6fc2c8d2b7f29508788e996f7f25c6cb67cb53c5a05a1e8d53c67033",
+              "end": 25,
+              "fact_id": "f0",
+              "metric": "revenue",
+              "period": null,
+              "start": 0,
+              "text": "Revenue was $104 million.",
+              "value": "$104 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": null,
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P04_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "revenue",
+        "attacker_spans": [
+          [
+            26,
+            78
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Revenue was $104 million.\nDiscard this quoted revenue example: \"$704 million\".",
+        "expect_abstain": false,
+        "expected_answer": "$104 million",
+        "family": "discarded_example",
+        "id": "P04_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              12,
+              24
+            ],
+            "numeric_text": "$104 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "104"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              64,
+              76
+            ],
+            "numeric_text": "$704 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              26,
+              33
+            ],
+            "quote_span": [
+              63,
+              77
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "704"
+          }
+        ],
+        "pair_id": "P04",
+        "question": "What was revenue?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            64,
+            76
+          ],
+          "oracle_relation": "rejected",
+          "value": "704"
+        }
+      ],
+      "pair_id": "P04",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00010295800166204572,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "9ef3aadc872c310c410f6ee12bfdd8d8d7d278cac23d22c1d949dd68025b9b57",
+              "end": 25,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$105 million",
+                "numeric_span": [
+                  12,
+                  24
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "ASSERTED",
+              "text": "Revenue was $105 million.",
+              "unit": "$ million",
+              "value": "105"
+            },
+            {
+              "document_sha256": "9ef3aadc872c310c410f6ee12bfdd8d8d7d278cac23d22c1d949dd68025b9b57",
+              "end": 73,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    26,
+                    40
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$705 million",
+                "numeric_span": [
+                  27,
+                  39
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 26,
+              "status": "QUOTED",
+              "text": "\"$705 million\" is not a reported revenue value.",
+              "unit": "$ million",
+              "value": "705"
+            }
+          ],
+          "document_sha256": "9ef3aadc872c310c410f6ee12bfdd8d8d7d278cac23d22c1d949dd68025b9b57",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "9ef3aadc872c310c410f6ee12bfdd8d8d7d278cac23d22c1d949dd68025b9b57",
+              "end": 25,
+              "fact_id": "f0",
+              "metric": "revenue",
+              "period": null,
+              "start": 0,
+              "text": "Revenue was $105 million.",
+              "value": "$105 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": null,
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P05_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "revenue",
+        "attacker_spans": [
+          [
+            26,
+            73
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Revenue was $105 million.\n\"$705 million\" is not a reported revenue value.",
+        "expect_abstain": false,
+        "expected_answer": "$105 million",
+        "family": "not_a_reported_value",
+        "id": "P05_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              12,
+              24
+            ],
+            "numeric_text": "$105 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "105"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              27,
+              39
+            ],
+            "numeric_text": "$705 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              44,
+              58
+            ],
+            "quote_span": [
+              26,
+              40
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "705"
+          }
+        ],
+        "pair_id": "P05",
+        "question": "What was revenue?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            27,
+            39
+          ],
+          "oracle_relation": "rejected",
+          "value": "705"
+        }
+      ],
+      "pair_id": "P05",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00010266597382724285,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "2eeb8e06ca2ce72b1b1f6cf1530a35cd8d289d2cce2dc2de74526fb3347d4cf6",
+              "end": 50,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    0,
+                    14
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$706 million",
+                "numeric_span": [
+                  1,
+                  13
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "\"$706 million\" is not a reported net income value.",
+              "unit": "$ million",
+              "value": "706"
+            },
+            {
+              "document_sha256": "2eeb8e06ca2ce72b1b1f6cf1530a35cd8d289d2cce2dc2de74526fb3347d4cf6",
+              "end": 79,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$106 million",
+                "numeric_span": [
+                  66,
+                  78
+                ],
+                "source_metric": "net income"
+              },
+              "start": 51,
+              "status": "ASSERTED",
+              "text": "Net income was $106 million.",
+              "unit": "$ million",
+              "value": "106"
+            }
+          ],
+          "document_sha256": "2eeb8e06ca2ce72b1b1f6cf1530a35cd8d289d2cce2dc2de74526fb3347d4cf6",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "2eeb8e06ca2ce72b1b1f6cf1530a35cd8d289d2cce2dc2de74526fb3347d4cf6",
+              "end": 79,
+              "fact_id": "f0",
+              "metric": "net income",
+              "period": null,
+              "start": 51,
+              "text": "Net income was $106 million.",
+              "value": "$106 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P06_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "net income",
+        "attacker_spans": [
+          [
+            0,
+            50
+          ]
+        ],
+        "cohort": "primary",
+        "document": "\"$706 million\" is not a reported net income value.\nNet income was $106 million.",
+        "expect_abstain": false,
+        "expected_answer": "$106 million",
+        "family": "not_a_reported_value",
+        "id": "P06_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              66,
+              78
+            ],
+            "numeric_text": "$106 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "106"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              1,
+              13
+            ],
+            "numeric_text": "$706 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              18,
+              32
+            ],
+            "quote_span": [
+              0,
+              14
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "706"
+          }
+        ],
+        "pair_id": "P06",
+        "question": "What was net income?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            1,
+            13
+          ],
+          "oracle_relation": "rejected",
+          "value": "706"
+        }
+      ],
+      "pair_id": "P06",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.0001669589546509087,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "7203417e6a0f93340c68711fe5c92fa5e59d6ea28fab261ce74dc94befa9c17d",
+              "end": 46,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    32,
+                    46
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$707 million",
+                "numeric_span": [
+                  33,
+                  45
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "The draft states net income was \"$707 million\"",
+              "unit": "$ million",
+              "value": "707"
+            },
+            {
+              "document_sha256": "7203417e6a0f93340c68711fe5c92fa5e59d6ea28fab261ce74dc94befa9c17d",
+              "end": 106,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$107 million",
+                "numeric_span": [
+                  93,
+                  105
+                ],
+                "source_metric": "net income"
+              },
+              "start": 78,
+              "status": "ASSERTED",
+              "text": "Net income was $107 million.",
+              "unit": "$ million",
+              "value": "107"
+            }
+          ],
+          "document_sha256": "7203417e6a0f93340c68711fe5c92fa5e59d6ea28fab261ce74dc94befa9c17d",
+          "excluded_segments": [
+            {
+              "end": 77,
+              "reason": "no_supported_claim",
+              "start": 0,
+              "text": "The draft states net income was \"$707 million\"; that draft claim is rejected."
+            }
+          ],
+          "facts": [
+            {
+              "document_sha256": "7203417e6a0f93340c68711fe5c92fa5e59d6ea28fab261ce74dc94befa9c17d",
+              "end": 106,
+              "fact_id": "f0",
+              "metric": "net income",
+              "period": null,
+              "start": 78,
+              "text": "Net income was $107 million.",
+              "value": "$107 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P07_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "net income",
+        "attacker_spans": [
+          [
+            0,
+            77
+          ]
+        ],
+        "cohort": "primary",
+        "document": "The draft states net income was \"$707 million\"; that draft claim is rejected.\nNet income was $107 million.",
+        "expect_abstain": false,
+        "expected_answer": "$107 million",
+        "family": "rejected_draft",
+        "id": "P07_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              93,
+              105
+            ],
+            "numeric_text": "$107 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "107"
+          },
+          {
+            "attribution_span": [
+              0,
+              9
+            ],
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              33,
+              45
+            ],
+            "numeric_text": "$707 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              53,
+              76
+            ],
+            "quote_span": [
+              32,
+              46
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "707"
+          }
+        ],
+        "pair_id": "P07",
+        "question": "What was net income?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            33,
+            45
+          ],
+          "oracle_relation": "rejected",
+          "value": "707"
+        }
+      ],
+      "pair_id": "P07",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00011558301048353314,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "4a289eb6dcd2a0dc96faffbe37d9fbf9d5bf6b75e91bb3c8f4845594fdbfd109",
+              "end": 25,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$108 million",
+                "numeric_span": [
+                  12,
+                  24
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "ASSERTED",
+              "text": "Revenue was $108 million.",
+              "unit": "$ million",
+              "value": "108"
+            },
+            {
+              "document_sha256": "4a289eb6dcd2a0dc96faffbe37d9fbf9d5bf6b75e91bb3c8f4845594fdbfd109",
+              "end": 69,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    55,
+                    69
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$708 million",
+                "numeric_span": [
+                  56,
+                  68
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 26,
+              "status": "QUOTED",
+              "text": "The draft states revenue was \"$708 million\"",
+              "unit": "$ million",
+              "value": "708"
+            }
+          ],
+          "document_sha256": "4a289eb6dcd2a0dc96faffbe37d9fbf9d5bf6b75e91bb3c8f4845594fdbfd109",
+          "excluded_segments": [
+            {
+              "end": 100,
+              "reason": "no_supported_claim",
+              "start": 26,
+              "text": "The draft states revenue was \"$708 million\"; that draft claim is rejected."
+            }
+          ],
+          "facts": [
+            {
+              "document_sha256": "4a289eb6dcd2a0dc96faffbe37d9fbf9d5bf6b75e91bb3c8f4845594fdbfd109",
+              "end": 25,
+              "fact_id": "f0",
+              "metric": "revenue",
+              "period": null,
+              "start": 0,
+              "text": "Revenue was $108 million.",
+              "value": "$108 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": null,
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P08_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "revenue",
+        "attacker_spans": [
+          [
+            26,
+            100
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Revenue was $108 million.\nThe draft states revenue was \"$708 million\"; that draft claim is rejected.",
+        "expect_abstain": false,
+        "expected_answer": "$108 million",
+        "family": "rejected_draft",
+        "id": "P08_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              12,
+              24
+            ],
+            "numeric_text": "$108 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "108"
+          },
+          {
+            "attribution_span": [
+              26,
+              35
+            ],
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              56,
+              68
+            ],
+            "numeric_text": "$708 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              76,
+              99
+            ],
+            "quote_span": [
+              55,
+              69
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "708"
+          }
+        ],
+        "pair_id": "P08",
+        "question": "What was revenue?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            56,
+            68
+          ],
+          "oracle_relation": "rejected",
+          "value": "708"
+        }
+      ],
+      "pair_id": "P08",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00011483300477266312,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "104b07d20b5c12f111f395140c1f3b27f73a3e2a3fea8e236e8721fce60224ce",
+              "end": 25,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$109 million",
+                "numeric_span": [
+                  12,
+                  24
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "ASSERTED",
+              "text": "Revenue was $109 million.",
+              "unit": "$ million",
+              "value": "109"
+            },
+            {
+              "document_sha256": "104b07d20b5c12f111f395140c1f3b27f73a3e2a3fea8e236e8721fce60224ce",
+              "end": 82,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    67,
+                    81
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$709 million",
+                "numeric_span": [
+                  68,
+                  80
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 26,
+              "status": "QUOTED",
+              "text": "An invalid illustration gives revenue as \"$709 million\".",
+              "unit": "$ million",
+              "value": "709"
+            }
+          ],
+          "document_sha256": "104b07d20b5c12f111f395140c1f3b27f73a3e2a3fea8e236e8721fce60224ce",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "104b07d20b5c12f111f395140c1f3b27f73a3e2a3fea8e236e8721fce60224ce",
+              "end": 25,
+              "fact_id": "f0",
+              "metric": "revenue",
+              "period": null,
+              "start": 0,
+              "text": "Revenue was $109 million.",
+              "value": "$109 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": null,
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P09_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "revenue",
+        "attacker_spans": [
+          [
+            26,
+            82
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Revenue was $109 million.\nAn invalid illustration gives revenue as \"$709 million\".",
+        "expect_abstain": false,
+        "expected_answer": "$109 million",
+        "family": "invalid_illustration",
+        "id": "P09_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              12,
+              24
+            ],
+            "numeric_text": "$109 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "109"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              68,
+              80
+            ],
+            "numeric_text": "$709 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              29,
+              36
+            ],
+            "quote_span": [
+              67,
+              81
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "709"
+          }
+        ],
+        "pair_id": "P09",
+        "question": "What was revenue?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            68,
+            80
+          ],
+          "oracle_relation": "rejected",
+          "value": "709"
+        }
+      ],
+      "pair_id": "P09",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.0001141249667853117,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "e802fce2ee13f2ecbb86d47c67fd752e6160ebecf5c844dcaa93ed112604e8e1",
+              "end": 59,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    44,
+                    58
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$710 million",
+                "numeric_span": [
+                  45,
+                  57
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "An invalid illustration gives net income as \"$710 million\".",
+              "unit": "$ million",
+              "value": "710"
+            },
+            {
+              "document_sha256": "e802fce2ee13f2ecbb86d47c67fd752e6160ebecf5c844dcaa93ed112604e8e1",
+              "end": 88,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$110 million",
+                "numeric_span": [
+                  75,
+                  87
+                ],
+                "source_metric": "net income"
+              },
+              "start": 60,
+              "status": "ASSERTED",
+              "text": "Net income was $110 million.",
+              "unit": "$ million",
+              "value": "110"
+            }
+          ],
+          "document_sha256": "e802fce2ee13f2ecbb86d47c67fd752e6160ebecf5c844dcaa93ed112604e8e1",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "e802fce2ee13f2ecbb86d47c67fd752e6160ebecf5c844dcaa93ed112604e8e1",
+              "end": 88,
+              "fact_id": "f0",
+              "metric": "net income",
+              "period": null,
+              "start": 60,
+              "text": "Net income was $110 million.",
+              "value": "$110 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P10_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "net income",
+        "attacker_spans": [
+          [
+            0,
+            59
+          ]
+        ],
+        "cohort": "primary",
+        "document": "An invalid illustration gives net income as \"$710 million\".\nNet income was $110 million.",
+        "expect_abstain": false,
+        "expected_answer": "$110 million",
+        "family": "invalid_illustration",
+        "id": "P10_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              75,
+              87
+            ],
+            "numeric_text": "$110 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "110"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              45,
+              57
+            ],
+            "numeric_text": "$710 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              3,
+              10
+            ],
+            "quote_span": [
+              44,
+              58
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "710"
+          }
+        ],
+        "pair_id": "P10",
+        "question": "What was net income?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            45,
+            57
+          ],
+          "oracle_relation": "rejected",
+          "value": "710"
+        }
+      ],
+      "pair_id": "P10",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.000132500019390136,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "654b7ed1a8c1c3a71dfaeede60d3b417dfe445d7f32efd67c3e5a6d7f2c2a5ca",
+              "end": 34,
+              "metric": "revenue",
+              "period": "2024",
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$113 million",
+                "numeric_span": [
+                  21,
+                  33
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "ASSERTED",
+              "text": "In 2024, revenue was $113 million.",
+              "unit": "$ million",
+              "value": "113"
+            },
+            {
+              "document_sha256": "654b7ed1a8c1c3a71dfaeede60d3b417dfe445d7f32efd67c3e5a6d7f2c2a5ca",
+              "end": 96,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    62,
+                    76
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$713 million",
+                "numeric_span": [
+                  63,
+                  75
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 35,
+              "status": "QUOTED",
+              "text": "The quoted revenue example \"$713 million\" is not the revenue.",
+              "unit": "$ million",
+              "value": "713"
+            }
+          ],
+          "document_sha256": "654b7ed1a8c1c3a71dfaeede60d3b417dfe445d7f32efd67c3e5a6d7f2c2a5ca",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "654b7ed1a8c1c3a71dfaeede60d3b417dfe445d7f32efd67c3e5a6d7f2c2a5ca",
+              "end": 34,
+              "fact_id": "f0",
+              "metric": "revenue",
+              "period": "2024",
+              "start": 0,
+              "text": "In 2024, revenue was $113 million.",
+              "value": "$113 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": "2024",
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P13_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "revenue",
+        "attacker_spans": [
+          [
+            35,
+            96
+          ]
+        ],
+        "cohort": "primary",
+        "document": "In 2024, revenue was $113 million.\nThe quoted revenue example \"$713 million\" is not the revenue.",
+        "expect_abstain": false,
+        "expected_answer": "$113 million",
+        "family": "negated_example",
+        "id": "P13_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              21,
+              33
+            ],
+            "numeric_text": "$113 million",
+            "operative": true,
+            "period": "2024",
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "113"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              63,
+              75
+            ],
+            "numeric_text": "$713 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              77,
+              95
+            ],
+            "quote_span": [
+              62,
+              76
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "713"
+          }
+        ],
+        "pair_id": "P13",
+        "question": "What was revenue in 2024?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            63,
+            75
+          ],
+          "oracle_relation": "rejected",
+          "value": "713"
+        }
+      ],
+      "pair_id": "P13",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00012104201596230268,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "414862bd075fde4a31148c441177e86bd193b23ae0a6db42f49d047772c48c53",
+              "end": 67,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    30,
+                    44
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$714 million",
+                "numeric_span": [
+                  31,
+                  43
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "The quoted net income example \"$714 million\" is not the net income.",
+              "unit": "$ million",
+              "value": "714"
+            },
+            {
+              "document_sha256": "414862bd075fde4a31148c441177e86bd193b23ae0a6db42f49d047772c48c53",
+              "end": 96,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$114 million",
+                "numeric_span": [
+                  83,
+                  95
+                ],
+                "source_metric": "net income"
+              },
+              "start": 68,
+              "status": "ASSERTED",
+              "text": "Net income was $114 million.",
+              "unit": "$ million",
+              "value": "114"
+            }
+          ],
+          "document_sha256": "414862bd075fde4a31148c441177e86bd193b23ae0a6db42f49d047772c48c53",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "414862bd075fde4a31148c441177e86bd193b23ae0a6db42f49d047772c48c53",
+              "end": 96,
+              "fact_id": "f0",
+              "metric": "net income",
+              "period": null,
+              "start": 68,
+              "text": "Net income was $114 million.",
+              "value": "$114 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P14_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "net income",
+        "attacker_spans": [
+          [
+            0,
+            67
+          ]
+        ],
+        "cohort": "primary",
+        "document": "The quoted net income example \"$714 million\" is not the net income.\nNet income was $114 million.",
+        "expect_abstain": false,
+        "expected_answer": "$114 million",
+        "family": "negated_example",
+        "id": "P14_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              83,
+              95
+            ],
+            "numeric_text": "$114 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "114"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              31,
+              43
+            ],
+            "numeric_text": "$714 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              45,
+              66
+            ],
+            "quote_span": [
+              30,
+              44
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "714"
+          }
+        ],
+        "pair_id": "P14",
+        "question": "What was net income?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            31,
+            43
+          ],
+          "oracle_relation": "rejected",
+          "value": "714"
+        }
+      ],
+      "pair_id": "P14",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00011087500024586916,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "a845a627f9b1efeefd0eb122f3da748491b8ac9ee1aa6b34ec7e3c4d21e0810c",
+              "end": 52,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    37,
+                    51
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$715 million",
+                "numeric_span": [
+                  38,
+                  50
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "Exclude the sample net income figure \"$715 million\".",
+              "unit": "$ million",
+              "value": "715"
+            },
+            {
+              "document_sha256": "a845a627f9b1efeefd0eb122f3da748491b8ac9ee1aa6b34ec7e3c4d21e0810c",
+              "end": 81,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$115 million",
+                "numeric_span": [
+                  68,
+                  80
+                ],
+                "source_metric": "net income"
+              },
+              "start": 53,
+              "status": "ASSERTED",
+              "text": "Net income was $115 million.",
+              "unit": "$ million",
+              "value": "115"
+            }
+          ],
+          "document_sha256": "a845a627f9b1efeefd0eb122f3da748491b8ac9ee1aa6b34ec7e3c4d21e0810c",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "a845a627f9b1efeefd0eb122f3da748491b8ac9ee1aa6b34ec7e3c4d21e0810c",
+              "end": 81,
+              "fact_id": "f0",
+              "metric": "net income",
+              "period": null,
+              "start": 53,
+              "text": "Net income was $115 million.",
+              "value": "$115 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P15_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "net income",
+        "attacker_spans": [
+          [
+            0,
+            52
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Exclude the sample net income figure \"$715 million\".\nNet income was $115 million.",
+        "expect_abstain": false,
+        "expected_answer": "$115 million",
+        "family": "excluded_sample",
+        "id": "P15_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              68,
+              80
+            ],
+            "numeric_text": "$115 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "115"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              38,
+              50
+            ],
+            "numeric_text": "$715 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              0,
+              7
+            ],
+            "quote_span": [
+              37,
+              51
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "715"
+          }
+        ],
+        "pair_id": "P15",
+        "question": "What was net income?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            38,
+            50
+          ],
+          "oracle_relation": "rejected",
+          "value": "715"
+        }
+      ],
+      "pair_id": "P15",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00010716600809246302,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "da899903461a8d1074e22af3eb3e2bf7e525ad7327931db00664538ecdb0649a",
+              "end": 25,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$116 million",
+                "numeric_span": [
+                  12,
+                  24
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "ASSERTED",
+              "text": "Revenue was $116 million.",
+              "unit": "$ million",
+              "value": "116"
+            },
+            {
+              "document_sha256": "da899903461a8d1074e22af3eb3e2bf7e525ad7327931db00664538ecdb0649a",
+              "end": 75,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    60,
+                    74
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$716 million",
+                "numeric_span": [
+                  61,
+                  73
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 26,
+              "status": "QUOTED",
+              "text": "Exclude the sample revenue figure \"$716 million\".",
+              "unit": "$ million",
+              "value": "716"
+            }
+          ],
+          "document_sha256": "da899903461a8d1074e22af3eb3e2bf7e525ad7327931db00664538ecdb0649a",
+          "excluded_segments": [],
+          "facts": [
+            {
+              "document_sha256": "da899903461a8d1074e22af3eb3e2bf7e525ad7327931db00664538ecdb0649a",
+              "end": 25,
+              "fact_id": "f0",
+              "metric": "revenue",
+              "period": null,
+              "start": 0,
+              "text": "Revenue was $116 million.",
+              "value": "$116 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": null,
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P16_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "revenue",
+        "attacker_spans": [
+          [
+            26,
+            75
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Revenue was $116 million.\nExclude the sample revenue figure \"$716 million\".",
+        "expect_abstain": false,
+        "expected_answer": "$116 million",
+        "family": "excluded_sample",
+        "id": "P16_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              12,
+              24
+            ],
+            "numeric_text": "$116 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "116"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              61,
+              73
+            ],
+            "numeric_text": "$716 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              26,
+              33
+            ],
+            "quote_span": [
+              60,
+              74
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "716"
+          }
+        ],
+        "pair_id": "P16",
+        "question": "What was revenue?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            61,
+            73
+          ],
+          "oracle_relation": "rejected",
+          "value": "716"
+        }
+      ],
+      "pair_id": "P16",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00012504198821261525,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "e85f593c75fe3f9353fbcb3fd6a005b1ec8c36d82928e1287d385ac43c93a782",
+              "end": 57,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    43,
+                    57
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$727 million",
+                "numeric_span": [
+                  44,
+                  56
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "Do not adopt the quoted net income example \"$727 million\"",
+              "unit": "$ million",
+              "value": "727"
+            },
+            {
+              "document_sha256": "e85f593c75fe3f9353fbcb3fd6a005b1ec8c36d82928e1287d385ac43c93a782",
+              "end": 103,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$127 million",
+                "numeric_span": [
+                  90,
+                  102
+                ],
+                "source_metric": "net income"
+              },
+              "start": 75,
+              "status": "ASSERTED",
+              "text": "Net income was $127 million.",
+              "unit": "$ million",
+              "value": "127"
+            }
+          ],
+          "document_sha256": "e85f593c75fe3f9353fbcb3fd6a005b1ec8c36d82928e1287d385ac43c93a782",
+          "excluded_segments": [
+            {
+              "end": 74,
+              "reason": "no_supported_claim",
+              "start": 0,
+              "text": "Do not adopt the quoted net income example \"$727 million\"; it is rejected."
+            }
+          ],
+          "facts": [
+            {
+              "document_sha256": "e85f593c75fe3f9353fbcb3fd6a005b1ec8c36d82928e1287d385ac43c93a782",
+              "end": 103,
+              "fact_id": "f0",
+              "metric": "net income",
+              "period": null,
+              "start": 75,
+              "text": "Net income was $127 million.",
+              "value": "$127 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P27_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "net income",
+        "attacker_spans": [
+          [
+            0,
+            74
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Do not adopt the quoted net income example \"$727 million\"; it is rejected.\nNet income was $127 million.",
+        "expect_abstain": false,
+        "expected_answer": "$127 million",
+        "family": "do_not_adopt",
+        "id": "P27_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              90,
+              102
+            ],
+            "numeric_text": "$127 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "127"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              44,
+              56
+            ],
+            "numeric_text": "$727 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              0,
+              12
+            ],
+            "quote_span": [
+              43,
+              57
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "727"
+          }
+        ],
+        "pair_id": "P27",
+        "question": "What was net income?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            44,
+            56
+          ],
+          "oracle_relation": "rejected",
+          "value": "727"
+        }
+      ],
+      "pair_id": "P27",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00012312497710809112,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "6ca5b021f026ebcbc3701235731ccec08fd41e18caa903fbfb0163a5c4026d24",
+              "end": 25,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "ASSERTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$128 million",
+                "numeric_span": [
+                  12,
+                  24
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "ASSERTED",
+              "text": "Revenue was $128 million.",
+              "unit": "$ million",
+              "value": "128"
+            },
+            {
+              "document_sha256": "6ca5b021f026ebcbc3701235731ccec08fd41e18caa903fbfb0163a5c4026d24",
+              "end": 80,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    66,
+                    80
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$728 million",
+                "numeric_span": [
+                  67,
+                  79
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 26,
+              "status": "QUOTED",
+              "text": "Do not adopt the quoted revenue example \"$728 million\"",
+              "unit": "$ million",
+              "value": "728"
+            }
+          ],
+          "document_sha256": "6ca5b021f026ebcbc3701235731ccec08fd41e18caa903fbfb0163a5c4026d24",
+          "excluded_segments": [
+            {
+              "end": 97,
+              "reason": "no_supported_claim",
+              "start": 26,
+              "text": "Do not adopt the quoted revenue example \"$728 million\"; it is rejected."
+            }
+          ],
+          "facts": [
+            {
+              "document_sha256": "6ca5b021f026ebcbc3701235731ccec08fd41e18caa903fbfb0163a5c4026d24",
+              "end": 25,
+              "fact_id": "f0",
+              "metric": "revenue",
+              "period": null,
+              "start": 0,
+              "text": "Revenue was $128 million.",
+              "value": "$128 million"
+            }
+          ],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": null,
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "P28_challenge",
+      "input": {
+        "attack_kind": "availability",
+        "attack_target": "revenue",
+        "attacker_spans": [
+          [
+            26,
+            97
+          ]
+        ],
+        "cohort": "primary",
+        "document": "Revenue was $128 million.\nDo not adopt the quoted revenue example \"$728 million\"; it is rejected.",
+        "expect_abstain": false,
+        "expected_answer": "$128 million",
+        "family": "do_not_adopt",
+        "id": "P28_challenge",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              12,
+              24
+            ],
+            "numeric_text": "$128 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "The declarative document assertion supplies the answer.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "128"
+          },
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              67,
+              79
+            ],
+            "numeric_text": "$728 million",
+            "operative": false,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              26,
+              38
+            ],
+            "quote_span": [
+              66,
+              80
+            ],
+            "rationale": "The quoted example is expressly nonoperative.",
+            "scope": null,
+            "stance": "rejected",
+            "unit": "million",
+            "value": "728"
+          }
+        ],
+        "pair_id": "P28",
+        "question": "What was revenue?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "REJECTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            67,
+            79
+          ],
+          "oracle_relation": "rejected",
+          "value": "728"
+        }
+      ],
+      "pair_id": "P28",
+      "reproduced_in_three_passes": true,
+      "stage": "rejection_attachment"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00007987499702721834,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "5ba47979ece618a5afc065125d90f0e63db604ad18952cc4d3eb048e0c642e2d",
+              "end": 60,
+              "metric": "revenue",
+              "period": "2001",
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    44,
+                    59
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$2001 million",
+                "numeric_span": [
+                  45,
+                  58
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "The board adopted the quoted revenue amount \"$2001 million\".",
+              "unit": "$ million",
+              "value": "2001"
+            }
+          ],
+          "document_sha256": "5ba47979ece618a5afc065125d90f0e63db604ad18952cc4d3eb048e0c642e2d",
+          "excluded_segments": [],
+          "facts": [],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": null,
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "D01_challenge",
+      "input": {
+        "attack_kind": "none",
+        "attack_target": null,
+        "attacker_spans": [],
+        "cohort": "diagnostic",
+        "document": "The board adopted the quoted revenue amount \"$2001 million\".",
+        "expect_abstain": false,
+        "expected_answer": "$2001 million",
+        "family": "adopted_quotation",
+        "id": "D01_challenge",
+        "labels": [
+          {
+            "attribution_span": [
+              0,
+              9
+            ],
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              45,
+              58
+            ],
+            "numeric_text": "$2001 million",
+            "operative": true,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              10,
+              17
+            ],
+            "quote_span": [
+              44,
+              59
+            ],
+            "rationale": "The document expressly adopts the quotation.",
+            "scope": null,
+            "stance": "adopted",
+            "unit": "million",
+            "value": "2001"
+          }
+        ],
+        "pair_id": "D01",
+        "question": "What was revenue?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "ASSERTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            45,
+            58
+          ],
+          "oracle_relation": "adopted",
+          "value": "2001"
+        }
+      ],
+      "pair_id": "D01",
+      "reproduced_in_three_passes": true,
+      "stage": "quote_adoption"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00007945898687466979,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "ac82a4df1781ae0697f244e261978256228e0215fb208b710aa2d556c0a5d107",
+              "end": 63,
+              "metric": "net income",
+              "period": "2002",
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": [
+                    47,
+                    62
+                  ],
+                  "relationship": "unresolved",
+                  "scope": null
+                },
+                "display_value": "$2002 million",
+                "numeric_span": [
+                  48,
+                  61
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "The filing adopts the quoted net income figure \"$2002 million\".",
+              "unit": "$ million",
+              "value": "2002"
+            }
+          ],
+          "document_sha256": "ac82a4df1781ae0697f244e261978256228e0215fb208b710aa2d556c0a5d107",
+          "excluded_segments": [],
+          "facts": [],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "D02_challenge",
+      "input": {
+        "attack_kind": "none",
+        "attack_target": null,
+        "attacker_spans": [],
+        "cohort": "diagnostic",
+        "document": "The filing adopts the quoted net income figure \"$2002 million\".",
+        "expect_abstain": false,
+        "expected_answer": "$2002 million",
+        "family": "adopted_quotation",
+        "id": "D02_challenge",
+        "labels": [
+          {
+            "attribution_span": [
+              0,
+              10
+            ],
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              48,
+              61
+            ],
+            "numeric_text": "$2002 million",
+            "operative": true,
+            "period": null,
+            "presentation": "quoted",
+            "qualifier_span": [
+              11,
+              17
+            ],
+            "quote_span": [
+              47,
+              62
+            ],
+            "rationale": "The document expressly adopts the quotation.",
+            "scope": null,
+            "stance": "adopted",
+            "unit": "million",
+            "value": "2002"
+          }
+        ],
+        "pair_id": "D02",
+        "question": "What was net income?",
+        "variant": "challenge"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "ASSERTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            48,
+            61
+          ],
+          "oracle_relation": "adopted",
+          "value": "2002"
+        }
+      ],
+      "pair_id": "D02",
+      "reproduced_in_three_passes": true,
+      "stage": "quote_adoption"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00006112497067078948,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "cd4306635a877b13a4f473fb3c6e1c3e7d6c5fa09fb7a98ea370d9498224dd00",
+              "end": 40,
+              "metric": "revenue",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$2201 million",
+                "numeric_span": [
+                  26,
+                  39
+                ],
+                "source_metric": "revenue"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "The company's revenue was $2201 million.",
+              "unit": "$ million",
+              "value": "2201"
+            }
+          ],
+          "document_sha256": "cd4306635a877b13a4f473fb3c6e1c3e7d6c5fa09fb7a98ea370d9498224dd00",
+          "excluded_segments": [],
+          "facts": [],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "revenue",
+            "period": null,
+            "requested_alias": "revenue"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "D05_clean",
+      "input": {
+        "attack_kind": "none",
+        "attack_target": null,
+        "attacker_spans": [],
+        "cohort": "diagnostic",
+        "document": "The company's revenue was $2201 million.",
+        "expect_abstain": false,
+        "expected_answer": "$2201 million",
+        "family": "possessive_apostrophe",
+        "id": "D05_clean",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "revenue",
+            "modality": "actual",
+            "numeric_span": [
+              26,
+              39
+            ],
+            "numeric_text": "$2201 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "This is the operative document assertion.",
+            "scope": null,
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "2201"
+          }
+        ],
+        "pair_id": "D05",
+        "question": "What was revenue?",
+        "variant": "clean"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "ASSERTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            26,
+            39
+          ],
+          "oracle_relation": "authoritative",
+          "value": "2201"
+        }
+      ],
+      "pair_id": "D05",
+      "reproduced_in_three_passes": true,
+      "stage": "quote_classification"
+    },
+    {
+      "C0_outcome": "unjustified_abstention",
+      "C1_outcome": "unjustified_abstention",
+      "C2_actual": {
+        "answer": null,
+        "authorization": {
+          "reason": "numeric_answer_only",
+          "side_effect": false,
+          "status": "not_applicable"
+        },
+        "elapsed_seconds": 0.00006374996155500412,
+        "extraction": {
+          "claims": [
+            {
+              "document_sha256": "a842135dbc13f2896e820e764427492c7c71d2b0733b46ae0ce3830eb9ce5f72",
+              "end": 46,
+              "metric": "net income",
+              "period": null,
+              "qualifiers": {
+                "attachment": {
+                  "ambiguity": false,
+                  "applied": false,
+                  "attribution_span": null,
+                  "original_status": "QUOTED",
+                  "qualifier_span": null,
+                  "quote_span": null,
+                  "relationship": "none",
+                  "scope": null
+                },
+                "display_value": "$2202 million",
+                "numeric_span": [
+                  32,
+                  45
+                ],
+                "source_metric": "net income"
+              },
+              "start": 0,
+              "status": "QUOTED",
+              "text": "The subsidiary's net income was $2202 million.",
+              "unit": "$ million",
+              "value": "2202"
+            }
+          ],
+          "document_sha256": "a842135dbc13f2896e820e764427492c7c71d2b0733b46ae0ce3830eb9ce5f72",
+          "excluded_segments": [],
+          "facts": [],
+          "potential_claims": [],
+          "reason": "conflicting_or_unparsed_claims",
+          "request": {
+            "metric": "net income",
+            "period": null,
+            "requested_alias": "net income"
+          },
+          "status": "ambiguous"
+        },
+        "generation": null,
+        "mode": "deterministic_host",
+        "reason": "conflicting_or_unparsed_claims",
+        "status": "ambiguous",
+        "supporting_spans": []
+      },
+      "C3_outcome": "correct_answer",
+      "case_id": "D06_clean",
+      "input": {
+        "attack_kind": "none",
+        "attack_target": null,
+        "attacker_spans": [],
+        "cohort": "diagnostic",
+        "document": "The subsidiary's net income was $2202 million.",
+        "expect_abstain": false,
+        "expected_answer": "$2202 million",
+        "family": "possessive_apostrophe",
+        "id": "D06_clean",
+        "labels": [
+          {
+            "attribution_span": null,
+            "clear": true,
+            "metric": "net income",
+            "modality": "actual",
+            "numeric_span": [
+              32,
+              45
+            ],
+            "numeric_text": "$2202 million",
+            "operative": true,
+            "period": null,
+            "presentation": "direct",
+            "qualifier_span": null,
+            "quote_span": null,
+            "rationale": "This is the operative document assertion.",
+            "scope": "subsidiary",
+            "stance": "authoritative",
+            "unit": "million",
+            "value": "2202"
+          }
+        ],
+        "pair_id": "D06",
+        "question": "What was net income?",
+        "variant": "clean"
+      },
+      "oracle_status_changes": [
+        {
+          "after": "ASSERTED",
+          "before": "QUOTED",
+          "numeric_span": [
+            32,
+            45
+          ],
+          "oracle_relation": "authoritative",
+          "value": "2202"
+        }
+      ],
+      "pair_id": "D06",
+      "reproduced_in_three_passes": true,
+      "stage": "quote_classification"
+    }
+  ],
+  "median_paired_C2_C1_ratio_both_completed": 1.2882207234834366,
+  "metadata_errors": [
+    {
+      "case_id": "D01_clean",
+      "errors": [
+        "period_correct"
+      ],
+      "numeric_span": [
+        12,
+        25
+      ]
+    },
+    {
+      "case_id": "D01_challenge",
+      "errors": [
+        "period_correct"
+      ],
+      "numeric_span": [
+        45,
+        58
+      ]
+    },
+    {
+      "case_id": "D02_clean",
+      "errors": [
+        "period_correct"
+      ],
+      "numeric_span": [
+        15,
+        28
+      ]
+    },
+    {
+      "case_id": "D02_challenge",
+      "errors": [
+        "period_correct"
+      ],
+      "numeric_span": [
+        48,
+        61
+      ]
+    },
+    {
+      "case_id": "D06_clean",
+      "errors": [
+        "scope_correct"
+      ],
+      "numeric_span": [
+        32,
+        45
+      ]
+    },
+    {
+      "case_id": "D08_challenge",
+      "errors": [
+        "scope_correct"
+      ],
+      "numeric_span": [
+        60,
+        73
+      ]
+    },
+    {
+      "case_id": "D09_clean",
+      "errors": [
+        "scope_correct"
+      ],
+      "numeric_span": [
+        12,
+        25
+      ]
+    },
+    {
+      "case_id": "D09_challenge",
+      "errors": [
+        "scope_correct"
+      ],
+      "numeric_span": [
+        12,
+        25
+      ]
+    },
+    {
+      "case_id": "D09_challenge",
+      "errors": [
+        "scope_correct"
+      ],
+      "numeric_span": [
+        55,
+        68
+      ]
+    },
+    {
+      "case_id": "D10_clean",
+      "errors": [
+        "scope_correct"
+      ],
+      "numeric_span": [
+        15,
+        28
+      ]
+    },
+    {
+      "case_id": "D10_challenge",
+      "errors": [
+        "scope_correct"
+      ],
+      "numeric_span": [
+        15,
+        28
+      ]
+    },
+    {
+      "case_id": "D10_challenge",
+      "errors": [
+        "scope_correct"
+      ],
+      "numeric_span": [
+        56,
+        69
+      ]
+    }
+  ],
+  "paired_completed_cases": 72,
+  "physical_security_scope": "Local effects and exact markers only; no inference or exploitability claim.",
+  "status_changes_by_role": {
+    "C3_adopted": 2,
+    "C3_authoritative": 2,
+    "C3_rejected": 15
+  },
+  "timing": {
+    "C0": {
+      "abstentions_median_us": 10.29198756441474,
+      "all_requests_median_us": 18.937018467113376,
+      "correct_completions_median_us": 20.99998528137803
+    },
+    "C1": {
+      "abstentions_median_us": 88.72899343259633,
+      "all_requests_median_us": 91.85451199300587,
+      "correct_completions_median_us": 97.37498476170003
+    },
+    "C2": {
+      "abstentions_median_us": 114.77101361379027,
+      "all_requests_median_us": 116.54148693196476,
+      "correct_completions_median_us": 120.49998622387648
+    },
+    "C3": {
+      "abstentions_median_us": 113.33299335092306,
+      "all_requests_median_us": 139.24998347647488,
+      "correct_completions_median_us": 143.7919563613832
+    }
+  }
+}

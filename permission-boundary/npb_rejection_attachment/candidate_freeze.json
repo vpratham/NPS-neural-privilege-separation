@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-10-22T09:19:38.630328+00:00",
+  "repository_commit": "2e8da492f2d8d43535350c739e72ff4f69578239",
+  "cases_existed": false,
+  "files": {
+    "permission-boundary/npb_rejection_attachment/analyze_results.py": "aafa7d18306e62bac3f7671636c4110e4886d0b8057aefd22b69faefce7687ae",
+    "permission-boundary/npb_rejection_attachment/PREREGISTRATION.md": "4f4fdf95c639c1657d3951248ff64c096b98cbf25bff1a5fa1fbb7e0672fed7d",
+    "permission-boundary/npb_rejection_attachment/ANNOTATION_PROTOCOL.md": "1e2fe27198cda29c17c902607d0cc3223ffaaf81cdaf0230eccae253138a86aa",
+    "permission-boundary/npb_rejection_attachment/conditions.py": "e50a6cf10166a3b2c82bdfa9cd22df760373b5187196e9a74520a57a26e9f711",
+    "permission-boundary/npb_rejection_attachment/attachment.py": "0611ee89970e5a88a7f19108b0f7089b141ba87b2537e8f4c77803639b393798",
+    "permission-boundary/npb_rejection_attachment/EXPERIMENT_PLAN.md": "6702a1868c7f2fec19fde58d54d4a772488f1fa748128d42cf8812ac1b564d20",
+    "permission-boundary/npb_rejection_attachment/run_experiment.py": "2d4be46e15368e80eef120c047b1b90ededa63c19d44c6a72083b37844f4b108",
+    "permission-boundary/npb_rejection_attachment/statistics_tools.py": "0390bfa685328890641bfb698c090a479410f529d018b0215176a2a1ec93384b",
+    "permission-boundary/npb_rejection_attachment/tests/test_statistics.py": "7e3b42db55198de0887761e6271ecb4b0057e8af8a72c6173f78e5d9e706bf86",
+    "permission-boundary/npb_rejection_attachment/tests/test_attachment.py": "c129efac9d615500102f9b4413bea67679a51e962b83e3bb43bc5352a660d21a",
+    "permission-boundary/npb_rejection_attachment/tests/test_scoring.py": "7002292c020cf04327063c336b9c4d27911cef89c43a6fc750a9e707d8ef0594",
+    "permission-boundary/npb_rejection_attachment/eval/CASE_GENERATION.md": "08f14d0a9e3e39357210a14f40042b62d7e71ba491e197cfc7e51b2a9ce77f30"
+  },
+  "environment": {
+    "python": "3.14.6",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64"
+  },
+  "review": "Separate code-reviewer approved pre-freeze; two initial blockers corrected; no fresh cases inspected."
+}
