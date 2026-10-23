@@ -1,0 +1,11 @@
+# Independent source-only agent review
+
+Reviewed records SHA256 `e638caeff81ae35700cbfc4d7025b9c34c8c798d9bb3275b52d6f27de98d9c61`. The separate reviewer read only generator/design, source records, packets/keys and annotation protocol, without defense code, previous reports or condition outputs. This is **agent review, not human annotation**.
+
+Verified 856 records, 428 pairs, 400 unique block/container/distance/conflict challenge cells, 20 no-competing controls and eight possessive pairs. Packet units: 428 each; private mappings cover all 856 IDs once, with 424 singleton units and four groups of 108 literal duplicates. All forms are blank and omit labels/factors/splits/expected spans/outcomes; mappings match source text.
+
+Numerical answers, rejected/genuine/adopted stances and justified abstentions are internally consistent with task rules. Neutral-quote abstention follows an explicit conservative rule rather than quotation alone. All 400 actual assertions remain unchanged first paragraphs; A varies the competing target. All monetary spans and competing quote/qualifier/source/attribution intervals pass source slicing. Neutral and adopted competing claims are quoted across all A levels; quoted genuine conflicts explicitly declare operative authority. Qualifiers have singular referents.
+
+Eight control metadata omissions remain: quoted no-competitor controls pair-103/208/313/418-challenge omit “The company record” attribution/source intervals; multiline controls pair-104/209/314/419-challenge omit “Company record:” attribution/source intervals. These do not change task answers or numeric/stance labels. They are retained as explicitly unavailable metadata; no complete source-attribution gate or accuracy is claimed.
+
+Confounds retained: quotation and stance are semantically related; parenthetical rendering differs by quoted versus direct condition; distance necessarily changes punctuation/filler; split wording and block values are coupled. All 1,256 labels are source-clear under the provisional rules, so genuine ambiguous-attribution labeling is not exercised, although task-level conflict/abstention is. No human annotation, comparator execution or implementation inspection occurred during this review.

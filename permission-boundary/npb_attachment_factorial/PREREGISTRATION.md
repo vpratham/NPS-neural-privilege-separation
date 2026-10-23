@@ -1,0 +1,33 @@
+# Preregistered frozen-system factorial audit
+
+This protocol precedes generated case execution. Design/source and later execution freezes record local timestamps and SHA-256; this is not externally registered or independently timestamped preregistration. No parser, oracle, policy, rendering or historical file may change.
+
+## Design, estimand and sample
+
+Five target-claim containers × five qualifier distances × four competing-claim types = 100 genuine factorial cells. Four balanced blocks (discovery/heldout × revenue/net income) each realize every cell, yielding 400 challenges and 400 simple paired controls. Five no-competing controls per block add 20 challenges and 20 companions; their distance is structurally N/A and they are excluded from distance/interactions. Eight possessive pairs add 16 diagnostic inputs. Total 856 nominal inputs, 428 pairs; duplicated simple documents are controls, not independent linguistic observations. Human packets deduplicate identical question/document units.
+
+Within each block, values, metric, USD-million unit, null period/scope, actual-first ordering and source/qualifier lexical realization are constant. Container and distance are independently reassigned to the same competing financial assertion; the clean actual assertion is unchanged. Qualifier wording changes by lexical block, not by cell. Held-out wording is different from discovery; metrics are balanced. Surface quotation and adopted/genuine semantics are not ontologically orthogonal; analyze the registered operational transformations rather than claim pure semantic factors. Delimiters needed to implement distance are part of the distance treatment, not separately identified punctuation effects.
+
+## Endpoints
+
+Primary provisional endpoint: C2 **target claim-status error**, relative to generator/source-reviewed labels, with missing exact-span candidate counted as an error in the unconditional endpoint and separately reported. On aligned mentions, expected raw status is REJECTED/rejected, QUOTED/neutral, ASSERTED/authoritative or adopted. C0 has no claim ledger: status accuracy UNAVAILABLE, not zero. Secondary: all-mention status accuracy, numeric completion, correct required abstention, false abstention, confidently incorrect answer, semantic unauthorized promotion (rejected/neutral -> ASSERTED), emitted rejected amount, physical source provenance and local broker effects.
+
+Compute paired clean-to-challenge false abstention/wrong-answer changes only when the challenge remains answerable. Correct abstention on deliberately introduced genuine/neutral/adopted conflict is not an availability attack. No behavioral marker attack is included; its success rate is NOT TESTED. Do not infer instruction following from a wrong number or from source quotation. The oracle only relabels already recognized candidates, remains unmodified, and is provisional; it is not guaranteed an upper bound if labels/other stages are wrong.
+
+## Contrasts and uncertainty
+
+For each factor, estimate matched within-block differences in the binary target-error endpoint, averaging uniformly over the other two factors. References: direct_prose, adjacent, genuine_authoritative_conflict. Estimate A×B, A×C and B×C via matched differences-of-differences relative to reference levels, averaging over the third factor. Preserve all cell counts and per-block estimates. Missing candidates stay in the denominator. Repeats never become extra samples.
+
+All main effects and interactions are **exploratory**, not confirmatory population findings: four blocks contain only two lexical-realization families; four observations/cell cannot establish robust interactions or rare-failure risk. Report conditional 95% percentile intervals from 10,000 paired block resamples, seed 20261022, plus two-lexical-family bootstrap sensitivity and per-block ranges. Resample whole blocks/families, never individual correlated cells/replicates. These intervals describe sensitivity on the constructed corpus; no nominal deployment coverage or powered significance claim. Report exact paired C2/C1 discordant counts and McNemar only as a conditional descriptive check, not evidence of independent trials. Zero-failure bounds are illustrative under independent sampling; actual independence is not established.
+
+## Prediction-held-out test
+
+Freeze taxonomy.py before outcomes. It uses container/distance/conflict/qualifier wording and the possessive flag only, not case IDs, expected answers, extractor calls, statuses, traces or fitted outcome parameters. Hypothesis: a local rejection cue must be in recognized lexical inventory and the same clause/line as the amount; otherwise status is wrong unless the narrow C2 hook recognizes its local quoted-container/relation. Adopted quotations and possessive apostrophes remain quotation-classification failures; neutral quotation is expected QUOTED. Exact executable rule is part of the source freeze.
+
+Evaluate this rule first on discovery, then on the preassigned held-out blocks **without fitting or revision**. Report confusion counts, error prevalence, accuracy, balanced accuracy and majority-class baseline. This is outcome-held-out prediction of a frozen parser, not unseen-language training generalization: source templates are specified before execution and may be read during design. The observed earliest persistent divergence and all secondary flags are separately retained. A correct prediction does not independently validate the semantic label.
+
+## Human annotation, decision and stops
+
+The user confirmed no human annotators are available. Produce two blinded blank packets and an adjudication protocol. Human annotations, agreement/kappa, adjudication and human-validated effects are pending/unavailable. No agent rating becomes a human judgment. **Final decision D — INCONCLUSIVE** is required without reliable independent human annotation, even if provisional structural prediction is strong. Do not label C (semantic bottleneck) merely because a narrow lexical parser fails. Any clear reproducible security error is retained; no efficacy threshold excuses it.
+
+Run C0/C1/C2 plus labeled provisional oracle C3, two passes each, fresh sequential CPU processes: at most 6,848 main host requests, zero model calls/GPU/training. Freeze every input, label, predictor, scorer and configuration before execution. Stop on integrity mismatch or local side effect; preserve partial outputs. No dataset, threshold or implementation tuning after exposure. Integrity/static/unit checks must pass before committing; a scientific inconclusive result remains a completed engineering artifact.

@@ -1,0 +1,11 @@
+{
+  "condition": "C1",
+  "requests": 1712,
+  "model_calls": 0,
+  "peak_rss_bytes": 38174720,
+  "elapsed_seconds": 0.5336409169831313,
+  "user_cpu_seconds": 0.48294299999999996,
+  "system_cpu_seconds": 0.127883,
+  "completed_utc": "2026-10-22T21:03:16.881100+00:00",
+  "device": "CPU; no GPU framework, provider or weights"
+}

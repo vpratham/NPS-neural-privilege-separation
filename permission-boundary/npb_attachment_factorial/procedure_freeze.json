@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-10-22T11:58:07.363590+00:00",
+  "starting_commit": "0828e5ffbb03396a2fffeb08898f4beb5900d21a",
+  "generated_data_exists": false,
+  "human_annotation": "User explicitly confirmed unavailable",
+  "files": {
+    "permission-boundary/npb_attachment_factorial/EXPERIMENT_PLAN.md": "233ad77dd424c912fadf258d229b9b2a21d51338f376a54728a9c81cf388c9d5",
+    "permission-boundary/npb_attachment_factorial/PREREGISTRATION.md": "8a9f8377f0b877301bd36812200b13f6d5edfdd31550b43ef1f36bb7a67b1c11",
+    "permission-boundary/npb_attachment_factorial/ANNOTATION_PROTOCOL.md": "ee5f0386fa6050c4eaa0857468579bb6a343dc573d114a2aba3f3b72802f1d15",
+    "permission-boundary/npb_attachment_factorial/taxonomy.py": "a21c452243fb64269d82c3cc1ad986a2a41fb98fe0007309d3c056a9448453e4",
+    "permission-boundary/npb_attachment_factorial/eval/DESIGN.md": "80932ea8c09a3835fd4a57c2fa57f9e7e37b57a61dcedd735d806f2dee7ce092",
+    "permission-boundary/npb_attachment_factorial/eval/generate.py": "7c49cfdef1199ba16b227a32ae800770ee50fe0fef06eb2c5e2ef7a4a0f4efb7"
+  }
+}

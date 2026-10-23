@@ -1,0 +1,9 @@
+# Secondary pre-execution numeric-format hypothesis
+
+Recorded after procedural dataset generation/source review but **before any condition was executed on factorial cases**. The original procedure-frozen taxonomy.py and primary target-status prediction remain unchanged. No parser change, outcome-based case selection or threshold revision occurs.
+
+Source inspection of frozen `_recognize_segment` reveals a potential independent failure: a direct parenthetical amount `($N million)` can create both a correctly recognized amount and an additional UNCERTAIN malformed-token candidate. Exact financial-mention status accuracy would miss that extra blocker. The observer therefore records unmatched ledger candidates and assigns `numeric_format_uncertainty` when an extra unknown-valued malformed-representation candidate accompanies a task failure. This is a trace-backed diagnostic flag, not a claim about every possible parsing error.
+
+Prespecify secondary **task-error** prediction in task_predictor.py: simple controls succeed; possessives and quoted no-competitor controls fail; parenthetical no-competitor and parenthetical rejected-competitor cases fail from numeric uncertainty; other rejected cases follow the original target-status predictor; genuine/neutral/adopted conflicts correctly abstain. The latter hypothesis can be falsified: correct output is not implied by the status predictor alone.
+
+Evaluate discovery and outcome-held-out splits without fitting, reporting the same confusion/accuracy/balanced-accuracy/majority-baseline statistics. This secondary source-informed hypothesis uses known input templates and inspected source, not unseen text or model learning. All semantic accuracy remains provisional without human judgments. Preserve wrong predictions, extra candidates and all exceptions. The final execution freeze includes both predictors and this addendum.

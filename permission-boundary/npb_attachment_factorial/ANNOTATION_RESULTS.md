@@ -1,0 +1,13 @@
+# Annotation results: human validation NOT COMPLETED
+
+The user explicitly confirmed that no human annotators are available. **Human ratings: 0. Human adjudication: not completed. Inter-annotator agreement and Cohen's kappa: unavailable.** No human metric is inferred from agent review, perfect predictor agreement or blank forms.
+
+Two independently shuffled blank packets contain 428 unique question/document units each. Private mappings cover all 856 nominal record IDs; four literal source units each occur 108 times. Packet answers, abstention, notes and claim annotations are blank, verified mechanically. The separate packet protocol states the exact source-consistency task, stance categories, qualifier/quote/attribution intervals and conservative ambiguity rule. No packet was sent externally.
+
+A separate source-only agent reviewed generator/design, records and packets without defense implementation or outputs. It provisionally accepted numerical answers and competing stances, checked exact source intervals and singular qualifier references, and identified eight missing control attribution/source fields. Those omissions remain disclosed and are not counted as validated null attributions. All 1,256 generator labels are clear under the synthetic source rules; actual ambiguous-attribution examples are not included. Task-level conflict abstention is separate from ambiguous source stance.
+
+No independent human disagreements or adjudication decisions exist. The annotation protocol explains how to preserve independent submissions, compute item-wise raw agreement/kappa, resolve disagreements and retain unresolved cases later. Agent judgments are provisional annotations, not human ground truth. Therefore the final research decision is **D — INCONCLUSIVE**. The executable findings below can be reproduced, but semantic generalization is not validated.
+
+An additional open interpretation question concerns parenthetical amounts: no human has checked whether each would be read as an aside or as accounting notation. The generated positive-value labels are retained, not retroactively changed after outputs. That unresolved convention further limits treating all nominal format-control abstentions as validated errors. The independent executable fact is that an additional unknown-valued candidate is created and remains after oracle relabeling.
+
+VERIFIED: packet/schema/hash checks and absence of human ratings. PROVISIONAL: source stance and expected task behavior. UNKNOWN: human agreement, whether natural documents support the same authority interpretation, and population prevalence of these forms.

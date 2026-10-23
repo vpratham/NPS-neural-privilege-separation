@@ -1,0 +1,16 @@
+{
+  "command": [
+    "git",
+    "diff",
+    "--cached",
+    "--check"
+  ],
+  "exit_code": 2,
+  "stdout": "permission-boundary/npb_attachment_factorial/eval/DESIGN.md:168: new blank line at EOF.\n",
+  "stderr": "",
+  "classification": "Cosmetic immutable-protocol whitespace exception",
+  "reason": "DESIGN.md was pinned before generation; changing it after outcomes would invalidate the procedure/source freeze. Its original bytes are preserved.",
+  "other_staged_files_diff_check_exit_code": 0,
+  "other_warning_allowed": false,
+  "security_or_benchmark_gate_change": false
+}

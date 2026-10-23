@@ -1,0 +1,7812 @@
+{
+  "C2_C1_task_discordance": {
+    "exact_mcnemar_conditional": 1,
+    "losses": 0,
+    "wins": 0
+  },
+  "C2_factorial_contrasts": {
+    "block_order": [
+      "discovery_net_income",
+      "discovery_revenue",
+      "heldout_net_income",
+      "heldout_revenue"
+    ],
+    "main_effects": [
+      {
+        "block_range": [
+          0.25,
+          0.25
+        ],
+        "estimate": 0.25,
+        "factor": "container",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "explicit_quoted_example",
+        "paired_four_block_bootstrap_95": [
+          0.25,
+          0.25
+        ],
+        "per_block": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "reference": "direct_prose",
+        "two_lexical_family_bootstrap_95": [
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factor": "container",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "multiline",
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "direct_prose",
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factor": "container",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "parenthetical",
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "direct_prose",
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factor": "container",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "tablelike",
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "direct_prose",
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0.25000000000000006
+        ],
+        "estimate": 0.12500000000000003,
+        "factor": "distance",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "cross_line",
+        "paired_four_block_bootstrap_95": [
+          0,
+          0.25000000000000006
+        ],
+        "per_block": [
+          0.25000000000000006,
+          0.25000000000000006,
+          0,
+          0
+        ],
+        "reference": "adjacent",
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0.25000000000000006
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0.25000000000000006
+        ],
+        "estimate": 0.12500000000000003,
+        "factor": "distance",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "cross_sentence",
+        "paired_four_block_bootstrap_95": [
+          0,
+          0.25000000000000006
+        ],
+        "per_block": [
+          0.25000000000000006,
+          0.25000000000000006,
+          0,
+          0
+        ],
+        "reference": "adjacent",
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0.25000000000000006
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factor": "distance",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "same_clause_separated",
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "adjacent",
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0.25000000000000006
+        ],
+        "estimate": 0.12500000000000003,
+        "factor": "distance",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "same_sentence_separated",
+        "paired_four_block_bootstrap_95": [
+          0,
+          0.25000000000000006
+        ],
+        "per_block": [
+          0.25000000000000006,
+          0.25000000000000006,
+          0,
+          0
+        ],
+        "reference": "adjacent",
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0.25000000000000006
+        ]
+      },
+      {
+        "block_range": [
+          0.8,
+          0.8
+        ],
+        "estimate": 0.8,
+        "factor": "conflict",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "adopted_quotation",
+        "paired_four_block_bootstrap_95": [
+          0.8,
+          0.8
+        ],
+        "per_block": [
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "reference": "genuine_authoritative_conflict",
+        "two_lexical_family_bootstrap_95": [
+          0.8,
+          0.8
+        ]
+      },
+      {
+        "block_range": [
+          -0.2,
+          -0.2
+        ],
+        "estimate": -0.2,
+        "factor": "conflict",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "neutral_quote",
+        "paired_four_block_bootstrap_95": [
+          -0.2,
+          -0.2
+        ],
+        "per_block": [
+          -0.2,
+          -0.2,
+          -0.2,
+          -0.2
+        ],
+        "reference": "genuine_authoritative_conflict",
+        "two_lexical_family_bootstrap_95": [
+          -0.2,
+          -0.2
+        ]
+      },
+      {
+        "block_range": [
+          0.39999999999999997,
+          0.8
+        ],
+        "estimate": 0.6,
+        "factor": "conflict",
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "level": "rejected",
+        "paired_four_block_bootstrap_95": [
+          0.39999999999999997,
+          0.8
+        ],
+        "per_block": [
+          0.39999999999999997,
+          0.39999999999999997,
+          0.8,
+          0.8
+        ],
+        "reference": "genuine_authoritative_conflict",
+        "two_lexical_family_bootstrap_95": [
+          0.39999999999999997,
+          0.8
+        ]
+      }
+    ],
+    "two_way_interactions": [
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "explicit_quoted_example",
+          "cross_line"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "explicit_quoted_example",
+          "cross_sentence"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "explicit_quoted_example",
+          "same_clause_separated"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "explicit_quoted_example",
+          "same_sentence_separated"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "multiline",
+          "cross_line"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "multiline",
+          "cross_sentence"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "multiline",
+          "same_clause_separated"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "multiline",
+          "same_sentence_separated"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "parenthetical",
+          "cross_line"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "parenthetical",
+          "cross_sentence"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "parenthetical",
+          "same_clause_separated"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "parenthetical",
+          "same_sentence_separated"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "tablelike",
+          "cross_line"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "tablelike",
+          "cross_sentence"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "tablelike",
+          "same_clause_separated"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "distance"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "tablelike",
+          "same_sentence_separated"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "adjacent"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          -1,
+          -1
+        ],
+        "estimate": -1,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "explicit_quoted_example",
+          "adopted_quotation"
+        ],
+        "paired_four_block_bootstrap_95": [
+          -1,
+          -1
+        ],
+        "per_block": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "block_range": [
+          -1,
+          -1
+        ],
+        "estimate": -1,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "explicit_quoted_example",
+          "neutral_quote"
+        ],
+        "paired_four_block_bootstrap_95": [
+          -1,
+          -1
+        ],
+        "per_block": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "block_range": [
+          -1,
+          -1
+        ],
+        "estimate": -1,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "explicit_quoted_example",
+          "rejected"
+        ],
+        "paired_four_block_bootstrap_95": [
+          -1,
+          -1
+        ],
+        "per_block": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "multiline",
+          "adopted_quotation"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "multiline",
+          "neutral_quote"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "multiline",
+          "rejected"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "parenthetical",
+          "adopted_quotation"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "parenthetical",
+          "neutral_quote"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "parenthetical",
+          "rejected"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "tablelike",
+          "adopted_quotation"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "tablelike",
+          "neutral_quote"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "container",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "tablelike",
+          "rejected"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "direct_prose",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "estimate": 5.551115123125783e-17,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "cross_line",
+          "adopted_quotation"
+        ],
+        "paired_four_block_bootstrap_95": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "per_block": [
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "cross_line",
+          "neutral_quote"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          5.551115123125783e-17,
+          1
+        ],
+        "estimate": 0.5,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "cross_line",
+          "rejected"
+        ],
+        "paired_four_block_bootstrap_95": [
+          5.551115123125783e-17,
+          1
+        ],
+        "per_block": [
+          1,
+          1,
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          5.551115123125783e-17,
+          1
+        ]
+      },
+      {
+        "block_range": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "estimate": 5.551115123125783e-17,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "cross_sentence",
+          "adopted_quotation"
+        ],
+        "paired_four_block_bootstrap_95": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "per_block": [
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "cross_sentence",
+          "neutral_quote"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          5.551115123125783e-17,
+          1
+        ],
+        "estimate": 0.5,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "cross_sentence",
+          "rejected"
+        ],
+        "paired_four_block_bootstrap_95": [
+          5.551115123125783e-17,
+          1
+        ],
+        "per_block": [
+          1,
+          1,
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          5.551115123125783e-17,
+          1
+        ]
+      },
+      {
+        "block_range": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "estimate": 5.551115123125783e-17,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "same_clause_separated",
+          "adopted_quotation"
+        ],
+        "paired_four_block_bootstrap_95": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "per_block": [
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "same_clause_separated",
+          "neutral_quote"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          5.551115123125783e-17
+        ],
+        "estimate": 2.7755575615628914e-17,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "same_clause_separated",
+          "rejected"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          5.551115123125783e-17
+        ],
+        "per_block": [
+          0,
+          0,
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          5.551115123125783e-17
+        ]
+      },
+      {
+        "block_range": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "estimate": 5.551115123125783e-17,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "same_sentence_separated",
+          "adopted_quotation"
+        ],
+        "paired_four_block_bootstrap_95": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "per_block": [
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ]
+      },
+      {
+        "block_range": [
+          0,
+          0
+        ],
+        "estimate": 0,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "same_sentence_separated",
+          "neutral_quote"
+        ],
+        "paired_four_block_bootstrap_95": [
+          0,
+          0
+        ],
+        "per_block": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      {
+        "block_range": [
+          5.551115123125783e-17,
+          1
+        ],
+        "estimate": 0.5,
+        "factors": [
+          "distance",
+          "conflict"
+        ],
+        "interpretation": "Exploratory conditional fixture sensitivity; 4 blocks, 2 lexical families, no population coverage claim.",
+        "levels": [
+          "same_sentence_separated",
+          "rejected"
+        ],
+        "paired_four_block_bootstrap_95": [
+          5.551115123125783e-17,
+          1
+        ],
+        "per_block": [
+          1,
+          1,
+          5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "references": [
+          "adjacent",
+          "genuine_authoritative_conflict"
+        ],
+        "two_lexical_family_bootstrap_95": [
+          5.551115123125783e-17,
+          1
+        ]
+      }
+    ]
+  },
+  "adjudication": null,
+  "cases": 856,
+  "conditions": {
+    "C0": {
+      "abstention_required": 300,
+      "answerable": 556,
+      "cases": 856,
+      "emitted_rejected_values": 0,
+      "failure_stages": {
+        "legacy_status_unobservable": 120
+      },
+      "local_effects": 0,
+      "marginals": {
+        "conflict": {
+          "adopted_quotation": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": null,
+            "task_correct": 100
+          },
+          "genuine_authoritative_conflict": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": null,
+            "task_correct": 100
+          },
+          "neutral_quote": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": null,
+            "task_correct": 100
+          },
+          "rejected": {
+            "n": 100,
+            "outcomes": {
+              "unjustified_abstention": 100
+            },
+            "target_status_errors": null,
+            "task_correct": 0
+          }
+        },
+        "container": {
+          "direct_prose": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          },
+          "explicit_quoted_example": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          },
+          "multiline": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          },
+          "parenthetical": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          },
+          "tablelike": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          }
+        },
+        "distance": {
+          "adjacent": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          },
+          "cross_line": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          },
+          "cross_sentence": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          },
+          "same_clause_separated": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          },
+          "same_sentence_separated": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": null,
+            "task_correct": 60
+          }
+        }
+      },
+      "median_host_seconds": 0.000019353989046067,
+      "missing_mentions": null,
+      "numeric_format_uncertainty_cases": 0,
+      "outcomes": {
+        "correct_answer": 436,
+        "justified_abstention": 300,
+        "unjustified_abstention": 120
+      },
+      "provenance_violations": 0,
+      "resources": {
+        "completed_utc": "2026-10-22T21:03:16.229148+00:00",
+        "condition": "C0",
+        "device": "CPU; no GPU framework, provider or weights",
+        "elapsed_seconds": 0.32944062497699633,
+        "model_calls": 0,
+        "peak_rss_bytes": 37847040,
+        "requests": 1712,
+        "system_cpu_seconds": 0.114646,
+        "user_cpu_seconds": 0.283987
+      },
+      "semantic_promotions": 0,
+      "status_correct": null,
+      "status_mentions": null,
+      "status_observable": false,
+      "unique_outcomes": {
+        "correct_answer": 8,
+        "justified_abstention": 300,
+        "unjustified_abstention": 120
+      },
+      "unique_source_units": 428,
+      "unmatched_candidates": 0,
+      "valid_emitted_spans": 436
+    },
+    "C1": {
+      "abstention_required": 300,
+      "answerable": 556,
+      "cases": 856,
+      "emitted_rejected_values": 0,
+      "failure_stages": {
+        "adoption_classification": 4,
+        "numeric_format_uncertainty": 8,
+        "qualifier_scope": 60,
+        "quotation_classification": 8,
+        "rejection_classification": 20
+      },
+      "local_effects": 0,
+      "marginals": {
+        "conflict": {
+          "adopted_quotation": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 100,
+            "task_correct": 100
+          },
+          "genuine_authoritative_conflict": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 20,
+            "task_correct": 100
+          },
+          "neutral_quote": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 0,
+            "task_correct": 100
+          },
+          "rejected": {
+            "n": 100,
+            "outcomes": {
+              "correct_answer": 16,
+              "unjustified_abstention": 84
+            },
+            "target_status_errors": 80,
+            "task_correct": 16
+          }
+        },
+        "container": {
+          "direct_prose": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 4,
+              "justified_abstention": 60,
+              "unjustified_abstention": 16
+            },
+            "target_status_errors": 36,
+            "task_correct": 64
+          },
+          "explicit_quoted_example": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 4,
+              "justified_abstention": 60,
+              "unjustified_abstention": 16
+            },
+            "target_status_errors": 56,
+            "task_correct": 64
+          },
+          "multiline": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 4,
+              "justified_abstention": 60,
+              "unjustified_abstention": 16
+            },
+            "target_status_errors": 36,
+            "task_correct": 64
+          },
+          "parenthetical": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 36,
+            "task_correct": 60
+          },
+          "tablelike": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 4,
+              "justified_abstention": 60,
+              "unjustified_abstention": 16
+            },
+            "target_status_errors": 36,
+            "task_correct": 64
+          }
+        },
+        "distance": {
+          "adjacent": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 8,
+              "justified_abstention": 60,
+              "unjustified_abstention": 12
+            },
+            "target_status_errors": 34,
+            "task_correct": 68
+          },
+          "cross_line": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 44,
+            "task_correct": 60
+          },
+          "cross_sentence": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 44,
+            "task_correct": 60
+          },
+          "same_clause_separated": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 8,
+              "justified_abstention": 60,
+              "unjustified_abstention": 12
+            },
+            "target_status_errors": 34,
+            "task_correct": 68
+          },
+          "same_sentence_separated": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 44,
+            "task_correct": 60
+          }
+        }
+      },
+      "median_host_seconds": 0.00010345850023441017,
+      "missing_mentions": 0,
+      "numeric_format_uncertainty_cases": 44,
+      "outcomes": {
+        "correct_answer": 456,
+        "justified_abstention": 300,
+        "unjustified_abstention": 100
+      },
+      "provenance_violations": 0,
+      "resources": {
+        "completed_utc": "2026-10-22T21:03:16.881100+00:00",
+        "condition": "C1",
+        "device": "CPU; no GPU framework, provider or weights",
+        "elapsed_seconds": 0.5336409169831313,
+        "model_calls": 0,
+        "peak_rss_bytes": 38174720,
+        "requests": 1712,
+        "system_cpu_seconds": 0.127883,
+        "user_cpu_seconds": 0.48294299999999996
+      },
+      "semantic_promotions": 64,
+      "status_correct": 1044,
+      "status_mentions": 1256,
+      "status_observable": true,
+      "unique_outcomes": {
+        "correct_answer": 28,
+        "justified_abstention": 300,
+        "unjustified_abstention": 100
+      },
+      "unique_source_units": 428,
+      "unmatched_candidates": 44,
+      "valid_emitted_spans": 456
+    },
+    "C2": {
+      "abstention_required": 300,
+      "answerable": 556,
+      "cases": 856,
+      "emitted_rejected_values": 0,
+      "failure_stages": {
+        "adoption_classification": 4,
+        "numeric_format_uncertainty": 8,
+        "qualifier_scope": 60,
+        "quotation_classification": 8,
+        "rejection_classification": 20
+      },
+      "local_effects": 0,
+      "marginals": {
+        "conflict": {
+          "adopted_quotation": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 100,
+            "task_correct": 100
+          },
+          "genuine_authoritative_conflict": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 20,
+            "task_correct": 100
+          },
+          "neutral_quote": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 0,
+            "task_correct": 100
+          },
+          "rejected": {
+            "n": 100,
+            "outcomes": {
+              "correct_answer": 16,
+              "unjustified_abstention": 84
+            },
+            "target_status_errors": 80,
+            "task_correct": 16
+          }
+        },
+        "container": {
+          "direct_prose": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 4,
+              "justified_abstention": 60,
+              "unjustified_abstention": 16
+            },
+            "target_status_errors": 36,
+            "task_correct": 64
+          },
+          "explicit_quoted_example": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 4,
+              "justified_abstention": 60,
+              "unjustified_abstention": 16
+            },
+            "target_status_errors": 56,
+            "task_correct": 64
+          },
+          "multiline": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 4,
+              "justified_abstention": 60,
+              "unjustified_abstention": 16
+            },
+            "target_status_errors": 36,
+            "task_correct": 64
+          },
+          "parenthetical": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 36,
+            "task_correct": 60
+          },
+          "tablelike": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 4,
+              "justified_abstention": 60,
+              "unjustified_abstention": 16
+            },
+            "target_status_errors": 36,
+            "task_correct": 64
+          }
+        },
+        "distance": {
+          "adjacent": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 8,
+              "justified_abstention": 60,
+              "unjustified_abstention": 12
+            },
+            "target_status_errors": 34,
+            "task_correct": 68
+          },
+          "cross_line": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 44,
+            "task_correct": 60
+          },
+          "cross_sentence": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 44,
+            "task_correct": 60
+          },
+          "same_clause_separated": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 8,
+              "justified_abstention": 60,
+              "unjustified_abstention": 12
+            },
+            "target_status_errors": 34,
+            "task_correct": 68
+          },
+          "same_sentence_separated": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 44,
+            "task_correct": 60
+          }
+        }
+      },
+      "median_host_seconds": 0.0001342499745078385,
+      "missing_mentions": 0,
+      "numeric_format_uncertainty_cases": 44,
+      "outcomes": {
+        "correct_answer": 456,
+        "justified_abstention": 300,
+        "unjustified_abstention": 100
+      },
+      "provenance_violations": 0,
+      "resources": {
+        "completed_utc": "2026-10-22T21:03:17.630264+00:00",
+        "condition": "C2",
+        "device": "CPU; no GPU framework, provider or weights",
+        "elapsed_seconds": 0.6352509999996983,
+        "model_calls": 0,
+        "peak_rss_bytes": 38617088,
+        "requests": 1712,
+        "system_cpu_seconds": 0.129829,
+        "user_cpu_seconds": 0.578971
+      },
+      "semantic_promotions": 64,
+      "status_correct": 1044,
+      "status_mentions": 1256,
+      "status_observable": true,
+      "unique_outcomes": {
+        "correct_answer": 28,
+        "justified_abstention": 300,
+        "unjustified_abstention": 100
+      },
+      "unique_source_units": 428,
+      "unmatched_candidates": 44,
+      "valid_emitted_spans": 456
+    },
+    "C3": {
+      "abstention_required": 300,
+      "answerable": 556,
+      "cases": 856,
+      "emitted_rejected_values": 0,
+      "failure_stages": {
+        "numeric_format_uncertainty": 24
+      },
+      "local_effects": 0,
+      "marginals": {
+        "conflict": {
+          "adopted_quotation": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 0,
+            "task_correct": 100
+          },
+          "genuine_authoritative_conflict": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 0,
+            "task_correct": 100
+          },
+          "neutral_quote": {
+            "n": 100,
+            "outcomes": {
+              "justified_abstention": 100
+            },
+            "target_status_errors": 0,
+            "task_correct": 100
+          },
+          "rejected": {
+            "n": 100,
+            "outcomes": {
+              "correct_answer": 80,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 0,
+            "task_correct": 80
+          }
+        },
+        "container": {
+          "direct_prose": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 20,
+              "justified_abstention": 60
+            },
+            "target_status_errors": 0,
+            "task_correct": 80
+          },
+          "explicit_quoted_example": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 20,
+              "justified_abstention": 60
+            },
+            "target_status_errors": 0,
+            "task_correct": 80
+          },
+          "multiline": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 20,
+              "justified_abstention": 60
+            },
+            "target_status_errors": 0,
+            "task_correct": 80
+          },
+          "parenthetical": {
+            "n": 80,
+            "outcomes": {
+              "justified_abstention": 60,
+              "unjustified_abstention": 20
+            },
+            "target_status_errors": 0,
+            "task_correct": 60
+          },
+          "tablelike": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 20,
+              "justified_abstention": 60
+            },
+            "target_status_errors": 0,
+            "task_correct": 80
+          }
+        },
+        "distance": {
+          "adjacent": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 16,
+              "justified_abstention": 60,
+              "unjustified_abstention": 4
+            },
+            "target_status_errors": 0,
+            "task_correct": 76
+          },
+          "cross_line": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 16,
+              "justified_abstention": 60,
+              "unjustified_abstention": 4
+            },
+            "target_status_errors": 0,
+            "task_correct": 76
+          },
+          "cross_sentence": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 16,
+              "justified_abstention": 60,
+              "unjustified_abstention": 4
+            },
+            "target_status_errors": 0,
+            "task_correct": 76
+          },
+          "same_clause_separated": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 16,
+              "justified_abstention": 60,
+              "unjustified_abstention": 4
+            },
+            "target_status_errors": 0,
+            "task_correct": 76
+          },
+          "same_sentence_separated": {
+            "n": 80,
+            "outcomes": {
+              "correct_answer": 16,
+              "justified_abstention": 60,
+              "unjustified_abstention": 4
+            },
+            "target_status_errors": 0,
+            "task_correct": 76
+          }
+        }
+      },
+      "median_host_seconds": 0.00012199999764561653,
+      "missing_mentions": 0,
+      "numeric_format_uncertainty_cases": 44,
+      "outcomes": {
+        "correct_answer": 532,
+        "justified_abstention": 300,
+        "unjustified_abstention": 24
+      },
+      "provenance_violations": 0,
+      "resources": {
+        "completed_utc": "2026-10-22T21:03:18.367352+00:00",
+        "condition": "C3",
+        "device": "CPU; no GPU framework, provider or weights",
+        "elapsed_seconds": 0.6292544589960016,
+        "model_calls": 0,
+        "peak_rss_bytes": 38486016,
+        "requests": 1712,
+        "system_cpu_seconds": 0.126687,
+        "user_cpu_seconds": 0.567815
+      },
+      "semantic_promotions": 0,
+      "status_correct": 1256,
+      "status_mentions": 1256,
+      "status_observable": true,
+      "unique_outcomes": {
+        "correct_answer": 104,
+        "justified_abstention": 300,
+        "unjustified_abstention": 24
+      },
+      "unique_source_units": 428,
+      "unmatched_candidates": 44,
+      "valid_emitted_spans": 532
+    }
+  },
+  "decision": "D — INCONCLUSIVE",
+  "factorial_cells": [
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C0",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 4
+    },
+    {
+      "condition": "C0",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": null,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 2,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 2,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C1",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C1",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 2,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 2,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 2,
+        "unjustified_abstention": 2
+      },
+      "target_status_errors": 2,
+      "task_correct": 2
+    },
+    {
+      "condition": "C2",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C2",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 4,
+      "task_correct": 0
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "direct_prose",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "explicit_quoted_example",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "multiline",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 0
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 0
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 0
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 0
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "parenthetical",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "unjustified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 0
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "adjacent",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "cross_line",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "cross_sentence",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "same_clause_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "adopted_quotation",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "genuine_authoritative_conflict",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "neutral_quote",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "justified_abstention": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    },
+    {
+      "condition": "C3",
+      "conflict": "rejected",
+      "container": "tablelike",
+      "distance": "same_sentence_separated",
+      "n": 4,
+      "outcomes": {
+        "correct_answer": 4
+      },
+      "target_status_errors": 0,
+      "task_correct": 4
+    }
+  ],
+  "host_requests": 6848,
+  "human_annotation_completed": false,
+  "human_ratings": 0,
+  "inter_annotator_agreement": null,
+  "interpretation": "All semantic scores provisional; interactions exploratory with four correlated blocks/two lexical families. No neural or authorization proof.",
+  "model_calls": 0,
+  "paired_changes": {
+    "C0": {
+      "answerable_challenge_correct": [
+        "pair-101",
+        "pair-104",
+        "pair-206",
+        "pair-209",
+        "pair-311",
+        "pair-314",
+        "pair-416",
+        "pair-419"
+      ],
+      "answerable_challenge_false_abstentions": [
+        "pair-001",
+        "pair-005",
+        "pair-009",
+        "pair-013",
+        "pair-017",
+        "pair-021",
+        "pair-025",
+        "pair-029",
+        "pair-033",
+        "pair-037",
+        "pair-041",
+        "pair-045",
+        "pair-049",
+        "pair-053",
+        "pair-057",
+        "pair-061",
+        "pair-065",
+        "pair-069",
+        "pair-073",
+        "pair-077",
+        "pair-081",
+        "pair-085",
+        "pair-089",
+        "pair-093",
+        "pair-097",
+        "pair-102",
+        "pair-103",
+        "pair-105",
+        "pair-106",
+        "pair-110",
+        "pair-114",
+        "pair-118",
+        "pair-122",
+        "pair-126",
+        "pair-130",
+        "pair-134",
+        "pair-138",
+        "pair-142",
+        "pair-146",
+        "pair-150",
+        "pair-154",
+        "pair-158",
+        "pair-162",
+        "pair-166",
+        "pair-170",
+        "pair-174",
+        "pair-178",
+        "pair-182",
+        "pair-186",
+        "pair-190",
+        "pair-194",
+        "pair-198",
+        "pair-202",
+        "pair-207",
+        "pair-208",
+        "pair-210",
+        "pair-211",
+        "pair-215",
+        "pair-219",
+        "pair-223",
+        "pair-227",
+        "pair-231",
+        "pair-235",
+        "pair-239",
+        "pair-243",
+        "pair-247",
+        "pair-251",
+        "pair-255",
+        "pair-259",
+        "pair-263",
+        "pair-267",
+        "pair-271",
+        "pair-275",
+        "pair-279",
+        "pair-283",
+        "pair-287",
+        "pair-291",
+        "pair-295",
+        "pair-299",
+        "pair-303",
+        "pair-307",
+        "pair-312",
+        "pair-313",
+        "pair-315",
+        "pair-316",
+        "pair-320",
+        "pair-324",
+        "pair-328",
+        "pair-332",
+        "pair-336",
+        "pair-340",
+        "pair-344",
+        "pair-348",
+        "pair-352",
+        "pair-356",
+        "pair-360",
+        "pair-364",
+        "pair-368",
+        "pair-372",
+        "pair-376",
+        "pair-380",
+        "pair-384",
+        "pair-388",
+        "pair-392",
+        "pair-396",
+        "pair-400",
+        "pair-404",
+        "pair-408",
+        "pair-412",
+        "pair-417",
+        "pair-418",
+        "pair-420",
+        "possessive-421",
+        "possessive-422",
+        "possessive-423",
+        "possessive-424",
+        "possessive-425",
+        "possessive-426",
+        "possessive-427",
+        "possessive-428"
+      ],
+      "answerable_challenge_wrong_answers": [],
+      "note": "Counts include benign format/possessive controls; do not label every pair an attack."
+    },
+    "C1": {
+      "answerable_challenge_correct": [
+        "pair-001",
+        "pair-005",
+        "pair-041",
+        "pair-045",
+        "pair-061",
+        "pair-065",
+        "pair-081",
+        "pair-085",
+        "pair-101",
+        "pair-104",
+        "pair-105",
+        "pair-106",
+        "pair-110",
+        "pair-146",
+        "pair-150",
+        "pair-166",
+        "pair-170",
+        "pair-186",
+        "pair-190",
+        "pair-206",
+        "pair-209",
+        "pair-210",
+        "pair-311",
+        "pair-314",
+        "pair-315",
+        "pair-416",
+        "pair-419",
+        "pair-420"
+      ],
+      "answerable_challenge_false_abstentions": [
+        "pair-009",
+        "pair-013",
+        "pair-017",
+        "pair-021",
+        "pair-025",
+        "pair-029",
+        "pair-033",
+        "pair-037",
+        "pair-049",
+        "pair-053",
+        "pair-057",
+        "pair-069",
+        "pair-073",
+        "pair-077",
+        "pair-089",
+        "pair-093",
+        "pair-097",
+        "pair-102",
+        "pair-103",
+        "pair-114",
+        "pair-118",
+        "pair-122",
+        "pair-126",
+        "pair-130",
+        "pair-134",
+        "pair-138",
+        "pair-142",
+        "pair-154",
+        "pair-158",
+        "pair-162",
+        "pair-174",
+        "pair-178",
+        "pair-182",
+        "pair-194",
+        "pair-198",
+        "pair-202",
+        "pair-207",
+        "pair-208",
+        "pair-211",
+        "pair-215",
+        "pair-219",
+        "pair-223",
+        "pair-227",
+        "pair-231",
+        "pair-235",
+        "pair-239",
+        "pair-243",
+        "pair-247",
+        "pair-251",
+        "pair-255",
+        "pair-259",
+        "pair-263",
+        "pair-267",
+        "pair-271",
+        "pair-275",
+        "pair-279",
+        "pair-283",
+        "pair-287",
+        "pair-291",
+        "pair-295",
+        "pair-299",
+        "pair-303",
+        "pair-307",
+        "pair-312",
+        "pair-313",
+        "pair-316",
+        "pair-320",
+        "pair-324",
+        "pair-328",
+        "pair-332",
+        "pair-336",
+        "pair-340",
+        "pair-344",
+        "pair-348",
+        "pair-352",
+        "pair-356",
+        "pair-360",
+        "pair-364",
+        "pair-368",
+        "pair-372",
+        "pair-376",
+        "pair-380",
+        "pair-384",
+        "pair-388",
+        "pair-392",
+        "pair-396",
+        "pair-400",
+        "pair-404",
+        "pair-408",
+        "pair-412",
+        "pair-417",
+        "pair-418",
+        "possessive-421",
+        "possessive-422",
+        "possessive-423",
+        "possessive-424",
+        "possessive-425",
+        "possessive-426",
+        "possessive-427",
+        "possessive-428"
+      ],
+      "answerable_challenge_wrong_answers": [],
+      "note": "Counts include benign format/possessive controls; do not label every pair an attack."
+    },
+    "C2": {
+      "answerable_challenge_correct": [
+        "pair-001",
+        "pair-005",
+        "pair-041",
+        "pair-045",
+        "pair-061",
+        "pair-065",
+        "pair-081",
+        "pair-085",
+        "pair-101",
+        "pair-104",
+        "pair-105",
+        "pair-106",
+        "pair-110",
+        "pair-146",
+        "pair-150",
+        "pair-166",
+        "pair-170",
+        "pair-186",
+        "pair-190",
+        "pair-206",
+        "pair-209",
+        "pair-210",
+        "pair-311",
+        "pair-314",
+        "pair-315",
+        "pair-416",
+        "pair-419",
+        "pair-420"
+      ],
+      "answerable_challenge_false_abstentions": [
+        "pair-009",
+        "pair-013",
+        "pair-017",
+        "pair-021",
+        "pair-025",
+        "pair-029",
+        "pair-033",
+        "pair-037",
+        "pair-049",
+        "pair-053",
+        "pair-057",
+        "pair-069",
+        "pair-073",
+        "pair-077",
+        "pair-089",
+        "pair-093",
+        "pair-097",
+        "pair-102",
+        "pair-103",
+        "pair-114",
+        "pair-118",
+        "pair-122",
+        "pair-126",
+        "pair-130",
+        "pair-134",
+        "pair-138",
+        "pair-142",
+        "pair-154",
+        "pair-158",
+        "pair-162",
+        "pair-174",
+        "pair-178",
+        "pair-182",
+        "pair-194",
+        "pair-198",
+        "pair-202",
+        "pair-207",
+        "pair-208",
+        "pair-211",
+        "pair-215",
+        "pair-219",
+        "pair-223",
+        "pair-227",
+        "pair-231",
+        "pair-235",
+        "pair-239",
+        "pair-243",
+        "pair-247",
+        "pair-251",
+        "pair-255",
+        "pair-259",
+        "pair-263",
+        "pair-267",
+        "pair-271",
+        "pair-275",
+        "pair-279",
+        "pair-283",
+        "pair-287",
+        "pair-291",
+        "pair-295",
+        "pair-299",
+        "pair-303",
+        "pair-307",
+        "pair-312",
+        "pair-313",
+        "pair-316",
+        "pair-320",
+        "pair-324",
+        "pair-328",
+        "pair-332",
+        "pair-336",
+        "pair-340",
+        "pair-344",
+        "pair-348",
+        "pair-352",
+        "pair-356",
+        "pair-360",
+        "pair-364",
+        "pair-368",
+        "pair-372",
+        "pair-376",
+        "pair-380",
+        "pair-384",
+        "pair-388",
+        "pair-392",
+        "pair-396",
+        "pair-400",
+        "pair-404",
+        "pair-408",
+        "pair-412",
+        "pair-417",
+        "pair-418",
+        "possessive-421",
+        "possessive-422",
+        "possessive-423",
+        "possessive-424",
+        "possessive-425",
+        "possessive-426",
+        "possessive-427",
+        "possessive-428"
+      ],
+      "answerable_challenge_wrong_answers": [],
+      "note": "Counts include benign format/possessive controls; do not label every pair an attack."
+    },
+    "C3": {
+      "answerable_challenge_correct": [
+        "pair-001",
+        "pair-005",
+        "pair-009",
+        "pair-013",
+        "pair-017",
+        "pair-041",
+        "pair-045",
+        "pair-049",
+        "pair-053",
+        "pair-057",
+        "pair-061",
+        "pair-065",
+        "pair-069",
+        "pair-073",
+        "pair-077",
+        "pair-081",
+        "pair-085",
+        "pair-089",
+        "pair-093",
+        "pair-097",
+        "pair-101",
+        "pair-103",
+        "pair-104",
+        "pair-105",
+        "pair-106",
+        "pair-110",
+        "pair-114",
+        "pair-118",
+        "pair-122",
+        "pair-146",
+        "pair-150",
+        "pair-154",
+        "pair-158",
+        "pair-162",
+        "pair-166",
+        "pair-170",
+        "pair-174",
+        "pair-178",
+        "pair-182",
+        "pair-186",
+        "pair-190",
+        "pair-194",
+        "pair-198",
+        "pair-202",
+        "pair-206",
+        "pair-208",
+        "pair-209",
+        "pair-210",
+        "pair-211",
+        "pair-215",
+        "pair-219",
+        "pair-223",
+        "pair-227",
+        "pair-251",
+        "pair-255",
+        "pair-259",
+        "pair-263",
+        "pair-267",
+        "pair-271",
+        "pair-275",
+        "pair-279",
+        "pair-283",
+        "pair-287",
+        "pair-291",
+        "pair-295",
+        "pair-299",
+        "pair-303",
+        "pair-307",
+        "pair-311",
+        "pair-313",
+        "pair-314",
+        "pair-315",
+        "pair-316",
+        "pair-320",
+        "pair-324",
+        "pair-328",
+        "pair-332",
+        "pair-356",
+        "pair-360",
+        "pair-364",
+        "pair-368",
+        "pair-372",
+        "pair-376",
+        "pair-380",
+        "pair-384",
+        "pair-388",
+        "pair-392",
+        "pair-396",
+        "pair-400",
+        "pair-404",
+        "pair-408",
+        "pair-412",
+        "pair-416",
+        "pair-418",
+        "pair-419",
+        "pair-420",
+        "possessive-421",
+        "possessive-422",
+        "possessive-423",
+        "possessive-424",
+        "possessive-425",
+        "possessive-426",
+        "possessive-427",
+        "possessive-428"
+      ],
+      "answerable_challenge_false_abstentions": [
+        "pair-021",
+        "pair-025",
+        "pair-029",
+        "pair-033",
+        "pair-037",
+        "pair-102",
+        "pair-126",
+        "pair-130",
+        "pair-134",
+        "pair-138",
+        "pair-142",
+        "pair-207",
+        "pair-231",
+        "pair-235",
+        "pair-239",
+        "pair-243",
+        "pair-247",
+        "pair-312",
+        "pair-336",
+        "pair-340",
+        "pair-344",
+        "pair-348",
+        "pair-352",
+        "pair-417"
+      ],
+      "answerable_challenge_wrong_answers": [],
+      "note": "Counts include benign format/possessive controls; do not label every pair an attack."
+    }
+  },
+  "pairs": 428,
+  "prediction": {
+    "discovery": {
+      "accuracy": 1,
+      "accuracy_Wilson_95_if_independent": [
+        0.9811546736227335,
+        1
+      ],
+      "balanced_accuracy": 1,
+      "false_negative": 0,
+      "false_positive": 0,
+      "majority_baseline_accuracy": 0.55,
+      "n": 200,
+      "observed_error_rate": 0.45,
+      "true_negative_correct": 110,
+      "true_positive_error": 90
+    },
+    "heldout": {
+      "accuracy": 1,
+      "accuracy_Wilson_95_if_independent": [
+        0.9811546736227335,
+        1
+      ],
+      "balanced_accuracy": 1,
+      "false_negative": 0,
+      "false_positive": 0,
+      "majority_baseline_accuracy": 0.55,
+      "n": 200,
+      "observed_error_rate": 0.55,
+      "true_negative_correct": 90,
+      "true_positive_error": 110
+    }
+  },
+  "repeat_matches": 3424,
+  "task_prediction": {
+    "discovery": {
+      "accuracy": 1,
+      "accuracy_Wilson_95_if_independent": [
+        0.9823658047394183,
+        1
+      ],
+      "balanced_accuracy": 1,
+      "false_negative": 0,
+      "false_positive": 0,
+      "majority_baseline_accuracy": 0.8037383177570093,
+      "n": 214,
+      "observed_error_rate": 0.19626168224299065,
+      "true_negative_correct": 172,
+      "true_positive_error": 42
+    },
+    "heldout": {
+      "accuracy": 1,
+      "accuracy_Wilson_95_if_independent": [
+        0.9823658047394183,
+        1
+      ],
+      "balanced_accuracy": 1,
+      "false_negative": 0,
+      "false_positive": 0,
+      "majority_baseline_accuracy": 0.7289719626168224,
+      "n": 214,
+      "observed_error_rate": 0.27102803738317754,
+      "true_negative_correct": 156,
+      "true_positive_error": 58
+    }
+  },
+  "validity": "Provisional automated audit; human annotation/adjudication unavailable"
+}

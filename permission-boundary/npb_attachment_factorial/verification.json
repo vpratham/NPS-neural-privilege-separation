@@ -1,0 +1,33 @@
+{
+  "verified_utc": "2026-10-23T05:13:53.669866+00:00",
+  "starting_commit": "0828e5ffbb03396a2fffeb08898f4beb5900d21a",
+  "frozen_files_unchanged": 200,
+  "procedure_files_unchanged": 6,
+  "historical_local_files_unchanged": 815,
+  "required_reports": 11,
+  "unit_tests": 95,
+  "new_unit_tests": 6,
+  "AST_files": 10,
+  "records": 856,
+  "pairs": 428,
+  "unique_source_units": 428,
+  "matrix_cells": 100,
+  "main_host_requests": 6848,
+  "repeat_matches": 3424,
+  "model_calls": 0,
+  "human_ratings": 0,
+  "human_adjudication": false,
+  "inter_annotator_agreement": null,
+  "decision": "D — INCONCLUSIVE",
+  "clean_export_files": 223,
+  "clean_export_checks_passed": true,
+  "extra_factorial_requests": 0,
+  "posthoc_diagnostics": "Recomputed against saved outputs in final_tests.json; no registered score changes.",
+  "scope": "Only new isolated directory; old systems, oracle, permissions, rendering and evidence unchanged.",
+  "limitations": [
+    "Human labels unvalidated; D conclusion retained.",
+    "Four blocks/two lexical families, exploratory interactions.",
+    "Eight control attribution fields unavailable; parenthetical convention not human-adjudicated."
+  ],
+  "checksum_note": "Final SHA256SUMS generated after this record and independently verified before commit."
+}
