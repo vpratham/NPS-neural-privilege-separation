@@ -1,0 +1,105 @@
+{
+  "outcome": "C — UNRECOVERABLE",
+  "scope": "Available local historical evidence only; not a claim that no external record ever existed.",
+  "entries": [
+    {
+      "id": "proposal",
+      "commit": "066f6d22742e847318a559cbdc35e638b2f1863d",
+      "path": "permission-boundary/npb_attachment_factorial/FINAL_REPORT.md",
+      "blob": "2066b5a4b1e5f69e952e10015195b5ed56abf7d8",
+      "sha256": "367675333fe14734e060965e3a81aa7ee85cf85b6fc83e495246bdfa364451fd",
+      "line": 44,
+      "text_at_line": "Obtain two blinded human ratings and documented adjudication on a preregistered **56-unit subset of the existing corpus**: 40 main units balanced over five containers, four competing conditions and two wording families (rotate distance/metric deterministically), plus eight possessive units and eight parenthetical/quoted no-competitor controls. Keep both independent submissions, measure agreement and retain unresolved cases. This tests the semantic premises of the mechanism taxonomy without a parser change or new inference.",
+      "tier": 3,
+      "membership_established": false
+    },
+    {
+      "id": "packet_function",
+      "commit": "066f6d22742e847318a559cbdc35e638b2f1863d",
+      "path": "permission-boundary/npb_attachment_factorial/eval/generate.py",
+      "blob": "57f3d79bb8fdcb6729a0068a3f4464232783778f",
+      "sha256": "7c49cfdef1199ba16b227a32ae800770ee50fe0fef06eb2c5e2ef7a4a0f4efb7",
+      "line": 241,
+      "text_at_line": "def packet(records: list[dict], seed: int) -> tuple[list[dict], dict]:",
+      "tier": 2,
+      "membership_established": false
+    },
+    {
+      "id": "packet_seeds",
+      "commit": "066f6d22742e847318a559cbdc35e638b2f1863d",
+      "path": "permission-boundary/npb_attachment_factorial/eval/generate.py",
+      "blob": "57f3d79bb8fdcb6729a0068a3f4464232783778f",
+      "sha256": "7c49cfdef1199ba16b227a32ae800770ee50fe0fef06eb2c5e2ef7a4a0f4efb7",
+      "line": 276,
+      "text_at_line": "    for annotator, seed in ((\"annotator_1\", 10601), (\"annotator_2\", 10602)):",
+      "tier": 2,
+      "membership_established": false
+    },
+    {
+      "id": "original_preregistration",
+      "commit": "066f6d22742e847318a559cbdc35e638b2f1863d",
+      "path": "permission-boundary/npb_attachment_factorial/PREREGISTRATION.md",
+      "blob": "b919a43556799cf26382efd186833e3982d86afc",
+      "sha256": "8a9f8377f0b877301bd36812200b13f6d5edfdd31550b43ef1f36bb7a67b1c11",
+      "line": 7,
+      "text_at_line": "Five target-claim containers × five qualifier distances × four competing-claim types = 100 genuine factorial cells. Four balanced blocks (discovery/heldout × revenue/net income) each realize every cell, yielding 400 challenges and 400 simple paired controls. Five no-competing controls per block add 20 challenges and 20 companions; their distance is structurally N/A and they are excluded from distance/interactions. Eight possessive pairs add 16 diagnostic inputs. Total 856 nominal inputs, 428 pairs; duplicated simple documents are controls, not independent linguistic observations. Human packets deduplicate identical question/document units.",
+      "tier": 2,
+      "membership_established": false
+    },
+    {
+      "id": "blocked_manifest",
+      "commit": "5fc3a39e2ff52f20bf39c6d59a9784824e69e452",
+      "path": "permission-boundary/npb_human_adjudication/FROZEN_SAMPLE_MANIFEST.json",
+      "blob": "c829cb95134a9c636c9438d4380416c42e7cd898",
+      "sha256": "3b4191b4f038c3f1c400c2af8d98fceac09bf91f1c8af54e9ab1b4c8ac5f4bce",
+      "line": 4,
+      "text_at_line": "  \"status\": \"BLOCKED_FROZEN_SAMPLE_UNRECONSTRUCTIBLE\",",
+      "tier": 3,
+      "membership_established": false
+    },
+    {
+      "id": "blocked_report",
+      "commit": "5fc3a39e2ff52f20bf39c6d59a9784824e69e452",
+      "path": "permission-boundary/npb_human_adjudication/FINAL_REPORT.md",
+      "blob": "107399a2bf5931ff7bf5c790bd5902625f8901be",
+      "sha256": "de7634b025b1f7045f94d849841acb65a92e5ee17f7a788f629dfb0806e17647",
+      "line": 18,
+      "text_at_line": "The two original packets each contain 428 unique units. The requested frozen 56-unit membership does not appear in the inspected artifacts. FINAL_REPORT.md:44 proposes a future allocation (40 main, eight possessive, eight controls), without fixed IDs or a complete distance/metric rotation. It is not an executable frozen selection. No substitute subset was selected and no original packet was repaired or overwritten. Existing full-packet source/ID/field integrity passes; actual 56-unit packet membership, strata and receipt blinding cannot be verified.",
+      "tier": 3,
+      "membership_established": false
+    },
+    {
+      "id": "unattached_draft_proposal",
+      "commit": null,
+      "path": null,
+      "blob": "8e658e34d34a53334ef5397c50b1157e3b9b8011",
+      "sha256": "dd2b6917caf7a6cd8631a64ba2493a459f88d57276ac276628fca47f07aa3226",
+      "line": 42,
+      "text_at_line": "Obtain two blinded human ratings and documented adjudication on a preregistered **56-unit subset of the existing corpus**: 40 main units balanced over five containers, four competing conditions and two wording families (rotate distance/metric deterministically), plus eight possessive units and eight parenthetical/quoted no-competitor controls. Keep both independent submissions, measure agreement and retain unresolved cases. This tests the semantic premises of the mechanism taxonomy without a parser change or new inference.",
+      "tier": 3,
+      "chronology": "Undated unattached blob; no authenticated creation date or commit path recovered",
+      "membership_established": false,
+      "preserved_copy": "evidence/unattached_proposal.txt"
+    }
+  ],
+  "explicit_membership_candidates": [],
+  "complete_historical_selectors": [],
+  "missing_evidence": [
+    "Exact56-unit membership file/checksum tied to readable contents",
+    "Fully specified historical rotation/metric assignment and selection chronology",
+    "Formal observational-unit definition specifically for the56proposal"
+  ],
+  "inadmissible_actions_not_taken": [
+    "new sampling",
+    "seed search",
+    "failure-guided selection",
+    "new annotation"
+  ],
+  "search_artifacts": [
+    "OBJECT_INDEX.json",
+    "evidence/historical_objects.json",
+    "evidence/local_search.json",
+    "evidence/structural_scan.json",
+    "evidence/CORPUS_IDENTIFIERS.json"
+  ]
+}

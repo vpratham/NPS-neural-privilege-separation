@@ -1,0 +1,34 @@
+{
+  "matching_search_payloads": {
+    "historical_objects.json": "a0a485254ceb93bb87506dc97722658cb8d7bc337450322fffc62806ab918ab0",
+    "CORPUS_IDENTIFIERS.json": "3bc8d95a4d5d1072bd7e16dd414befca02ff6ec24a4ff8556c729e33560673d8",
+    "structural_scan.json": "d86f7bbd20d06d00fecfe84741be1970d0341dfb400467bf61b350e4d31458cd"
+  },
+  "logs": [
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_sample_provenance/scan_history.py",
+        "--output-dir",
+        "/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/nps017-cngqn9s0/history"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"commits\": 87, \"blobs\": 2396, \"utf8_blobs\": 2208, \"explicit56_blob_hits\": 14, \"identifier56_candidates\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_sample_provenance/scan_structure.py",
+        "--output",
+        "/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/nps017-cngqn9s0/structural_scan.json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"scope\": \"All pinned UTF8 text blobs<=2MB; recursive JSON, linewise JSONL, CSV/TSV exact question/document fields\", \"limits\": \"Larger text, arbitrary field renamings/encodings/YAML structures not semantically parsed; raw terms and known IDs searched separately.\", \"blobs_checked\": 2204, \"candidates56\": 0}\n",
+      "stderr": ""
+    }
+  ],
+  "wall_seconds": 42.79379120795056,
+  "experimental_model_calls": 0,
+  "meaning": "Reproducible search; not an independent reconstruction or recovered membership."
+}

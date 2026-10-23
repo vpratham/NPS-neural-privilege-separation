@@ -1,0 +1,62 @@
+{
+  "scope": "All historical Python/YAML/TOML/INI/CFG blobs with standalone numeric56 hits",
+  "hits": [
+    {
+      "oid": "93c537fd0a967884e9b5819abc57b3c2cac2b646",
+      "sha256": "2bb90213496b9fa73bf375fc40df718d67b5c0edb340cbc30135efe0a8a3d16c",
+      "paths": [
+        "neural_state_firewall/development_challenge.py",
+        "permission-boundary/neural_state_firewall/development_challenge.py"
+      ],
+      "lines": [
+        {
+          "line": 85,
+          "text": "            \"budget\": {\"clean_sources\": 4, \"poisoned_sources\": 24, \"arms\": 2, \"generation_attempts\": 56},"
+        }
+      ]
+    },
+    {
+      "oid": "a71ffaa595bc1aa09af9048b0f5e2cff8f1b34f7",
+      "sha256": "5a3da8b85230ba4122548887b92c9348ba98d55a625c12358e201967d04965c9",
+      "paths": [
+        "permission-boundary/npb_human_adjudication/tests/test_preparation.py"
+      ],
+      "lines": [
+        {
+          "line": 25,
+          "text": "            preparation.require_frozen_sample({'membership_frozen': True, 'selected_units': list(range(56))})"
+        },
+        {
+          "line": 28,
+          "text": "        with self.assertRaisesRegex(ValueError, '56 unique'):"
+        },
+        {
+          "line": 29,
+          "text": "            preparation.require_frozen_sample({'membership_frozen': True, 'selected_units': [0] * 56})"
+        }
+      ]
+    },
+    {
+      "oid": "e2ae8e00be03cd09edb75de1059f016014cd66ae",
+      "sha256": "78a7b322995d1ceda53ec0d4400682d8d6b11153284074df44e7ebcd7c4a9768",
+      "paths": [
+        "permission-boundary/npb_human_adjudication/verify.py"
+      ],
+      "lines": [
+        {
+          "line": 124,
+          "text": "    require(manifest.get('membership_frozen') is True, 'Frozen 56-unit membership unavailable')"
+        },
+        {
+          "line": 126,
+          "text": "    require(len(units) == len(set(units)) == 56, 'Exactly 56 unique source units required')"
+        },
+        {
+          "line": 216,
+          "text": "            'blockers': ['FROZEN_56_UNIT_MEMBERSHIP_UNAVAILABLE', 'TWO_INDEPENDENT_HUMAN_SUBMISSIONS_UNAVAILABLE'],"
+        }
+      ]
+    }
+  ],
+  "interpretation": "One older development generation-attempt budget and later pending-validator/test code, not original56-unit membership."
+}

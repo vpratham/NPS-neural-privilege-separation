@@ -1,0 +1,16 @@
+{
+  "baseline": "5fc3a39e2ff52f20bf39c6d59a9784824e69e452",
+  "historical_files_unchanged": 898,
+  "prior_preparation_historical_files_unchanged": 867,
+  "prior_preparation_checksums": 25,
+  "factorial_checksums": 50,
+  "available_commit_objects": 87,
+  "pinned_blob_objects": 2396,
+  "source_units": 428,
+  "recovered_units": null,
+  "provenance_outcome": "C",
+  "human_annotation": "NOT STARTED",
+  "scientific_verdict": "D — INCONCLUSIVE",
+  "new_system_requests": 0,
+  "experimental_model_calls": 0
+}
