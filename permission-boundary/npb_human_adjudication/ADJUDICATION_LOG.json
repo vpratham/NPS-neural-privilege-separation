@@ -1,0 +1,10 @@
+{
+  "status": "PENDING",
+  "is_template": true,
+  "independent_submission_hashes": null,
+  "agreement_frozen_sha256": null,
+  "adjudicator_id": null,
+  "procedure": null,
+  "started_utc": null,
+  "decisions": []
+}

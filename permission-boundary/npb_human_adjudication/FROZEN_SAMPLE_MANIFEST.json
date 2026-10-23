@@ -1,0 +1,32 @@
+{
+  "study": "NPS Experiment 016",
+  "starting_commit": "066f6d22742e847318a559cbdc35e638b2f1863d",
+  "status": "BLOCKED_FROZEN_SAMPLE_UNRECONSTRUCTIBLE",
+  "expected_unit_count": 56,
+  "membership_frozen": false,
+  "selected_units": [],
+  "selection_evidence": null,
+  "selection_sha256": null,
+  "selected_strata": null,
+  "represented_rejected_asserted_cases": null,
+  "represented_oracle_failures": null,
+  "verified_original_packet_units": {
+    "annotator_1": 428,
+    "annotator_2": 428
+  },
+  "source_directory": "permission-boundary/npb_attachment_factorial",
+  "source_hashes": {
+    "MANIFEST.json": "01c7528829e864b8836afee3f37bd5d0266e2da3049fb24bdd55aa34de30addd",
+    "records.jsonl": "e638caeff81ae35700cbfc4d7025b9c34c8c798d9bb3275b52d6f27de98d9c61",
+    "annotator_1_packet.jsonl": "731b7ed48f322c5d11aa7771bec843467cff5a8440fb0ae7098251f47dc63b77",
+    "annotator_2_packet.jsonl": "f5700715e439cfcbec63028406fb319602c06b32c62dddc5bd6deece801eaf0f",
+    "private_annotation_key.json": "ad4668c292f16f9def10662ce01767069e47721cd48f90967554d06c081b9e33",
+    "ANNOTATION_PACKET_PROTOCOL.md": "d19e10495e870a5174abe22fbcd89535dc7e11a78cc0fa6aa5a8c829bffab74c"
+  },
+  "reason": "FINAL_REPORT.md:44 proposes a future 56-unit subset, but no exact membership or complete rotation/selection rule was found. Existing packets cover 428 sources each. No replacement sample selected.",
+  "proposed_allocation_only": {
+    "main": 40,
+    "possessive": 8,
+    "no_competitor_controls": 8
+  }
+}

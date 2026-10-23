@@ -1,0 +1,19 @@
+{
+  "study": "NPS Experiment 016",
+  "status": "PENDING",
+  "is_template": true,
+  "annotator_id": null,
+  "assigned_slot": "B",
+  "packet_sha256": null,
+  "sample_sha256": null,
+  "submitted_utc": null,
+  "human_participation_verified_by": null,
+  "independence_evidence_sha256": null,
+  "attestations": {
+    "distinct_human": null,
+    "independent_work": null,
+    "no_other_annotations_seen": null,
+    "no_predictions_or_provisional_labels_seen": null
+  },
+  "annotations": []
+}

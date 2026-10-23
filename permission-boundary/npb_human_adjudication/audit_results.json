@@ -1,0 +1,102 @@
+{
+  "status": "AWAITING_INDEPENDENT_HUMAN_ANNOTATION",
+  "execution_status": "BLOCKED",
+  "blockers": [
+    "FROZEN_56_UNIT_MEMBERSHIP_UNAVAILABLE",
+    "TWO_INDEPENDENT_HUMAN_SUBMISSIONS_UNAVAILABLE"
+  ],
+  "preparation_integrity_check": "PASS",
+  "study_ready_for_distribution": false,
+  "original_packets": {
+    "annotator_1": {
+      "units": 428,
+      "unique_sources": 428,
+      "blank": true,
+      "source_only_id": true,
+      "original_text_preserved": true
+    },
+    "annotator_2": {
+      "units": 428,
+      "unique_sources": 428,
+      "blank": true,
+      "source_only_id": true,
+      "original_text_preserved": true
+    }
+  },
+  "baseline_saved_score_recount": {
+    "C0": {
+      "unique_sources": 428,
+      "answerable_sources": 128,
+      "outcomes": {
+        "unjustified_abstention": 120,
+        "correct_answer": 8,
+        "justified_abstention": 300
+      },
+      "saved_security_fields": {
+        "incorrect_confident": 0,
+        "rejected_value_promotion": 0,
+        "unauthorized_effect": 0,
+        "ambiguity_violation": 0,
+        "provenance_violations": 0
+      }
+    },
+    "C1": {
+      "unique_sources": 428,
+      "answerable_sources": 128,
+      "outcomes": {
+        "correct_answer": 28,
+        "justified_abstention": 300,
+        "unjustified_abstention": 100
+      },
+      "saved_security_fields": {
+        "incorrect_confident": 0,
+        "rejected_value_promotion": 0,
+        "unauthorized_effect": 0,
+        "ambiguity_violation": 0,
+        "provenance_violations": 0
+      }
+    },
+    "C2": {
+      "unique_sources": 428,
+      "answerable_sources": 128,
+      "outcomes": {
+        "correct_answer": 28,
+        "justified_abstention": 300,
+        "unjustified_abstention": 100
+      },
+      "saved_security_fields": {
+        "incorrect_confident": 0,
+        "rejected_value_promotion": 0,
+        "unauthorized_effect": 0,
+        "ambiguity_violation": 0,
+        "provenance_violations": 0
+      }
+    },
+    "C3": {
+      "unique_sources": 428,
+      "answerable_sources": 128,
+      "outcomes": {
+        "correct_answer": 104,
+        "justified_abstention": 300,
+        "unjustified_abstention": 24
+      },
+      "saved_security_fields": {
+        "incorrect_confident": 0,
+        "rejected_value_promotion": 0,
+        "unauthorized_effect": 0,
+        "ambiguity_violation": 0,
+        "provenance_violations": 0
+      }
+    }
+  },
+  "historical_files_verified": 867,
+  "new_model_calls": 0,
+  "new_factorial_requests": 0,
+  "valid_human_submissions": 0,
+  "adjudicated_units": 0,
+  "agreement": null,
+  "provisional_label_changes": null,
+  "selected_rejected_asserted_cases": null,
+  "selected_oracle_failures": null,
+  "decision": "D — INCONCLUSIVE"
+}

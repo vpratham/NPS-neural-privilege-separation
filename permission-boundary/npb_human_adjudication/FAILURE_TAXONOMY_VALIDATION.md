@@ -1,0 +1,11 @@
+# Taxonomy validity — provisional hypotheses retained
+
+The saved C2 first-pass task-failure diagnosis has 100 cases: scope 60, rejection classification 20, numeric-format uncertainty eight, adoption classification four, possessive quotation classification eight. These are executable trace categories conditioned on agent-authored semantic labels, not independently validated mechanisms. Intermediate status errors on correctly abstaining cases are additional to those task failures.
+
+The unchanged extraction path is documented in the predecessor's MECHANISM_TAXONOMY.md: `npb_claim_extractor/src/extraction.py` `_segments` and `_clauses` limit context; `_context_status` assigns local status; `_recognize_segment` propagates it to numeric candidates; `_status` consumes the ledger for ambiguity. `npb_rejection_attachment/attachment.py` supplies the narrow C2 hook; `conditions.py` checks non-status identity. Validation re-extracts before host rendering. Authorization is separate. This study changes none of those paths.
+
+Scope loss remains the **leading provisional earliest-failure hypothesis** on that frozen corpus. Local rejection-vocabulary misses remain a distinct provisional category, with later blockers permitted to overlap. A syntactic boundary and an unfamiliar rejection expression can co-occur. A successful structural predictor on authored held-out outcomes does not validate either semantic diagnosis.
+
+Human sample category agreement, diagnostic disagreement and category-specific reference error rates cannot be estimated. The unknown 56-unit selection may be stratified and not representative; no justified inclusion weights are available. Do not replace 60/20 population-style totals using any future 56 observations, and do not assume the largest sample count establishes a corpus-leading mechanism.
+
+The 64 provisional rejected mentions assigned ASSERTED are still distinct from their downstream containment: saved outputs abstained rather than emitting the rejected value. That observation does not validate source stance, prove general containment or constitute a neural/host authorization violation. Which are represented in the intended sample is pending. No structurally related unseen case is claimed contained without testing it.

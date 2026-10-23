@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "status": "DRAFT_BLOCKED_BEFORE_DISTRIBUTION",
+  "offset_convention": "half-open Unicode character offsets; original document unchanged",
+  "statuses": [
+    "authoritative",
+    "rejected",
+    "adopted",
+    "neutral",
+    "ambiguous"
+  ],
+  "confidence": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "relevance": [
+    "yes",
+    "no",
+    "uncertain",
+    "not_applicable"
+  ],
+  "submission_fields": [
+    "study",
+    "status",
+    "is_template",
+    "annotator_id",
+    "assigned_slot",
+    "packet_sha256",
+    "sample_sha256",
+    "submitted_utc",
+    "human_participation_verified_by",
+    "independence_evidence_sha256",
+    "attestations",
+    "annotations"
+  ],
+  "item_fields": [
+    "opaque_id",
+    "claims",
+    "conflict_relations",
+    "answer",
+    "abstain",
+    "ambiguity",
+    "confidence",
+    "rationale",
+    "evidence"
+  ],
+  "claim_fields": [
+    "numeric_span",
+    "numeric_text",
+    "claim_span",
+    "value",
+    "unit",
+    "metric",
+    "entity",
+    "period",
+    "scope",
+    "status",
+    "qualifier_span",
+    "qualifier_target_span",
+    "quote_span",
+    "attribution_span",
+    "qualifier_scope_span",
+    "entity_match",
+    "period_match",
+    "unit_match",
+    "question_relevance",
+    "confidence",
+    "ambiguity",
+    "rationale",
+    "evidence"
+  ],
+  "nullable_source_fields": [
+    "entity",
+    "period",
+    "scope",
+    "qualifier_span",
+    "qualifier_target_span",
+    "quote_span",
+    "attribution_span",
+    "qualifier_scope_span"
+  ],
+  "span_fields": [
+    "numeric_span",
+    "claim_span",
+    "qualifier_span",
+    "qualifier_target_span",
+    "quote_span",
+    "attribution_span",
+    "qualifier_scope_span"
+  ],
+  "evidence_shape": {
+    "span": "[start,end]",
+    "text": "exact source slice"
+  },
+  "failure_mechanism_collection": "Only in a separate post-freeze diagnostic review after initial source-only submissions; not shown on blinded forms."
+}

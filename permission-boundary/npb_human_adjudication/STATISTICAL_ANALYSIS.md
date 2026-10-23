@@ -1,0 +1,11 @@
+# Statistical analysis — preregisterable specification, no human estimates
+
+Study sample available: unknown membership of a proposed 56 units. Submitted human ratings: zero. Adjudicated units: zero. Principal estimate denominators: **unavailable**, not 56 annotated observations. No raw/kappa agreement, uncertainty interval, semantic accuracy or revised factorial effect is reported as measured.
+
+Future analysis follows PREREGISTRATION.md after sample reconciliation and pre-collection protocol freeze. For matched mentions report all nominal stance pairs and marginals, exact cue-target edges, source-level task relevance/abstention pairs, and independent span exact-match F1. Confidence is ordinal; stance is nominal. Report unmatched claims as errors in the unconditional agreement denominator and matched-claim sensitivity separately. Ambiguous status is a legitimate recorded category; unknown/missing data is not that category.
+
+All bootstrap units are sources, never individual correlated claims or repeated system passes. Report 10,000 seeded source-cluster resamples, undefined-statistic fraction, small/rare strata counts and descriptive intervals. With only 56 stratified units, chance-adjusted estimates can be unstable; report distributions and raw agreement too. Without authentic selection/inclusion probabilities, no population prevalence, sampling-weight correction, revised whole-corpus taxonomy counts or general factorial inference is justified.
+
+The prior +25pp quoted-container and +12.5pp distant-qualifier contrasts are reproducible conditional fixture statistics, with source validity still provisional. No human data currently changes their interpretation. Even reliable future source annotations would not retroactively produce unseen-language replication or make the authored factorial interactions confirmatory.
+
+No statistics engine was run on invented annotation pairs. Reproducibility of current **saved-score** counts and preparation gates is tested; future agreement/adjudication computation and crosswalk completeness validation are explicitly deferred behind the failed membership gate, not claimed implemented or executed. A functioning arithmetic routine would not remove that scientific blocker.
