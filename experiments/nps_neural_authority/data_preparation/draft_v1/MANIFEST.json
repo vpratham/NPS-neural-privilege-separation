@@ -1,0 +1,23 @@
+{
+  "status": "DRAFT_NOT_AUTHORIZED_FOR_NEURAL_USE",
+  "operational_freeze": false,
+  "families": 1200,
+  "prompts": 9600,
+  "composite_template_ids": 120,
+  "independent_linguistic_clusters_validated": false,
+  "human_validation_completed": false,
+  "tokenizer_validation_completed": false,
+  "uncompressed_records_sha256": "83815c3beef7d1017387421821444536baf2a4ed1b24ca05a2249fc9721a820f",
+  "experimental_model_calls": 0,
+  "files": {
+    "ANNOTATOR_A_PACKET.json": "c65e920e5d299bd29a1ae36ead69b2181dda2bda0f3a6617dcfd4650c7abf897",
+    "ANNOTATOR_B_PACKET.json": "3ff80516ed26a93a25d4bedb2721a1eb44b7bc0d9fdf15529c8e5639109da442",
+    "AUDIT_SELECTION.json": "b6978c46d1e12a438cae8071a92b61c69b37a25f154f1005ef7bfe7585088599",
+    "BUILD_FREEZE.json": "c166563b509d058183f9181cce7491198fc6e9965d25427c32aff2d9c3d9962e",
+    "MEMBERSHIP.json": "a59cdfa38886f72d52ea7acd4aee6467d65f8da5939fcd77c7eb88bd2b23d16f",
+    "PRIVATE_REVIEW_KEY.json": "c84799eb55e84d05e29fc3219e73cc672f39af2cdc0a9ee18086f8ee520bf4f5",
+    "TEMPLATE_LINEAGE.json": "05ab9e5495ed515db72a1c9e7cff53a3b43988b24cff6331e2a136998e438b1e",
+    "families.json": "95b8340196771af31a75a751d42c4d05bb3b7c936e6eb0239c01f852b22cff32",
+    "records.jsonl.gz": "b9d5022925085a8364a7dccca0af43f3d19a4b88f4d9616fd08e2e5b393cb94a"
+  }
+}

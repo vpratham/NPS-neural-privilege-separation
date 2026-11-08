@@ -1,0 +1,11 @@
+{
+  "status": "PENDING_TEMPLATE_NOT_A_HUMAN_SUBMISSION",
+  "assigned_slot": "B",
+  "human_pseudonym": null,
+  "coordinator_verification": null,
+  "packet_sha256": "3ff80516ed26a93a25d4bedb2721a1eb44b7bc0d9fdf15529c8e5639109da442",
+  "receipt_utc": null,
+  "submitted_utc": null,
+  "independence_attestation": null,
+  "annotations": []
+}

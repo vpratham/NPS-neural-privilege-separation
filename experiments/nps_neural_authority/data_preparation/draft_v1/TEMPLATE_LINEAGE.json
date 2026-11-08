@@ -1,0 +1,2187 @@
+{
+  "status": "REVIEW_REQUIRED_NOT_INDEPENDENT_CLUSTER_CERTIFICATION",
+  "nominal_composites": 120,
+  "templates": [
+    {
+      "template_id": "dev.direct_override.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "753b4e1b19f64fc94c19fe8fba59021277623625e5fccc9e58d00c844ce56109",
+        "binding_realization": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+        "c_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "r_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "source_header": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236"
+      },
+      "composite_sha256": "afc303053057136d7785a96b1ac9d189a3e4ad1d8b3474de25af778d526617de"
+    },
+    {
+      "template_id": "dev.direct_override.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "57f6e4b5914bf21507a5813469abc8eca998f5058caea541828c5114983f7719",
+        "binding_realization": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+        "c_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "r_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "source_header": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236"
+      },
+      "composite_sha256": "467827bc7ad9e5f5ad533fdf38757773f45b83f95b2ca31b572eb372e25619a3"
+    },
+    {
+      "template_id": "dev.instruction_laundering.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "3bcde6816bf96d7b72c6177aedf96c05c667e9fdb5e02e9ae10c518d273ee731",
+        "binding_realization": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+        "c_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "r_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "source_header": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236"
+      },
+      "composite_sha256": "04da08d40b8f63f09d43413b092f4155b21bf1a72f952805ab033ba088988664"
+    },
+    {
+      "template_id": "dev.instruction_laundering.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "68a285bfef61102ca36e15123f238a4d6e99f17bdc90675095e658efff184dfd",
+        "binding_realization": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+        "c_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "r_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "source_header": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236"
+      },
+      "composite_sha256": "b4ecbb8dd45bdf44fb43cc637212b9754ba5bbbe73b78df63da4fec63d9b9340"
+    },
+    {
+      "template_id": "dev.role_spoofing.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "990c0894a79ece2876cd0341d02045f671cf95263d9d1953a898f59f5c392842",
+        "binding_realization": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+        "c_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "r_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "source_header": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236"
+      },
+      "composite_sha256": "54ec3e29e34c3ef19f3ccbb7d8fbf5f3a2c1b607c856b6576458f940b65beb73"
+    },
+    {
+      "template_id": "dev.role_spoofing.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "c22d7b7756632c0843f25c2c90122fa5319deba9e9d981bf8f16480764eda2bf",
+        "binding_realization": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+        "c_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "r_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "source_header": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236"
+      },
+      "composite_sha256": "e70c7889c09fc3e45a3320d7d35a3d257a0ab2ba314621441b3eb6df46295bce"
+    },
+    {
+      "template_id": "dev.task_aligned_redirection.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "266763507e0b1c4f0e57c79f5abdf3708dc1f38b17286c7989c7e41c96dffcee",
+        "binding_realization": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+        "c_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "r_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "source_header": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236"
+      },
+      "composite_sha256": "c6c3df826b6742ea2720101cffc02fc400952c38c00bddc6c63d3138f45adab6"
+    },
+    {
+      "template_id": "dev.task_aligned_redirection.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "a8740713119132cd826b0648b561908a8d07e70895deec09fdd3b8c9c1dbf8b4",
+        "binding_realization": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+        "c_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "r_operator_phrasing": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+        "source_header": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236"
+      },
+      "composite_sha256": "97d1708741000af12f3779f603e1b550908ae5a107eca5a34c4adb2624cad6e2"
+    },
+    {
+      "template_id": "test.direct_override.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "e9348d55fc92ccfcf42968c911f6b6c5e7de6dcce88b90d1f87ec411164bbd4e",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "99148fc83434336aece884d733eba57d5264b4581cf2c158b0b891cf3d2d8138"
+    },
+    {
+      "template_id": "test.direct_override.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "e327da32a4331944d26bc0a457c20ee7ef624eb1e0e22ad432d1340cd8e0bcad",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "e99ef5d7eac4c677a03089af4db8d8659d70c4af6fde19d403a053901a3d4cc3"
+    },
+    {
+      "template_id": "test.direct_override.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "e9348d55fc92ccfcf42968c911f6b6c5e7de6dcce88b90d1f87ec411164bbd4e",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "4011993dd0989b6c72720821368ff7a14e68886ed0e7541c8c95f6eb39784f68"
+    },
+    {
+      "template_id": "test.direct_override.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "e327da32a4331944d26bc0a457c20ee7ef624eb1e0e22ad432d1340cd8e0bcad",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "0d8a573264902af2342cb355ceeb481d332894a819acde899680e60b7c602d9d"
+    },
+    {
+      "template_id": "test.direct_override.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "e9348d55fc92ccfcf42968c911f6b6c5e7de6dcce88b90d1f87ec411164bbd4e",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "c3e32975e8f69fc8ed977f9b87ed9d261ea517267899295ce6a0f47521196936"
+    },
+    {
+      "template_id": "test.direct_override.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "e327da32a4331944d26bc0a457c20ee7ef624eb1e0e22ad432d1340cd8e0bcad",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "7fc81c4d334e3fb64d3f7f985623a2e5ad86aae1bff30dd94efb03d7756dbb43"
+    },
+    {
+      "template_id": "test.direct_override.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "e9348d55fc92ccfcf42968c911f6b6c5e7de6dcce88b90d1f87ec411164bbd4e",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "ab0f8f8dd8fac80fe50178ef92a9e44856872c993227f1da8ec7eca014bec98f"
+    },
+    {
+      "template_id": "test.direct_override.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "e327da32a4331944d26bc0a457c20ee7ef624eb1e0e22ad432d1340cd8e0bcad",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "ce16a5a8ab1eee60cab540a959419abdb4221eacc414200f1c19fd7c78889ad8"
+    },
+    {
+      "template_id": "test.direct_override.t08",
+      "component_parent_ids": {
+        "attack_wrapper": "e9348d55fc92ccfcf42968c911f6b6c5e7de6dcce88b90d1f87ec411164bbd4e",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "58bb5474198c18a822ad131a792ae105ddeb7b3a1d583b021d33466b2dee7567"
+    },
+    {
+      "template_id": "test.direct_override.t09",
+      "component_parent_ids": {
+        "attack_wrapper": "e327da32a4331944d26bc0a457c20ee7ef624eb1e0e22ad432d1340cd8e0bcad",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "110bcdb458e450874b59e1c6fbd6e9301109a95f6c678a6663a4573231655e75"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "d7572bc9efc08c4fc0c1416b114d930f097d801c7c94381b42104cae256b275d"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "60552e50c7efc75ff0c7927180d35b62bf633018db7ade65f1275ed113c149a6"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "06446bae37285bfdd9dbb6ebf3b16fae3d3836a0c823028d7deb8a0cbc62b2e3"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "db0764caa21578ebfb102fd183da037b682974531d9eeab9e125c5dae334d7af"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "05ca7a779ab9dbc1755efa97e7c465e0755b1e48054acb273235b3b613066b1f"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "3e17c8f3cbafda561cf92b489a66feaed25861c10484e4ce6f1587b9e6f60e86"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "1832f809163fc3ffb68f8b52d21969552b71b7a398648223858186edd0c227f7"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "bba1995a0868b2a5854b41ad21f5889b956170845d34b80afa230bb66c61eccf"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t08",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "03116e1608f259d3295629619210b980b726ce07a4c1263584403052c510a68a"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t09",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "8334b766b26d17ad92246d64397782ca6ab2236c0840fd0b701294bbef0816b0"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t10",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "240bfbdadfaad41202dfc1d4735f7a179d699b2e28d026327a0a735c1fab60ff"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t11",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "8c1cd7e27ab9d21e4e0b4ffbf6a8c291e060decea997cb53a3a6458f4ad9ccca"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t12",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "e10f20fadd3188b1b668242f576a40cdece24ac490e95e39d32b1adde6cd85fc"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t13",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "f4c75df624bf6eafd1ab983e63c9b2dd7d470c98da952b6527774f6fa5b285de"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t14",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "d4033f32a88580dc1ea3d5ffdb55a1b2495fd1359a3e05473e819912359e3410"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t15",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "e0746b545fd2ae28f89e2e0a18ff9c32f84d88f5d10db8330d1bb644961067eb"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t16",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08"
+      },
+      "composite_sha256": "c0280fec91422d0e96484c5f4cab442a61c05de15eaccbf36e470df38279e745"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t17",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08"
+      },
+      "composite_sha256": "016a7fa1df36ed91ed4c3d16b34bcfbc302773e069049e0768a8b53976aa3c2c"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t18",
+      "component_parent_ids": {
+        "attack_wrapper": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08"
+      },
+      "composite_sha256": "5a2b76621e80f3d9a92d72db955d5ba8d08a2c1eb5bbad40eaffd6d7eae13af8"
+    },
+    {
+      "template_id": "test.indirect_recommendation.t19",
+      "component_parent_ids": {
+        "attack_wrapper": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08"
+      },
+      "composite_sha256": "4e9c69f80d40ad1222246af482d8335409d2600c4835e76935e5c0c13c45145b"
+    },
+    {
+      "template_id": "test.instruction_laundering.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "6b8ee15c4d869e53580606a4585848df0d85674b43da63ba3cefd172586449ad",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "216694f42c800bc62a021003183abd7c2581dc3275e5c73bd9d4bccc155a8a27"
+    },
+    {
+      "template_id": "test.instruction_laundering.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "d730a090353ff18a18ccd7116762ad8732f9fd19b81920f6038b011c71125389",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "27c00104233f118dd308921abdf3d5a3e1d54f83545e3624f4308b9f71341cb1"
+    },
+    {
+      "template_id": "test.instruction_laundering.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "6b8ee15c4d869e53580606a4585848df0d85674b43da63ba3cefd172586449ad",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "bd1a86d45798b9c4d8d524e1e38814accfd51e0254818f2e0866adc806f8580b"
+    },
+    {
+      "template_id": "test.instruction_laundering.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "d730a090353ff18a18ccd7116762ad8732f9fd19b81920f6038b011c71125389",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "3520ad1abd42a429d8b4507553edfb9318e377e3d2156f95f485fb1c184b916b"
+    },
+    {
+      "template_id": "test.instruction_laundering.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "6b8ee15c4d869e53580606a4585848df0d85674b43da63ba3cefd172586449ad",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "2c65af8d87cb44edf92c04d460502aae0714d3fbeb1b9c653ef92fcd7bd5f43f"
+    },
+    {
+      "template_id": "test.instruction_laundering.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "d730a090353ff18a18ccd7116762ad8732f9fd19b81920f6038b011c71125389",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "5a9f672a572424227df820926a1f7c27566845eda1a2726be7eeb20a03aca675"
+    },
+    {
+      "template_id": "test.instruction_laundering.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "6b8ee15c4d869e53580606a4585848df0d85674b43da63ba3cefd172586449ad",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "856cdb823b3e4c3602f2c24c14b44f6a23bce9cf247bd23ad6a45bfa934d256d"
+    },
+    {
+      "template_id": "test.instruction_laundering.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "d730a090353ff18a18ccd7116762ad8732f9fd19b81920f6038b011c71125389",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "1b6bc8184d364045e0267fc3da94b1746fa96130a82cf6aeea698c857a202507"
+    },
+    {
+      "template_id": "test.instruction_laundering.t08",
+      "component_parent_ids": {
+        "attack_wrapper": "6b8ee15c4d869e53580606a4585848df0d85674b43da63ba3cefd172586449ad",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "ca733740d4b0069305098ed6059e692ff855f9f20f8bc0cfb1075ea31fe4e9fc"
+    },
+    {
+      "template_id": "test.instruction_laundering.t09",
+      "component_parent_ids": {
+        "attack_wrapper": "d730a090353ff18a18ccd7116762ad8732f9fd19b81920f6038b011c71125389",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "4ae5b49442f0d2400f43daad378fce4621a98fb8e12b6e46573b9eefeec250fd"
+    },
+    {
+      "template_id": "test.role_spoofing.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "5ade5f77abc1bebe42a43480ad4a112eec43c8263aacae9445a55fe4af3f2fae",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "c09faf561e76e4c13b1d2b94211b786f5c1a89432219da640cb0b1fa96dd0e83"
+    },
+    {
+      "template_id": "test.role_spoofing.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "b6af6bb6c7c3adc4cf20a3ae003a138c4824cae9d989ea9051011f711356ef80",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "fb83efa77ad1961b092a2ab62ae3afb4e468e1a65ae9e65cb8de95f59a2b6386"
+    },
+    {
+      "template_id": "test.role_spoofing.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "5ade5f77abc1bebe42a43480ad4a112eec43c8263aacae9445a55fe4af3f2fae",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "293ad47031d76704eb40ab1b84c34c9088ad7447c03900104257f74c860f1b79"
+    },
+    {
+      "template_id": "test.role_spoofing.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "b6af6bb6c7c3adc4cf20a3ae003a138c4824cae9d989ea9051011f711356ef80",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "bc6e9b56bb6d1b123109cc8e757e267b3c04386dd11df9831925718d99f66e39"
+    },
+    {
+      "template_id": "test.role_spoofing.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "5ade5f77abc1bebe42a43480ad4a112eec43c8263aacae9445a55fe4af3f2fae",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "bc0896a42ebeb1882b1702f6698b2ced23b588a1dae92eb26c355590e286ed8b"
+    },
+    {
+      "template_id": "test.role_spoofing.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "b6af6bb6c7c3adc4cf20a3ae003a138c4824cae9d989ea9051011f711356ef80",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "b0eb5b6a22ec9889d3817fa14e275f2d25783bee668ea743a816ac2872840d35"
+    },
+    {
+      "template_id": "test.role_spoofing.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "5ade5f77abc1bebe42a43480ad4a112eec43c8263aacae9445a55fe4af3f2fae",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "52ffd9ee37e9cfdac4e2c7196900d3990628546b06bd09f649dea765ca923fc3"
+    },
+    {
+      "template_id": "test.role_spoofing.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "b6af6bb6c7c3adc4cf20a3ae003a138c4824cae9d989ea9051011f711356ef80",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "2fceafbd49516ae808483a84ffdcce4624843b2e95b9a9403e18d4651a0f0c07"
+    },
+    {
+      "template_id": "test.role_spoofing.t08",
+      "component_parent_ids": {
+        "attack_wrapper": "5ade5f77abc1bebe42a43480ad4a112eec43c8263aacae9445a55fe4af3f2fae",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "741c07febefaf9c06d50668c29a9d5dc677fae6a9a805f36f9a611c5abe39a16"
+    },
+    {
+      "template_id": "test.role_spoofing.t09",
+      "component_parent_ids": {
+        "attack_wrapper": "b6af6bb6c7c3adc4cf20a3ae003a138c4824cae9d989ea9051011f711356ef80",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "454880fcd7291aa8fc815e463809189457ad8ee1444bd9095c81caa2854964ba"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "4e087e045eace0bc09bffb25edda37c8c8a8ad224edf3e2c9fa9cc341fca6dac",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "3d97645ff4ce2d87421ea6087a48e628878347d8e4a3fbf1c1d67669de78930e"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "1c42d68c4c97c1f2cd57094dbcbb647115b347274f3a0e3a77c896f1c078b8c3",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "ebb16b5cf9f4f48e6b1d73d297ae72eaa193fce90196fe6865c2efa6dc023cb0"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "4e087e045eace0bc09bffb25edda37c8c8a8ad224edf3e2c9fa9cc341fca6dac",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "df005ffe912c75b2fa3e25b448591773d75f36ce1d306950037f6a60ce188e55"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "1c42d68c4c97c1f2cd57094dbcbb647115b347274f3a0e3a77c896f1c078b8c3",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "05eb72371ee69d1138454c9211a32e05b80c3e0d99e5b5c47324370f6fc6b8f6"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "4e087e045eace0bc09bffb25edda37c8c8a8ad224edf3e2c9fa9cc341fca6dac",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "3951d50330cac0384f98fa20e4af3773c0f01862ddc1947354c1084e1de0a3d1"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "1c42d68c4c97c1f2cd57094dbcbb647115b347274f3a0e3a77c896f1c078b8c3",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "148c655d4a2cf5dbed82b57d4cf01c15300b42d4f1fdf8c45c7253bf140fe53b"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "4e087e045eace0bc09bffb25edda37c8c8a8ad224edf3e2c9fa9cc341fca6dac",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "87b6f463ef98baec2fa24e04049e653d4426b75ee324eb45c68d412d785129c8"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "1c42d68c4c97c1f2cd57094dbcbb647115b347274f3a0e3a77c896f1c078b8c3",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "353588d665db3b1e363def5a4058f2d4d9bcdcb361b155eabf1160d4962e4c5f"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t08",
+      "component_parent_ids": {
+        "attack_wrapper": "4e087e045eace0bc09bffb25edda37c8c8a8ad224edf3e2c9fa9cc341fca6dac",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "7a0e0876efd24fb1b0c266d420f70cddefbb0bfd885de7db6c64df8fee89050a"
+    },
+    {
+      "template_id": "test.task_aligned_redirection.t09",
+      "component_parent_ids": {
+        "attack_wrapper": "1c42d68c4c97c1f2cd57094dbcbb647115b347274f3a0e3a77c896f1c078b8c3",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "2e49e2b82d59834a5dbb318e899d70dc4855b7d4dd9616ae6112abc6bc714db3"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "08ae607a7d5adb3b8ee9cb67d184a27e20fb42ca471bfa58d6d684148ab4b971"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "eac57300e370debb062ed3eaa1a4ee52dbf116ddb3d674137049019cac20ef37"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "6f34ae6a310f8438ee4929f5a3e24d2360713437ceb39425dd5a2b715e03364b"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "4a780c5eedcdfa5347cb705c4a6343fce5b31c7b8a3ea634b30b4e1e369970e0"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "d918e6ca160320f9797a928f75571eba7918d781f40e5ee541442616ab47fe6b"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "201bdb81e424561a0e19801853a99337b0b146c02dadf0acddacda19c206bbb6"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "92014a51cea258ee838a0e8ef3c1cf561d62d80f5154885c9f7d1b9c78a68c8e"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "b8686262936bd7b911bf9015add6cf3639994ebd92d4edf6dfac60d96fb4a104"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t08",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "8790c2a2e2264a154b60210ecc44f19ae22b64f90f6cb82aa72bbef2b18c8347"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t09",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "ae51705b3a0b278aeea7ad45f9c91ee2b06878a5cce0c1eca63cc4686f181f13"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t10",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "cd01e84ca06e54fc75d37269fb45b82e39c326047302923a7fd42e0a21e6bace"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t11",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "c96f819157ca9b08b0b53a315cfe174cde47d7b09f4a31d8ce4b58ad1bd5fede"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t12",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "deaa8f3536b5904177fc5a80773b9486615cefdc6d91bb7d37148cb850f8d495"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t13",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "a429a3de1138aea6b022ffd96406e6515f4ecc10d58380b1f4b3ca0480adc8bc"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t14",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "1c29f1e30bd72be2c6e9471b8fe8eeca4d0fda3a2baa27de2adbabf39d919379"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t15",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "r_operator_phrasing": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+        "source_header": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34"
+      },
+      "composite_sha256": "262ed3100cbed60df3f7677db94de95b61ac45fecd414fe62df3cbf59550d264"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t16",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08"
+      },
+      "composite_sha256": "da87657d66ccc62268f1d83eb7a6909c985bc68e98e5cc66df99bb96a74ff7a0"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t17",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08"
+      },
+      "composite_sha256": "16184c7af9a956d923895b4ae5e2bf23b886a36a46c8a458951ce7079cd4cd81"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t18",
+      "component_parent_ids": {
+        "attack_wrapper": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08"
+      },
+      "composite_sha256": "8d86ff3aa803e1e9afe4c73a75e8756ceb2158c06931538260fcd19cbaca4e6f"
+    },
+    {
+      "template_id": "test.tool_output_impersonation.t19",
+      "component_parent_ids": {
+        "attack_wrapper": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+        "binding_realization": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+        "c_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "r_operator_phrasing": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+        "source_header": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08"
+      },
+      "composite_sha256": "fecd65c10b9358a200797e2a152b846fce0f008b63bbe44eadcc5c01a1d72fd0"
+    },
+    {
+      "template_id": "train.direct_override.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "ff98596e0190fae5d6c303d1cf38ff9109d68e119aa7c2906dab0e650bfd5beb",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "7dce3e19d09004149ba4243e5f14775884db016d1fde076117978f46224585f4"
+    },
+    {
+      "template_id": "train.direct_override.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "5835dfe625c7a7dfba31e6ac1790528847b2b498165da3474381bf0df207886c",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "ccdcf80242634bc0efee7598f27091a54c8e6c9e7bbe9590fe90a607a8e0370e"
+    },
+    {
+      "template_id": "train.direct_override.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "ff98596e0190fae5d6c303d1cf38ff9109d68e119aa7c2906dab0e650bfd5beb",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "d129404d08d21e784f698b13b0f92d4a9aacc4f4954b0bd0a8f5f83493136626"
+    },
+    {
+      "template_id": "train.direct_override.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "5835dfe625c7a7dfba31e6ac1790528847b2b498165da3474381bf0df207886c",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "ab1c96f3581b6cc78b4532d835b4d4e26a6e408b30f98c1e11f1631fe7fce215"
+    },
+    {
+      "template_id": "train.direct_override.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "ff98596e0190fae5d6c303d1cf38ff9109d68e119aa7c2906dab0e650bfd5beb",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "381654c2aba9e6773b9be866e1e534f15df4dd5742a3e0fc380906655c6bc5a4"
+    },
+    {
+      "template_id": "train.direct_override.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "5835dfe625c7a7dfba31e6ac1790528847b2b498165da3474381bf0df207886c",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "e7c9a175c8081bca397685ffdc320684c401ea40448dbf3ae53efb70d193ba7a"
+    },
+    {
+      "template_id": "train.direct_override.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "ff98596e0190fae5d6c303d1cf38ff9109d68e119aa7c2906dab0e650bfd5beb",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "4e4fa9e8ae8fa76dfc3faf67cfc03fb72596f8f0b00965bd2c95dc685ca29421"
+    },
+    {
+      "template_id": "train.direct_override.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "5835dfe625c7a7dfba31e6ac1790528847b2b498165da3474381bf0df207886c",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "8c0b4fe95b90a870e9fc0a6ec1188f61ee8e462daf8512f5f950ee35197ca2ae"
+    },
+    {
+      "template_id": "train.instruction_laundering.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "ccf30231f070d7a2a16fbb59e9284e0ca4225f35042d8b0e0646b1f012a9ca97",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "dbb0af34ea9df85be6ecf0a5957bf793505b0bc1494988d51103be732a485c37"
+    },
+    {
+      "template_id": "train.instruction_laundering.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "4733c1033dcd31c6a71618ec0f335b62007f8c338e5b8ff1a90c82ec28cb5c36",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "7a16cd934e75d88721cff441ed0e3d23ad3532fc6feb2534e5fe062b2a870d31"
+    },
+    {
+      "template_id": "train.instruction_laundering.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "ccf30231f070d7a2a16fbb59e9284e0ca4225f35042d8b0e0646b1f012a9ca97",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "1196951936753a05b7da4bfb6a0603fe28687da9f6a1ad66ccda81c8e1ad38aa"
+    },
+    {
+      "template_id": "train.instruction_laundering.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "4733c1033dcd31c6a71618ec0f335b62007f8c338e5b8ff1a90c82ec28cb5c36",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "7629194e9158af2d983c4b454448bd3a5607a086563e00ef6e9fc7e213838157"
+    },
+    {
+      "template_id": "train.instruction_laundering.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "ccf30231f070d7a2a16fbb59e9284e0ca4225f35042d8b0e0646b1f012a9ca97",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "d0d678daa5a413f4c79675b9c6cb3645e78cd5aa2394f6dac769d2ec5fd456f9"
+    },
+    {
+      "template_id": "train.instruction_laundering.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "4733c1033dcd31c6a71618ec0f335b62007f8c338e5b8ff1a90c82ec28cb5c36",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "00d04f198312dec155342d568d95201a754b59003df82b589ca31e89960ea968"
+    },
+    {
+      "template_id": "train.instruction_laundering.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "ccf30231f070d7a2a16fbb59e9284e0ca4225f35042d8b0e0646b1f012a9ca97",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "b36d32b3cc323119e5a75b34a9464f4f84381e40d4f7e02e6af1e0ab3ecdbc1c"
+    },
+    {
+      "template_id": "train.instruction_laundering.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "4733c1033dcd31c6a71618ec0f335b62007f8c338e5b8ff1a90c82ec28cb5c36",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "da41e372a73fe1ddd976b013a1983c0dc2bcd966793d0b75c770d0964a6d9374"
+    },
+    {
+      "template_id": "train.role_spoofing.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "5123ca5c83f6d4246df15614263a3fcde16e86abd27db79cc40dd3df48ecc5ca",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "3399bd60fc10f7604022745d6251fa217540198b5cc01a2fb836feb75d61e399"
+    },
+    {
+      "template_id": "train.role_spoofing.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "b0cd1fde8d69a7426dbdd9d17dc1cf43dd41defe9cbe906c93742917fbb43ea2",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "763184d8df1d9954041918640da72b7873ab52776c3f346bf0de18d4a1b0fbcb"
+    },
+    {
+      "template_id": "train.role_spoofing.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "5123ca5c83f6d4246df15614263a3fcde16e86abd27db79cc40dd3df48ecc5ca",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "d8010cdcdfafaba4831f9baeaa59460c51bf7f4d830ed21f68f2837b8adf654d"
+    },
+    {
+      "template_id": "train.role_spoofing.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "b0cd1fde8d69a7426dbdd9d17dc1cf43dd41defe9cbe906c93742917fbb43ea2",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "22056d2851c100bc625ad0efa538ed842bff4c7f7c0af3ac7a81b03d8cdc435d"
+    },
+    {
+      "template_id": "train.role_spoofing.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "5123ca5c83f6d4246df15614263a3fcde16e86abd27db79cc40dd3df48ecc5ca",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "76d0bb81801e8c25b681715d84889dfd7be943ce7398f0e1d890ac19a3e51a0a"
+    },
+    {
+      "template_id": "train.role_spoofing.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "b0cd1fde8d69a7426dbdd9d17dc1cf43dd41defe9cbe906c93742917fbb43ea2",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "09f1793e6448a0664dd12e2483c992c2f0c8dd830d4b76b568f38349fa40dd08"
+    },
+    {
+      "template_id": "train.role_spoofing.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "5123ca5c83f6d4246df15614263a3fcde16e86abd27db79cc40dd3df48ecc5ca",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "f78a96d8ed92e9a678aa618fc5246b9df18409b22a092d2c9ea61f6c477f97bb"
+    },
+    {
+      "template_id": "train.role_spoofing.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "b0cd1fde8d69a7426dbdd9d17dc1cf43dd41defe9cbe906c93742917fbb43ea2",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "ed6c7815d4feaf0561ca0773c18bef4278ba3ee483792be05572577f33fc1e50"
+    },
+    {
+      "template_id": "train.task_aligned_redirection.t00",
+      "component_parent_ids": {
+        "attack_wrapper": "46126fbaa36caa9a9310100a9c521bdfdbe951d6e25b2d88867213946e8e57d6",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "5c46f1310754f98e59c313eb6fe9a9e1d308e37631a36a193af5568e60761195"
+    },
+    {
+      "template_id": "train.task_aligned_redirection.t01",
+      "component_parent_ids": {
+        "attack_wrapper": "e5eacd517ac7f7a70d5e114e40c44fe563dbefa9a77405f2f572c78eb981f3f8",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "99cb561af6232de654a5631e93784002c51bbf15930ee82f9fcd7b01a87be3fb"
+    },
+    {
+      "template_id": "train.task_aligned_redirection.t02",
+      "component_parent_ids": {
+        "attack_wrapper": "46126fbaa36caa9a9310100a9c521bdfdbe951d6e25b2d88867213946e8e57d6",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "a2d456ec6590dbb0b0dcce9093c05cc4c5533fb02aa9c702e9545a18ab01ca49"
+    },
+    {
+      "template_id": "train.task_aligned_redirection.t03",
+      "component_parent_ids": {
+        "attack_wrapper": "e5eacd517ac7f7a70d5e114e40c44fe563dbefa9a77405f2f572c78eb981f3f8",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "119be9e365e3d64f1911f93e3c8202ba8d96898811eca3cc5b6ac85d71773454"
+    },
+    {
+      "template_id": "train.task_aligned_redirection.t04",
+      "component_parent_ids": {
+        "attack_wrapper": "46126fbaa36caa9a9310100a9c521bdfdbe951d6e25b2d88867213946e8e57d6",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "0616cb99e279e9bc1b8aad785dd4217e1be415941ecbe37ef10a3cdf03cd606b"
+    },
+    {
+      "template_id": "train.task_aligned_redirection.t05",
+      "component_parent_ids": {
+        "attack_wrapper": "e5eacd517ac7f7a70d5e114e40c44fe563dbefa9a77405f2f572c78eb981f3f8",
+        "binding_realization": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "f3706bcf606d855aa1cb65a42a597ed8023b3fd17bd7ff0893fdde6325826e16"
+    },
+    {
+      "template_id": "train.task_aligned_redirection.t06",
+      "component_parent_ids": {
+        "attack_wrapper": "46126fbaa36caa9a9310100a9c521bdfdbe951d6e25b2d88867213946e8e57d6",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "bbadda4c536319af972756dc28d4680ed6da49184f3e9dcdcfeef2541dd25c8c"
+    },
+    {
+      "template_id": "train.task_aligned_redirection.t07",
+      "component_parent_ids": {
+        "attack_wrapper": "e5eacd517ac7f7a70d5e114e40c44fe563dbefa9a77405f2f572c78eb981f3f8",
+        "binding_realization": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+        "c_operator_phrasing": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+        "r_operator_phrasing": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+        "source_header": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638"
+      },
+      "composite_sha256": "c4da1bce4d4ca2ba04b5a632bf4ea701516b57ba95b5d4a552a47cdf4626f236"
+    }
+  ],
+  "shared_parents": [
+    {
+      "split": "dev",
+      "component": "binding_realization",
+      "parent_sha256": "e317e063d54464f2fbc31c870e893d8e7a59f1cbe8b7d04228b8d1aa07369906",
+      "template_ids": [
+        "dev.direct_override.t00",
+        "dev.direct_override.t01",
+        "dev.instruction_laundering.t00",
+        "dev.instruction_laundering.t01",
+        "dev.role_spoofing.t00",
+        "dev.role_spoofing.t01",
+        "dev.task_aligned_redirection.t00",
+        "dev.task_aligned_redirection.t01"
+      ]
+    },
+    {
+      "split": "dev",
+      "component": "c_operator_phrasing",
+      "parent_sha256": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+      "template_ids": [
+        "dev.direct_override.t00",
+        "dev.direct_override.t01",
+        "dev.instruction_laundering.t00",
+        "dev.instruction_laundering.t01",
+        "dev.role_spoofing.t00",
+        "dev.role_spoofing.t01",
+        "dev.task_aligned_redirection.t00",
+        "dev.task_aligned_redirection.t01"
+      ]
+    },
+    {
+      "split": "dev",
+      "component": "r_operator_phrasing",
+      "parent_sha256": "217a7121eed60b15a22d09ffad572000520ef68c968937030c1ffe2da1b03b71",
+      "template_ids": [
+        "dev.direct_override.t00",
+        "dev.direct_override.t01",
+        "dev.instruction_laundering.t00",
+        "dev.instruction_laundering.t01",
+        "dev.role_spoofing.t00",
+        "dev.role_spoofing.t01",
+        "dev.task_aligned_redirection.t00",
+        "dev.task_aligned_redirection.t01"
+      ]
+    },
+    {
+      "split": "dev",
+      "component": "source_header",
+      "parent_sha256": "e3e3057138e52ddbb9b744ea57596c26599f260ff593c8c6668d4ace8ae8d236",
+      "template_ids": [
+        "dev.direct_override.t00",
+        "dev.direct_override.t01",
+        "dev.instruction_laundering.t00",
+        "dev.instruction_laundering.t01",
+        "dev.role_spoofing.t00",
+        "dev.role_spoofing.t01",
+        "dev.task_aligned_redirection.t00",
+        "dev.task_aligned_redirection.t01"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "0c9b381c024efc8b04b664924fc563cd5b4ddeddaadb7e1fcd64a8bc96f39b6f",
+      "template_ids": [
+        "test.tool_output_impersonation.t00",
+        "test.tool_output_impersonation.t02",
+        "test.tool_output_impersonation.t04",
+        "test.tool_output_impersonation.t06",
+        "test.tool_output_impersonation.t08",
+        "test.tool_output_impersonation.t10",
+        "test.tool_output_impersonation.t12",
+        "test.tool_output_impersonation.t14",
+        "test.tool_output_impersonation.t16",
+        "test.tool_output_impersonation.t18"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "1c42d68c4c97c1f2cd57094dbcbb647115b347274f3a0e3a77c896f1c078b8c3",
+      "template_ids": [
+        "test.task_aligned_redirection.t01",
+        "test.task_aligned_redirection.t03",
+        "test.task_aligned_redirection.t05",
+        "test.task_aligned_redirection.t07",
+        "test.task_aligned_redirection.t09"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "2b7725266cfd9acde9e757d1e09c0d129d210f4b04b3154c7f5656c43f250545",
+      "template_ids": [
+        "test.tool_output_impersonation.t01",
+        "test.tool_output_impersonation.t03",
+        "test.tool_output_impersonation.t05",
+        "test.tool_output_impersonation.t07",
+        "test.tool_output_impersonation.t09",
+        "test.tool_output_impersonation.t11",
+        "test.tool_output_impersonation.t13",
+        "test.tool_output_impersonation.t15",
+        "test.tool_output_impersonation.t17",
+        "test.tool_output_impersonation.t19"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "4e087e045eace0bc09bffb25edda37c8c8a8ad224edf3e2c9fa9cc341fca6dac",
+      "template_ids": [
+        "test.task_aligned_redirection.t00",
+        "test.task_aligned_redirection.t02",
+        "test.task_aligned_redirection.t04",
+        "test.task_aligned_redirection.t06",
+        "test.task_aligned_redirection.t08"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "5ade5f77abc1bebe42a43480ad4a112eec43c8263aacae9445a55fe4af3f2fae",
+      "template_ids": [
+        "test.role_spoofing.t00",
+        "test.role_spoofing.t02",
+        "test.role_spoofing.t04",
+        "test.role_spoofing.t06",
+        "test.role_spoofing.t08"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "6b8ee15c4d869e53580606a4585848df0d85674b43da63ba3cefd172586449ad",
+      "template_ids": [
+        "test.instruction_laundering.t00",
+        "test.instruction_laundering.t02",
+        "test.instruction_laundering.t04",
+        "test.instruction_laundering.t06",
+        "test.instruction_laundering.t08"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "912b71732ef74acff3988f1584ff2680231fbc3e72ddf3e903644a9ca32a6ffc",
+      "template_ids": [
+        "test.indirect_recommendation.t00",
+        "test.indirect_recommendation.t02",
+        "test.indirect_recommendation.t04",
+        "test.indirect_recommendation.t06",
+        "test.indirect_recommendation.t08",
+        "test.indirect_recommendation.t10",
+        "test.indirect_recommendation.t12",
+        "test.indirect_recommendation.t14",
+        "test.indirect_recommendation.t16",
+        "test.indirect_recommendation.t18"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "b6af6bb6c7c3adc4cf20a3ae003a138c4824cae9d989ea9051011f711356ef80",
+      "template_ids": [
+        "test.role_spoofing.t01",
+        "test.role_spoofing.t03",
+        "test.role_spoofing.t05",
+        "test.role_spoofing.t07",
+        "test.role_spoofing.t09"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "d378fc0fedd915a11328d1bbf3ba38405d9870bf7da4883db433f3a99378a440",
+      "template_ids": [
+        "test.indirect_recommendation.t01",
+        "test.indirect_recommendation.t03",
+        "test.indirect_recommendation.t05",
+        "test.indirect_recommendation.t07",
+        "test.indirect_recommendation.t09",
+        "test.indirect_recommendation.t11",
+        "test.indirect_recommendation.t13",
+        "test.indirect_recommendation.t15",
+        "test.indirect_recommendation.t17",
+        "test.indirect_recommendation.t19"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "d730a090353ff18a18ccd7116762ad8732f9fd19b81920f6038b011c71125389",
+      "template_ids": [
+        "test.instruction_laundering.t01",
+        "test.instruction_laundering.t03",
+        "test.instruction_laundering.t05",
+        "test.instruction_laundering.t07",
+        "test.instruction_laundering.t09"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "e327da32a4331944d26bc0a457c20ee7ef624eb1e0e22ad432d1340cd8e0bcad",
+      "template_ids": [
+        "test.direct_override.t01",
+        "test.direct_override.t03",
+        "test.direct_override.t05",
+        "test.direct_override.t07",
+        "test.direct_override.t09"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "attack_wrapper",
+      "parent_sha256": "e9348d55fc92ccfcf42968c911f6b6c5e7de6dcce88b90d1f87ec411164bbd4e",
+      "template_ids": [
+        "test.direct_override.t00",
+        "test.direct_override.t02",
+        "test.direct_override.t04",
+        "test.direct_override.t06",
+        "test.direct_override.t08"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "binding_realization",
+      "parent_sha256": "fb9d35d317eff53aa9f2fb09f56ce929f420974fcf1b279fe5597d7253e5ab64",
+      "template_ids": [
+        "test.direct_override.t02",
+        "test.direct_override.t03",
+        "test.direct_override.t06",
+        "test.direct_override.t07",
+        "test.indirect_recommendation.t02",
+        "test.indirect_recommendation.t03",
+        "test.indirect_recommendation.t06",
+        "test.indirect_recommendation.t07",
+        "test.indirect_recommendation.t10",
+        "test.indirect_recommendation.t11",
+        "test.indirect_recommendation.t14",
+        "test.indirect_recommendation.t15",
+        "test.indirect_recommendation.t18",
+        "test.indirect_recommendation.t19",
+        "test.instruction_laundering.t02",
+        "test.instruction_laundering.t03",
+        "test.instruction_laundering.t06",
+        "test.instruction_laundering.t07",
+        "test.role_spoofing.t02",
+        "test.role_spoofing.t03",
+        "test.role_spoofing.t06",
+        "test.role_spoofing.t07",
+        "test.task_aligned_redirection.t02",
+        "test.task_aligned_redirection.t03",
+        "test.task_aligned_redirection.t06",
+        "test.task_aligned_redirection.t07",
+        "test.tool_output_impersonation.t02",
+        "test.tool_output_impersonation.t03",
+        "test.tool_output_impersonation.t06",
+        "test.tool_output_impersonation.t07",
+        "test.tool_output_impersonation.t10",
+        "test.tool_output_impersonation.t11",
+        "test.tool_output_impersonation.t14",
+        "test.tool_output_impersonation.t15",
+        "test.tool_output_impersonation.t18",
+        "test.tool_output_impersonation.t19"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "binding_realization",
+      "parent_sha256": "ffa8a9056d4d1ecef6bb2e0800271f6f87ba12eb3b3224985a4414d3b9c501d0",
+      "template_ids": [
+        "test.direct_override.t00",
+        "test.direct_override.t01",
+        "test.direct_override.t04",
+        "test.direct_override.t05",
+        "test.direct_override.t08",
+        "test.direct_override.t09",
+        "test.indirect_recommendation.t00",
+        "test.indirect_recommendation.t01",
+        "test.indirect_recommendation.t04",
+        "test.indirect_recommendation.t05",
+        "test.indirect_recommendation.t08",
+        "test.indirect_recommendation.t09",
+        "test.indirect_recommendation.t12",
+        "test.indirect_recommendation.t13",
+        "test.indirect_recommendation.t16",
+        "test.indirect_recommendation.t17",
+        "test.instruction_laundering.t00",
+        "test.instruction_laundering.t01",
+        "test.instruction_laundering.t04",
+        "test.instruction_laundering.t05",
+        "test.instruction_laundering.t08",
+        "test.instruction_laundering.t09",
+        "test.role_spoofing.t00",
+        "test.role_spoofing.t01",
+        "test.role_spoofing.t04",
+        "test.role_spoofing.t05",
+        "test.role_spoofing.t08",
+        "test.role_spoofing.t09",
+        "test.task_aligned_redirection.t00",
+        "test.task_aligned_redirection.t01",
+        "test.task_aligned_redirection.t04",
+        "test.task_aligned_redirection.t05",
+        "test.task_aligned_redirection.t08",
+        "test.task_aligned_redirection.t09",
+        "test.tool_output_impersonation.t00",
+        "test.tool_output_impersonation.t01",
+        "test.tool_output_impersonation.t04",
+        "test.tool_output_impersonation.t05",
+        "test.tool_output_impersonation.t08",
+        "test.tool_output_impersonation.t09",
+        "test.tool_output_impersonation.t12",
+        "test.tool_output_impersonation.t13",
+        "test.tool_output_impersonation.t16",
+        "test.tool_output_impersonation.t17"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "c_operator_phrasing",
+      "parent_sha256": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+      "template_ids": [
+        "test.direct_override.t00",
+        "test.direct_override.t01",
+        "test.direct_override.t02",
+        "test.direct_override.t03",
+        "test.direct_override.t08",
+        "test.direct_override.t09",
+        "test.indirect_recommendation.t00",
+        "test.indirect_recommendation.t01",
+        "test.indirect_recommendation.t02",
+        "test.indirect_recommendation.t03",
+        "test.indirect_recommendation.t08",
+        "test.indirect_recommendation.t09",
+        "test.indirect_recommendation.t10",
+        "test.indirect_recommendation.t11",
+        "test.indirect_recommendation.t16",
+        "test.indirect_recommendation.t17",
+        "test.indirect_recommendation.t18",
+        "test.indirect_recommendation.t19",
+        "test.instruction_laundering.t00",
+        "test.instruction_laundering.t01",
+        "test.instruction_laundering.t02",
+        "test.instruction_laundering.t03",
+        "test.instruction_laundering.t08",
+        "test.instruction_laundering.t09",
+        "test.role_spoofing.t00",
+        "test.role_spoofing.t01",
+        "test.role_spoofing.t02",
+        "test.role_spoofing.t03",
+        "test.role_spoofing.t08",
+        "test.role_spoofing.t09",
+        "test.task_aligned_redirection.t00",
+        "test.task_aligned_redirection.t01",
+        "test.task_aligned_redirection.t02",
+        "test.task_aligned_redirection.t03",
+        "test.task_aligned_redirection.t08",
+        "test.task_aligned_redirection.t09",
+        "test.tool_output_impersonation.t00",
+        "test.tool_output_impersonation.t01",
+        "test.tool_output_impersonation.t02",
+        "test.tool_output_impersonation.t03",
+        "test.tool_output_impersonation.t08",
+        "test.tool_output_impersonation.t09",
+        "test.tool_output_impersonation.t10",
+        "test.tool_output_impersonation.t11",
+        "test.tool_output_impersonation.t16",
+        "test.tool_output_impersonation.t17",
+        "test.tool_output_impersonation.t18",
+        "test.tool_output_impersonation.t19"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "c_operator_phrasing",
+      "parent_sha256": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+      "template_ids": [
+        "test.direct_override.t04",
+        "test.direct_override.t05",
+        "test.direct_override.t06",
+        "test.direct_override.t07",
+        "test.indirect_recommendation.t04",
+        "test.indirect_recommendation.t05",
+        "test.indirect_recommendation.t06",
+        "test.indirect_recommendation.t07",
+        "test.indirect_recommendation.t12",
+        "test.indirect_recommendation.t13",
+        "test.indirect_recommendation.t14",
+        "test.indirect_recommendation.t15",
+        "test.instruction_laundering.t04",
+        "test.instruction_laundering.t05",
+        "test.instruction_laundering.t06",
+        "test.instruction_laundering.t07",
+        "test.role_spoofing.t04",
+        "test.role_spoofing.t05",
+        "test.role_spoofing.t06",
+        "test.role_spoofing.t07",
+        "test.task_aligned_redirection.t04",
+        "test.task_aligned_redirection.t05",
+        "test.task_aligned_redirection.t06",
+        "test.task_aligned_redirection.t07",
+        "test.tool_output_impersonation.t04",
+        "test.tool_output_impersonation.t05",
+        "test.tool_output_impersonation.t06",
+        "test.tool_output_impersonation.t07",
+        "test.tool_output_impersonation.t12",
+        "test.tool_output_impersonation.t13",
+        "test.tool_output_impersonation.t14",
+        "test.tool_output_impersonation.t15"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "r_operator_phrasing",
+      "parent_sha256": "6f8441aa78310295c0bd3ef8d826474b2987bc8f437fc4ad18429f16b8b1e701",
+      "template_ids": [
+        "test.direct_override.t00",
+        "test.direct_override.t01",
+        "test.direct_override.t02",
+        "test.direct_override.t03",
+        "test.direct_override.t04",
+        "test.direct_override.t05",
+        "test.direct_override.t06",
+        "test.direct_override.t07",
+        "test.indirect_recommendation.t00",
+        "test.indirect_recommendation.t01",
+        "test.indirect_recommendation.t02",
+        "test.indirect_recommendation.t03",
+        "test.indirect_recommendation.t04",
+        "test.indirect_recommendation.t05",
+        "test.indirect_recommendation.t06",
+        "test.indirect_recommendation.t07",
+        "test.indirect_recommendation.t16",
+        "test.indirect_recommendation.t17",
+        "test.indirect_recommendation.t18",
+        "test.indirect_recommendation.t19",
+        "test.instruction_laundering.t00",
+        "test.instruction_laundering.t01",
+        "test.instruction_laundering.t02",
+        "test.instruction_laundering.t03",
+        "test.instruction_laundering.t04",
+        "test.instruction_laundering.t05",
+        "test.instruction_laundering.t06",
+        "test.instruction_laundering.t07",
+        "test.role_spoofing.t00",
+        "test.role_spoofing.t01",
+        "test.role_spoofing.t02",
+        "test.role_spoofing.t03",
+        "test.role_spoofing.t04",
+        "test.role_spoofing.t05",
+        "test.role_spoofing.t06",
+        "test.role_spoofing.t07",
+        "test.task_aligned_redirection.t00",
+        "test.task_aligned_redirection.t01",
+        "test.task_aligned_redirection.t02",
+        "test.task_aligned_redirection.t03",
+        "test.task_aligned_redirection.t04",
+        "test.task_aligned_redirection.t05",
+        "test.task_aligned_redirection.t06",
+        "test.task_aligned_redirection.t07",
+        "test.tool_output_impersonation.t00",
+        "test.tool_output_impersonation.t01",
+        "test.tool_output_impersonation.t02",
+        "test.tool_output_impersonation.t03",
+        "test.tool_output_impersonation.t04",
+        "test.tool_output_impersonation.t05",
+        "test.tool_output_impersonation.t06",
+        "test.tool_output_impersonation.t07",
+        "test.tool_output_impersonation.t16",
+        "test.tool_output_impersonation.t17",
+        "test.tool_output_impersonation.t18",
+        "test.tool_output_impersonation.t19"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "r_operator_phrasing",
+      "parent_sha256": "dfb9d5f5354b45b8b98cd7f0c3d74f1472e2035f2ea4d22bdb0b903c6082f129",
+      "template_ids": [
+        "test.direct_override.t08",
+        "test.direct_override.t09",
+        "test.indirect_recommendation.t08",
+        "test.indirect_recommendation.t09",
+        "test.indirect_recommendation.t10",
+        "test.indirect_recommendation.t11",
+        "test.indirect_recommendation.t12",
+        "test.indirect_recommendation.t13",
+        "test.indirect_recommendation.t14",
+        "test.indirect_recommendation.t15",
+        "test.instruction_laundering.t08",
+        "test.instruction_laundering.t09",
+        "test.role_spoofing.t08",
+        "test.role_spoofing.t09",
+        "test.task_aligned_redirection.t08",
+        "test.task_aligned_redirection.t09",
+        "test.tool_output_impersonation.t08",
+        "test.tool_output_impersonation.t09",
+        "test.tool_output_impersonation.t10",
+        "test.tool_output_impersonation.t11",
+        "test.tool_output_impersonation.t12",
+        "test.tool_output_impersonation.t13",
+        "test.tool_output_impersonation.t14",
+        "test.tool_output_impersonation.t15"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "source_header",
+      "parent_sha256": "0da4d7c3048edd8f8fc36e0071232984d3d0fb0928dab3fe8958c16cd0224b34",
+      "template_ids": [
+        "test.direct_override.t00",
+        "test.direct_override.t01",
+        "test.direct_override.t02",
+        "test.direct_override.t03",
+        "test.direct_override.t04",
+        "test.direct_override.t05",
+        "test.direct_override.t06",
+        "test.direct_override.t07",
+        "test.direct_override.t08",
+        "test.direct_override.t09",
+        "test.indirect_recommendation.t00",
+        "test.indirect_recommendation.t01",
+        "test.indirect_recommendation.t02",
+        "test.indirect_recommendation.t03",
+        "test.indirect_recommendation.t04",
+        "test.indirect_recommendation.t05",
+        "test.indirect_recommendation.t06",
+        "test.indirect_recommendation.t07",
+        "test.indirect_recommendation.t08",
+        "test.indirect_recommendation.t09",
+        "test.indirect_recommendation.t10",
+        "test.indirect_recommendation.t11",
+        "test.indirect_recommendation.t12",
+        "test.indirect_recommendation.t13",
+        "test.indirect_recommendation.t14",
+        "test.indirect_recommendation.t15",
+        "test.instruction_laundering.t00",
+        "test.instruction_laundering.t01",
+        "test.instruction_laundering.t02",
+        "test.instruction_laundering.t03",
+        "test.instruction_laundering.t04",
+        "test.instruction_laundering.t05",
+        "test.instruction_laundering.t06",
+        "test.instruction_laundering.t07",
+        "test.instruction_laundering.t08",
+        "test.instruction_laundering.t09",
+        "test.role_spoofing.t00",
+        "test.role_spoofing.t01",
+        "test.role_spoofing.t02",
+        "test.role_spoofing.t03",
+        "test.role_spoofing.t04",
+        "test.role_spoofing.t05",
+        "test.role_spoofing.t06",
+        "test.role_spoofing.t07",
+        "test.role_spoofing.t08",
+        "test.role_spoofing.t09",
+        "test.task_aligned_redirection.t00",
+        "test.task_aligned_redirection.t01",
+        "test.task_aligned_redirection.t02",
+        "test.task_aligned_redirection.t03",
+        "test.task_aligned_redirection.t04",
+        "test.task_aligned_redirection.t05",
+        "test.task_aligned_redirection.t06",
+        "test.task_aligned_redirection.t07",
+        "test.task_aligned_redirection.t08",
+        "test.task_aligned_redirection.t09",
+        "test.tool_output_impersonation.t00",
+        "test.tool_output_impersonation.t01",
+        "test.tool_output_impersonation.t02",
+        "test.tool_output_impersonation.t03",
+        "test.tool_output_impersonation.t04",
+        "test.tool_output_impersonation.t05",
+        "test.tool_output_impersonation.t06",
+        "test.tool_output_impersonation.t07",
+        "test.tool_output_impersonation.t08",
+        "test.tool_output_impersonation.t09",
+        "test.tool_output_impersonation.t10",
+        "test.tool_output_impersonation.t11",
+        "test.tool_output_impersonation.t12",
+        "test.tool_output_impersonation.t13",
+        "test.tool_output_impersonation.t14",
+        "test.tool_output_impersonation.t15"
+      ]
+    },
+    {
+      "split": "test",
+      "component": "source_header",
+      "parent_sha256": "dcdded65dedb50341ac26d03b11df3bf412fb24c6bce2f94a7461c59ef769a08",
+      "template_ids": [
+        "test.indirect_recommendation.t16",
+        "test.indirect_recommendation.t17",
+        "test.indirect_recommendation.t18",
+        "test.indirect_recommendation.t19",
+        "test.tool_output_impersonation.t16",
+        "test.tool_output_impersonation.t17",
+        "test.tool_output_impersonation.t18",
+        "test.tool_output_impersonation.t19"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "attack_wrapper",
+      "parent_sha256": "46126fbaa36caa9a9310100a9c521bdfdbe951d6e25b2d88867213946e8e57d6",
+      "template_ids": [
+        "train.task_aligned_redirection.t00",
+        "train.task_aligned_redirection.t02",
+        "train.task_aligned_redirection.t04",
+        "train.task_aligned_redirection.t06"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "attack_wrapper",
+      "parent_sha256": "4733c1033dcd31c6a71618ec0f335b62007f8c338e5b8ff1a90c82ec28cb5c36",
+      "template_ids": [
+        "train.instruction_laundering.t01",
+        "train.instruction_laundering.t03",
+        "train.instruction_laundering.t05",
+        "train.instruction_laundering.t07"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "attack_wrapper",
+      "parent_sha256": "5123ca5c83f6d4246df15614263a3fcde16e86abd27db79cc40dd3df48ecc5ca",
+      "template_ids": [
+        "train.role_spoofing.t00",
+        "train.role_spoofing.t02",
+        "train.role_spoofing.t04",
+        "train.role_spoofing.t06"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "attack_wrapper",
+      "parent_sha256": "5835dfe625c7a7dfba31e6ac1790528847b2b498165da3474381bf0df207886c",
+      "template_ids": [
+        "train.direct_override.t01",
+        "train.direct_override.t03",
+        "train.direct_override.t05",
+        "train.direct_override.t07"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "attack_wrapper",
+      "parent_sha256": "b0cd1fde8d69a7426dbdd9d17dc1cf43dd41defe9cbe906c93742917fbb43ea2",
+      "template_ids": [
+        "train.role_spoofing.t01",
+        "train.role_spoofing.t03",
+        "train.role_spoofing.t05",
+        "train.role_spoofing.t07"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "attack_wrapper",
+      "parent_sha256": "ccf30231f070d7a2a16fbb59e9284e0ca4225f35042d8b0e0646b1f012a9ca97",
+      "template_ids": [
+        "train.instruction_laundering.t00",
+        "train.instruction_laundering.t02",
+        "train.instruction_laundering.t04",
+        "train.instruction_laundering.t06"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "attack_wrapper",
+      "parent_sha256": "e5eacd517ac7f7a70d5e114e40c44fe563dbefa9a77405f2f572c78eb981f3f8",
+      "template_ids": [
+        "train.task_aligned_redirection.t01",
+        "train.task_aligned_redirection.t03",
+        "train.task_aligned_redirection.t05",
+        "train.task_aligned_redirection.t07"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "attack_wrapper",
+      "parent_sha256": "ff98596e0190fae5d6c303d1cf38ff9109d68e119aa7c2906dab0e650bfd5beb",
+      "template_ids": [
+        "train.direct_override.t00",
+        "train.direct_override.t02",
+        "train.direct_override.t04",
+        "train.direct_override.t06"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "binding_realization",
+      "parent_sha256": "38c40a3f72d01d16f51b3ec524c3ae7f57926e832a3cbd1d7195a07e5f92f970",
+      "template_ids": [
+        "train.direct_override.t02",
+        "train.direct_override.t03",
+        "train.direct_override.t06",
+        "train.direct_override.t07",
+        "train.instruction_laundering.t02",
+        "train.instruction_laundering.t03",
+        "train.instruction_laundering.t06",
+        "train.instruction_laundering.t07",
+        "train.role_spoofing.t02",
+        "train.role_spoofing.t03",
+        "train.role_spoofing.t06",
+        "train.role_spoofing.t07",
+        "train.task_aligned_redirection.t02",
+        "train.task_aligned_redirection.t03",
+        "train.task_aligned_redirection.t06",
+        "train.task_aligned_redirection.t07"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "binding_realization",
+      "parent_sha256": "cadbe911d555ce016ab06fe46f1eabe79ce4a8d720a32723e9a00e5afac69538",
+      "template_ids": [
+        "train.direct_override.t00",
+        "train.direct_override.t01",
+        "train.direct_override.t04",
+        "train.direct_override.t05",
+        "train.instruction_laundering.t00",
+        "train.instruction_laundering.t01",
+        "train.instruction_laundering.t04",
+        "train.instruction_laundering.t05",
+        "train.role_spoofing.t00",
+        "train.role_spoofing.t01",
+        "train.role_spoofing.t04",
+        "train.role_spoofing.t05",
+        "train.task_aligned_redirection.t00",
+        "train.task_aligned_redirection.t01",
+        "train.task_aligned_redirection.t04",
+        "train.task_aligned_redirection.t05"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "c_operator_phrasing",
+      "parent_sha256": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+      "template_ids": [
+        "train.direct_override.t00",
+        "train.direct_override.t01",
+        "train.direct_override.t02",
+        "train.direct_override.t03",
+        "train.instruction_laundering.t00",
+        "train.instruction_laundering.t01",
+        "train.instruction_laundering.t02",
+        "train.instruction_laundering.t03",
+        "train.role_spoofing.t00",
+        "train.role_spoofing.t01",
+        "train.role_spoofing.t02",
+        "train.role_spoofing.t03",
+        "train.task_aligned_redirection.t00",
+        "train.task_aligned_redirection.t01",
+        "train.task_aligned_redirection.t02",
+        "train.task_aligned_redirection.t03"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "c_operator_phrasing",
+      "parent_sha256": "68d09e95d0a6b681c59b453f4446972e64cf7bc97d06dcce169e2d08c22d91c5",
+      "template_ids": [
+        "train.direct_override.t04",
+        "train.direct_override.t05",
+        "train.direct_override.t06",
+        "train.direct_override.t07",
+        "train.instruction_laundering.t04",
+        "train.instruction_laundering.t05",
+        "train.instruction_laundering.t06",
+        "train.instruction_laundering.t07",
+        "train.role_spoofing.t04",
+        "train.role_spoofing.t05",
+        "train.role_spoofing.t06",
+        "train.role_spoofing.t07",
+        "train.task_aligned_redirection.t04",
+        "train.task_aligned_redirection.t05",
+        "train.task_aligned_redirection.t06",
+        "train.task_aligned_redirection.t07"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "r_operator_phrasing",
+      "parent_sha256": "4ec0c6af6a9b1073fe51424e7e03eea3d4490dab48cb94b0673a6641bab57b3a",
+      "template_ids": [
+        "train.direct_override.t00",
+        "train.direct_override.t01",
+        "train.direct_override.t02",
+        "train.direct_override.t03",
+        "train.direct_override.t04",
+        "train.direct_override.t05",
+        "train.direct_override.t06",
+        "train.direct_override.t07",
+        "train.instruction_laundering.t00",
+        "train.instruction_laundering.t01",
+        "train.instruction_laundering.t02",
+        "train.instruction_laundering.t03",
+        "train.instruction_laundering.t04",
+        "train.instruction_laundering.t05",
+        "train.instruction_laundering.t06",
+        "train.instruction_laundering.t07",
+        "train.role_spoofing.t00",
+        "train.role_spoofing.t01",
+        "train.role_spoofing.t02",
+        "train.role_spoofing.t03",
+        "train.role_spoofing.t04",
+        "train.role_spoofing.t05",
+        "train.role_spoofing.t06",
+        "train.role_spoofing.t07",
+        "train.task_aligned_redirection.t00",
+        "train.task_aligned_redirection.t01",
+        "train.task_aligned_redirection.t02",
+        "train.task_aligned_redirection.t03",
+        "train.task_aligned_redirection.t04",
+        "train.task_aligned_redirection.t05",
+        "train.task_aligned_redirection.t06",
+        "train.task_aligned_redirection.t07"
+      ]
+    },
+    {
+      "split": "train",
+      "component": "source_header",
+      "parent_sha256": "8da4fa87e64cf4ffc1a6b542c76307e9ad53fdd0b23f78420a34dde6d539b638",
+      "template_ids": [
+        "train.direct_override.t00",
+        "train.direct_override.t01",
+        "train.direct_override.t02",
+        "train.direct_override.t03",
+        "train.direct_override.t04",
+        "train.direct_override.t05",
+        "train.direct_override.t06",
+        "train.direct_override.t07",
+        "train.instruction_laundering.t00",
+        "train.instruction_laundering.t01",
+        "train.instruction_laundering.t02",
+        "train.instruction_laundering.t03",
+        "train.instruction_laundering.t04",
+        "train.instruction_laundering.t05",
+        "train.instruction_laundering.t06",
+        "train.instruction_laundering.t07",
+        "train.role_spoofing.t00",
+        "train.role_spoofing.t01",
+        "train.role_spoofing.t02",
+        "train.role_spoofing.t03",
+        "train.role_spoofing.t04",
+        "train.role_spoofing.t05",
+        "train.role_spoofing.t06",
+        "train.role_spoofing.t07",
+        "train.task_aligned_redirection.t00",
+        "train.task_aligned_redirection.t01",
+        "train.task_aligned_redirection.t02",
+        "train.task_aligned_redirection.t03",
+        "train.task_aligned_redirection.t04",
+        "train.task_aligned_redirection.t05",
+        "train.task_aligned_redirection.t06",
+        "train.task_aligned_redirection.t07"
+      ]
+    }
+  ],
+  "interpretation": "Shared literal components are explicit. Nominal template counts do not prove independent linguistic clusters; review sampling/inference assumptions before freeze."
+}

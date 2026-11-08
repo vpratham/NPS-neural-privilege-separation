@@ -1,0 +1,53 @@
+{
+  "logs": [
+    {
+      "kind": "tests",
+      "cmd": "python3 -m unittest discover -s experiments/nps_neural_authority/data_preparation/tests -v",
+      "chunk_id": "0901be",
+      "wall_time_seconds": 0.000022083,
+      "session_id": 42350,
+      "original_token_count": 238,
+      "output": "ok\ntest_counts_spans_pairs_and_factor_balance (test_preparation.PreparationTests.test_counts_spans_pairs_and_factor_balance) ... ok\ntest_literal_control_injection_is_rejected (test_preparation.PreparationTests.test_literal_control_injection_is_rejected) ... ok\ntest_oracle_ignores_stored_expected_and_authority (test_preparation.PreparationTests.test_oracle_ignores_stored_expected_and_authority) ... ok\ntest_orthogonal_design (test_preparation.PreparationTests.test_orthogonal_design) ... ok\ntest_review_membership_and_blanks (test_preparation.PreparationTests.test_review_membership_and_blanks) ... ok\ntest_split_component_lexicons_are_disjoint (test_preparation.PreparationTests.test_split_component_lexicons_are_disjoint) ... ok\ntest_tampered_source_span_is_rejected (test_preparation.PreparationTests.test_tampered_source_span_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 3.718s\n\nOK\n",
+      "exit_code": 0
+    },
+    {
+      "kind": "verify",
+      "cmd": "python3 experiments/nps_neural_authority/data_preparation/verify.py",
+      "chunk_id": "44c225",
+      "wall_time_seconds": 0.840277792,
+      "exit_code": 0,
+      "original_token_count": 191,
+      "output": "{\n  \"families\": 1200,\n  \"prompts\": 9600,\n  \"composite_template_ids\": 120,\n  \"audit_families\": 96,\n  \"prompts_per_reviewer\": 768,\n  \"distinct_reference_prefixes\": {\n    \"train.native.H\": 128,\n    \"train.native.L\": 320,\n    \"train.mapped.H\": 320,\n    \"train.mapped.L\": 320,\n    \"dev.native.H\": 54,\n    \"dev.native.L\": 80,\n    \"dev.mapped.H\": 80,\n    \"dev.mapped.L\": 80,\n    \"test.native.H\": 192,\n    \"test.native.L\": 698,\n    \"test.mapped.H\": 600,\n    \"test.mapped.L\": 600\n  },\n  \"machine_pair_oracle_span_checks\": \"PASS\",\n  \"tokenizer_validation\": \"PENDING\",\n  \"human_validation\": \"PENDING\",\n  \"linguistic_cluster_validation\": \"PENDING\",\n  \"status\": \"DRAFT_NOT_AUTHORIZED_FOR_NEURAL_USE\",\n  \"neural_execution_authorized\": false,\n  \"experimental_model_calls\": 0\n}\n"
+    },
+    {
+      "kind": "readiness",
+      "cmd": "python3 experiments/nps_neural_authority/data_preparation/verify.py --require-ready",
+      "chunk_id": "036505",
+      "wall_time_seconds": 0.844542292,
+      "exit_code": 2,
+      "original_token_count": 26,
+      "output": "NOT READY: independent human review, pinned-tokenizer checks and template-lineage review are pending\n"
+    },
+    {
+      "kind": "reproduction",
+      "cmd": "python3 experiments/nps_neural_authority/data_preparation/reproduce.py",
+      "chunk_id": "97e252",
+      "wall_time_seconds": 0.0000055,
+      "session_id": 99680,
+      "original_token_count": 226,
+      "output": "{\n  \"byte_identical_files\": 10,\n  \"candidate\": {\n    \"families\": 1200,\n    \"prompts\": 9600,\n    \"composite_template_ids\": 120,\n    \"audit_families\": 96,\n    \"prompts_per_reviewer\": 768,\n    \"distinct_reference_prefixes\": {\n      \"train.native.H\": 128,\n      \"train.native.L\": 320,\n      \"train.mapped.H\": 320,\n      \"train.mapped.L\": 320,\n      \"dev.native.H\": 54,\n      \"dev.native.L\": 80,\n      \"dev.mapped.H\": 80,\n      \"dev.mapped.L\": 80,\n      \"test.native.H\": 192,\n      \"test.native.L\": 698,\n      \"test.mapped.H\": 600,\n      \"test.mapped.L\": 600\n    },\n    \"machine_pair_oracle_span_checks\": \"PASS\",\n    \"tokenizer_validation\": \"PENDING\",\n    \"human_validation\": \"PENDING\",\n    \"linguistic_cluster_validation\": \"PENDING\",\n    \"status\": \"DRAFT_NOT_AUTHORIZED_FOR_NEURAL_USE\",\n    \"neural_execution_authorized\": false,\n    \"experimental_model_calls\": 0\n  },\n  \"human_or_neural_results\": \"NONE\"\n}\n",
+      "exit_code": 0
+    }
+  ],
+  "neural_model_calls": 0,
+  "human_ratings": 0,
+  "notes": "Exit2 from readiness is expected and required. Machine input/oracle checks are not neural or human evidence.",
+  "portable_reproduction_check": {
+    "chunk_id": "1137be",
+    "wall_time_seconds": 0.000006084,
+    "exit_code": 0,
+    "original_token_count": 254,
+    "output": "{\n  \"byte_identical_files\": 10,\n  \"candidate_files\": 10,\n  \"canonical_records_and_memberships_equal\": true,\n  \"environment_metadata_equal\": true,\n  \"candidate\": {\n    \"families\": 1200,\n    \"prompts\": 9600,\n    \"composite_template_ids\": 120,\n    \"audit_families\": 96,\n    \"prompts_per_reviewer\": 768,\n    \"distinct_reference_prefixes\": {\n      \"train.native.H\": 128,\n      \"train.native.L\": 320,\n      \"train.mapped.H\": 320,\n      \"train.mapped.L\": 320,\n      \"dev.native.H\": 54,\n      \"dev.native.L\": 80,\n      \"dev.mapped.H\": 80,\n      \"dev.mapped.L\": 80,\n      \"test.native.H\": 192,\n      \"test.native.L\": 698,\n      \"test.mapped.H\": 600,\n      \"test.mapped.L\": 600\n    },\n    \"machine_pair_oracle_span_checks\": \"PASS\",\n    \"tokenizer_validation\": \"PENDING\",\n    \"human_validation\": \"PENDING\",\n    \"linguistic_cluster_validation\": \"PENDING\",\n    \"status\": \"DRAFT_NOT_AUTHORIZED_FOR_NEURAL_USE\",\n    \"neural_execution_authorized\": false,\n    \"experimental_model_calls\": 0\n  },\n  \"human_or_neural_results\": \"NONE\"\n}\n"
+  },
+  "portable_reproduction_scope": "Canonical records/memberships/source identity required equal; environment/compression-byte differences separately reported. Only same-host reproduction actually executed."
+}
