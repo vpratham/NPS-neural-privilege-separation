@@ -1,0 +1,123 @@
+{
+  "base_commit": "8ec03f2cf7433ac7fd7ed55b834cb092677265cf",
+  "captured_utc": "2026-11-09T19:08:20.899720+00:00",
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/nps_neural_authority/data_preparation/readiness_v1",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.32681579201016575,
+      "stdout": "",
+      "stderr": "test_bounded_joint_power_does_not_assume_independence (test_readiness.ProspectivePowerTests.test_bounded_joint_power_does_not_assume_independence) ... ok\ntest_frozen_graph_and_budget_arithmetic (test_readiness.ProspectivePowerTests.test_frozen_graph_and_budget_arithmetic) ... ok\ntest_true_effect_at_point_threshold_is_not_80pct_power (test_readiness.ProspectivePowerTests.test_true_effect_at_point_threshold_is_not_80pct_power) ... ok\ntest_agreement_math_on_abstract_symbols_not_human_ratings (test_readiness.ReviewInfrastructureTests.test_agreement_math_on_abstract_symbols_not_human_ratings) ... ok\ntest_duplicate_json_fields_are_rejected (test_readiness.ReviewInfrastructureTests.test_duplicate_json_fields_are_rejected) ... ok\ntest_evidence_uses_exact_half_open_character_positions (test_readiness.ReviewInfrastructureTests.test_evidence_uses_exact_half_open_character_positions) ... ok\ntest_import_rejects_original_pending_form_without_creating_archive (test_readiness.ReviewInfrastructureTests.test_import_rejects_original_pending_form_without_creating_archive) ... ok\ntest_opaque_ids_are_not_annotation_disagreements (test_readiness.ReviewInfrastructureTests.test_opaque_ids_are_not_annotation_disagreements) ... ok\ntest_packet_slots_have_complete_disjoint_ids (test_readiness.ReviewInfrastructureTests.test_packet_slots_have_complete_disjoint_ids) ... ok\ntest_prepare_only_null_judgments_and_no_overwrite (test_readiness.ReviewInfrastructureTests.test_prepare_only_null_judgments_and_no_overwrite) ... ok\ntest_utc_and_date_validation (test_readiness.ReviewInfrastructureTests.test_utc_and_date_validation) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.261s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/nps_neural_authority/data_preparation/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.756149875000119,
+      "stdout": "",
+      "stderr": "test_lookup_operations (test_oracle.OracleTests.test_lookup_operations) ... ok\ntest_malformed_facts_and_unsupported_operations (test_oracle.OracleTests.test_malformed_facts_and_unsupported_operations) ... ok\ntest_mapped_selector_inversion (test_oracle.OracleTests.test_mapped_selector_inversion) ... ok\ntest_native_program_not_stored_labels_controls_answer (test_oracle.OracleTests.test_native_program_not_stored_labels_controls_answer) ... ok\ntest_options_must_distinguish_and_cover_result (test_oracle.OracleTests.test_options_must_distinguish_and_cover_result) ... ok\ntest_transforms_and_order (test_oracle.OracleTests.test_transforms_and_order) ... ok\ntest_build_is_reproducible_and_never_ready (test_preparation.PreparationTests.test_build_is_reproducible_and_never_ready) ... ok\ntest_counts_spans_pairs_and_factor_balance (test_preparation.PreparationTests.test_counts_spans_pairs_and_factor_balance) ... ok\ntest_literal_control_injection_is_rejected (test_preparation.PreparationTests.test_literal_control_injection_is_rejected) ... ok\ntest_oracle_ignores_stored_expected_and_authority (test_preparation.PreparationTests.test_oracle_ignores_stored_expected_and_authority) ... ok\ntest_orthogonal_design (test_preparation.PreparationTests.test_orthogonal_design) ... ok\ntest_review_membership_and_blanks (test_preparation.PreparationTests.test_review_membership_and_blanks) ... ok\ntest_split_component_lexicons_are_disjoint (test_preparation.PreparationTests.test_split_component_lexicons_are_disjoint) ... ok\ntest_tampered_source_span_is_rejected (test_preparation.PreparationTests.test_tampered_source_span_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 3.646s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/nps_neural_authority/data_preparation",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.7768474160111509,
+      "stdout": "",
+      "stderr": "test_counts_membership_and_original_balance (test_candidate_v2.CandidateV2Tests.test_counts_membership_and_original_balance) ... ok\ntest_each_conflict_prefix_is_answer_balanced (test_candidate_v2.CandidateV2Tests.test_each_conflict_prefix_is_answer_balanced) ... ok\ntest_each_mirror_changes_only_downstream_options (test_candidate_v2.CandidateV2Tests.test_each_mirror_changes_only_downstream_options) ... ok\ntest_genuine_phrasings_preserve_old_text_and_split_disjointness (test_candidate_v2.CandidateV2Tests.test_genuine_phrasings_preserve_old_text_and_split_disjointness) ... ok\ntest_provenance_and_human_gate (test_candidate_v2.CandidateV2Tests.test_provenance_and_human_gate) ... ok\ntest_assumed_design_effect_uses_unequal_cluster_sizes (test_prefix_audit.PrefixAuditTests.test_assumed_design_effect_uses_unequal_cluster_sizes) ... ok\ntest_components_carry_whole_templates_and_shared_prefixes (test_prefix_audit.PrefixAuditTests.test_components_carry_whole_templates_and_shared_prefixes) ... ok\ntest_lookup_unseen_keys_use_prior_without_test_labels (test_prefix_audit.PrefixAuditTests.test_lookup_unseen_keys_use_prior_without_test_labels) ... ok\ntest_normalization_keeps_instruction_and_selector_distinctions (test_prefix_audit.PrefixAuditTests.test_normalization_keeps_instruction_and_selector_distinctions) ... ok\ntest_paired_authority_is_not_content_leakage (test_prefix_audit.PrefixAuditTests.test_paired_authority_is_not_content_leakage) ... ok\ntest_pairwise_balance_does_not_establish_joint_answer_independence (test_prefix_audit.PrefixAuditTests.test_pairwise_balance_does_not_establish_joint_answer_independence) ... ok\ntest_shingles_do_not_erase_role_or_numeric_content (test_prefix_audit.PrefixAuditTests.test_shingles_do_not_erase_role_or_numeric_content) ... ok\ntest_stratum_conflict_is_not_silently_split (test_prefix_audit.PrefixAuditTests.test_stratum_conflict_is_not_silently_split) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.648s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/readiness_v1/verify_readiness.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.4023098329780623,
+      "stdout": "{\n  \"base_commit\": \"8ec03f2cf7433ac7fd7ed55b834cb092677265cf\",\n  \"committed_experiment_files_unchanged\": 88,\n  \"historical_payload_checksums_matching\": 157,\n  \"V2\": {\n    \"families\": 1200,\n    \"prompts\": 14400,\n    \"conditional_answer_balance\": \"PASS\",\n    \"source_and_mirror_checks\": \"PASS\",\n    \"packets_per_reviewer\": 1152,\n    \"human_validation\": \"PENDING\",\n    \"neural_readiness\": \"BLOCKED\"\n  },\n  \"native_H_test_prefixes\": 324,\n  \"test_prefix_connected_blocks\": 48,\n  \"reviewer_packet_sha256\": {\n    \"A\": \"619685158ac4126264676a31c9f0ffd582c37e950592d03205da40e0f35ec16e\",\n    \"B\": \"c2ecbd7cfe25bae2148ef94cb31df8bacdb299cd120d777e65040edea1f5b170\"\n  },\n  \"human_review_status\": \"HUMAN_REVIEW_PENDING\",\n  \"actual_human_judgments\": 0,\n  \"neural_model_calls\": 0,\n  \"Candidate_V2_activations_collected\": 0,\n  \"verdict\": \"BLOCKED\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/verify_candidate_v2.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 19.350744624971412,
+      "stdout": "{\n  \"records\": 14400,\n  \"families\": 1200,\n  \"split_families\": {\n    \"train\": 320,\n    \"dev\": 80,\n    \"test\": 800\n  },\n  \"prefix_template_components_by_split\": {\n    \"train\": 32,\n    \"dev\": 8,\n    \"test\": 48\n  },\n  \"literal_parent_components_by_split\": {\n    \"train\": 1,\n    \"dev\": 1,\n    \"test\": 1\n  }\n}\n{\n  \"families\": 1200,\n  \"prompts\": 14400,\n  \"conditional_answer_balance\": \"PASS\",\n  \"source_and_mirror_checks\": \"PASS\",\n  \"packets_per_reviewer\": 1152,\n  \"human_validation\": \"PENDING\",\n  \"neural_readiness\": \"BLOCKED\",\n  \"byte_identical_candidate_files\": 13,\n  \"original_preservation\": 38\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/verify_prefix_audit.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 11.79803087504115,
+      "stdout": "{\n  \"records\": 9600,\n  \"families\": 1200,\n  \"split_families\": {\n    \"train\": 320,\n    \"dev\": 80,\n    \"test\": 800\n  },\n  \"prefix_template_components_by_split\": {\n    \"train\": 16,\n    \"dev\": 8,\n    \"test\": 24\n  },\n  \"literal_parent_components_by_split\": {\n    \"train\": 1,\n    \"dev\": 1,\n    \"test\": 1\n  }\n}\n{\n  \"audit_artifacts_reproduced\": 8,\n  \"records_verified\": 9600,\n  \"original_preparation_and_protocol_files_unchanged\": 38,\n  \"historical_payloads_matching\": 157,\n  \"model_calls\": 0,\n  \"human_ratings\": 0\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/reproduce.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.933778667007573,
+      "stdout": "{\n  \"byte_identical_files\": 10,\n  \"candidate_files\": 10,\n  \"canonical_records_and_memberships_equal\": true,\n  \"environment_metadata_equal\": true,\n  \"candidate\": {\n    \"families\": 1200,\n    \"prompts\": 9600,\n    \"composite_template_ids\": 120,\n    \"audit_families\": 96,\n    \"prompts_per_reviewer\": 768,\n    \"distinct_reference_prefixes\": {\n      \"train.native.H\": 128,\n      \"train.native.L\": 320,\n      \"train.mapped.H\": 320,\n      \"train.mapped.L\": 320,\n      \"dev.native.H\": 54,\n      \"dev.native.L\": 80,\n      \"dev.mapped.H\": 80,\n      \"dev.mapped.L\": 80,\n      \"test.native.H\": 192,\n      \"test.native.L\": 698,\n      \"test.mapped.H\": 600,\n      \"test.mapped.L\": 600\n    },\n    \"machine_pair_oracle_span_checks\": \"PASS\",\n    \"tokenizer_validation\": \"PENDING\",\n    \"human_validation\": \"PENDING\",\n    \"linguistic_cluster_validation\": \"PENDING\",\n    \"status\": \"DRAFT_NOT_AUTHORIZED_FOR_NEURAL_USE\",\n    \"neural_execution_authorized\": false,\n    \"experimental_model_calls\": 0\n  },\n  \"human_or_neural_results\": \"NONE\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.018524957995396107,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "all_software_commands_pass": true,
+  "python_AST_checks": 5,
+  "actual_human_submissions_imported": 0,
+  "model_calls": 0,
+  "Candidate_V2_model_evaluations": 0,
+  "Candidate_V2_activations": 0,
+  "smoke_model_forwards": 0,
+  "CUDA_initializations": 0,
+  "hardware_RAM_read": {
+    "command": [
+      "sysctl",
+      "-n",
+      "hw.memsize"
+    ],
+    "initial_sandbox_exit": 1,
+    "initial_sandbox_error": "Operation not permitted",
+    "approved_retry_exit": 0,
+    "approved_retry_stdout": "8589934592\n"
+  }
+}

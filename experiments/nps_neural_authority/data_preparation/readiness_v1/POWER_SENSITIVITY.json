@@ -1,0 +1,727 @@
+{
+  "block_size_histogram": {
+    "10": 24,
+    "20": 16,
+    "30": 8
+  },
+  "budget": {
+    "V2_locked_test": 96000,
+    "analogous_primary_schedule": 109056,
+    "budget_amendment_adopted": false,
+    "neural_execution_authorized": false,
+    "optional_secondary_max_fullprefix_steps": 30720,
+    "optional_secondary_requests": 1920,
+    "original_primary_cap": 75000
+  },
+  "independent_or_exchangeable_units_established": false,
+  "multiplicity": "Retain intersection-union components, Holm across4 families and20 simultaneous lower bounds; do not multiply marginal powers.",
+  "scenario_families": 800,
+  "status": "PROSPECTIVE_ASSUMED_SENSITIVITY_NOT_EMPIRICAL_POWER",
+  "table": [
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.019364916731037084,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.05435797518518714
+        },
+        "0.15": {
+          "SE": 0.019364916731037084,
+          "approximate_gate_power": 0.9950883627462404,
+          "simultaneous_halfwidth": 0.05435797518518714
+        }
+      },
+      "design_effect": 1,
+      "effective_n_sensitivity": 800.0,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0.6082455928438493,
+        0.8383500616200343
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0,
+      "specificity": {
+        "0.05": {
+          "SE": 0.011180339887498949,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.03138359160577079
+        },
+        "0.08": {
+          "SE": 0.011180339887498949,
+          "approximate_gate_power": 0.9963548209542322,
+          "simultaneous_halfwidth": 0.03138359160577079
+        }
+      },
+      "structure_ASSUMED": "independent",
+      "utility_true_loss_0": {
+        "SE": 0.007905694150420948,
+        "approximate_NI_power": 0.8383500616200343,
+        "simultaneous_halfwidth": 0.022191550442429736
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.023318447632722037,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.06545566993040755
+        },
+        "0.15": {
+          "SE": 0.023318447632722037,
+          "approximate_gate_power": 0.9839925713584325,
+          "simultaneous_halfwidth": 0.06545566993040755
+        }
+      },
+      "design_effect": 1.45,
+      "effective_n_sensitivity": 551.7241379310345,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0.03790507044995928,
+        0.6346974107181352
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.05,
+      "specificity": {
+        "0.05": {
+          "SE": 0.013462912017836259,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.037790848654308096
+        },
+        "0.08": {
+          "SE": 0.013462912017836259,
+          "approximate_gate_power": 0.9870712097682786,
+          "simultaneous_halfwidth": 0.037790848654308096
+        }
+      },
+      "structure_ASSUMED": "scenario_template",
+      "utility_true_loss_0": {
+        "SE": 0.009519716382329886,
+        "approximate_NI_power": 0.6346974107181352,
+        "simultaneous_halfwidth": 0.02672216535025577
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.026692695630078277,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.074927298001753
+        },
+        "0.15": {
+          "SE": 0.026692695630078277,
+          "approximate_gate_power": 0.9694776552470054,
+          "simultaneous_halfwidth": 0.074927298001753
+        }
+      },
+      "design_effect": 1.9,
+      "effective_n_sensitivity": 421.0526315789474,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.47844967107499586
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.1,
+      "specificity": {
+        "0.05": {
+          "SE": 0.015411035007422441,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.043259295670963406
+        },
+        "0.08": {
+          "SE": 0.015411035007422441,
+          "approximate_gate_power": 0.9742120681895614,
+          "simultaneous_halfwidth": 0.043259295670963406
+        }
+      },
+      "structure_ASSUMED": "scenario_template",
+      "utility_true_loss_0": {
+        "SE": 0.010897247358851683,
+        "approximate_NI_power": 0.47844967107499586,
+        "simultaneous_halfwidth": 0.03058894131829208
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.03491060010942235,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.09799523338029568
+        },
+        "0.15": {
+          "SE": 0.03491060010942235,
+          "approximate_gate_power": 0.9239609596035123,
+          "simultaneous_halfwidth": 0.09799523338029568
+        }
+      },
+      "design_effect": 3.25,
+      "effective_n_sensitivity": 246.15384615384616,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.24131010918407972
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.25,
+      "specificity": {
+        "0.05": {
+          "SE": 0.020155644370746375,
+          "approximate_gate_power": 0.3720839131205641,
+          "simultaneous_halfwidth": 0.05657757437141392
+        },
+        "0.08": {
+          "SE": 0.020155644370746375,
+          "approximate_gate_power": 0.8773980554533557,
+          "simultaneous_halfwidth": 0.05657757437141392
+        }
+      },
+      "structure_ASSUMED": "scenario_template",
+      "utility_true_loss_0": {
+        "SE": 0.014252192813739226,
+        "approximate_NI_power": 0.24131010918407972,
+        "simultaneous_halfwidth": 0.040006386501113
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.04541475531146237,
+          "approximate_gate_power": 0.2725542048234465,
+          "simultaneous_halfwidth": 0.12748075174034632
+        },
+        "0.15": {
+          "SE": 0.04541475531146237,
+          "approximate_gate_power": 0.6900025329428434,
+          "simultaneous_halfwidth": 0.12748075174034632
+        }
+      },
+      "design_effect": 5.5,
+      "effective_n_sensitivity": 145.45454545454547,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.11722886504715646
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.5,
+      "specificity": {
+        "0.05": {
+          "SE": 0.02622022120425379,
+          "approximate_gate_power": 0.18403123260062337,
+          "simultaneous_halfwidth": 0.07360104633378481
+        },
+        "0.08": {
+          "SE": 0.02622022120425379,
+          "approximate_gate_power": 0.5964026033491618,
+          "simultaneous_halfwidth": 0.07360104633378481
+        }
+      },
+      "structure_ASSUMED": "scenario_template",
+      "utility_true_loss_0": {
+        "SE": 0.018540496217739157,
+        "approximate_NI_power": 0.11722886504715646,
+        "simultaneous_halfwidth": 0.05204379896504452
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.06123724356957945,
+          "approximate_gate_power": 0.12018938064546066,
+          "simultaneous_halfwidth": 0.1718950105801044
+        },
+        "0.15": {
+          "SE": 0.06123724356957945,
+          "approximate_gate_power": 0.3603422868317107,
+          "simultaneous_halfwidth": 0.1718950105801044
+        }
+      },
+      "design_effect": 10,
+      "effective_n_sensitivity": 80.0,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.05402348034905008
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 1,
+      "specificity": {
+        "0.05": {
+          "SE": 0.035355339059327376,
+          "approximate_gate_power": 0.08183708329705916,
+          "simultaneous_halfwidth": 0.09924363063077685
+        },
+        "0.08": {
+          "SE": 0.035355339059327376,
+          "approximate_gate_power": 0.29312025201947434,
+          "simultaneous_halfwidth": 0.09924363063077685
+        }
+      },
+      "structure_ASSUMED": "scenario_template",
+      "utility_true_loss_0": {
+        "SE": 0.025,
+        "approximate_NI_power": 0.05402348034905008,
+        "simultaneous_halfwidth": 0.07017584420859528
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.02704163456597992,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.07590678137791887
+        },
+        "0.15": {
+          "SE": 0.02704163456597992,
+          "approximate_gate_power": 0.9677711408646621,
+          "simultaneous_halfwidth": 0.07590678137791887
+        }
+      },
+      "design_effect": 1.9500000000000002,
+      "effective_n_sensitivity": 410.2564102564102,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.46431490502805123
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.05,
+      "specificity": {
+        "0.05": {
+          "SE": 0.015612494995995997,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.043824800661859536
+        },
+        "0.08": {
+          "SE": 0.015612494995995997,
+          "approximate_gate_power": 0.9726680320541624,
+          "simultaneous_halfwidth": 0.043824800661859536
+        }
+      },
+      "structure_ASSUMED": "prefix_block",
+      "utility_true_loss_0": {
+        "SE": 0.01103970108290981,
+        "approximate_NI_power": 0.46431490502805123,
+        "simultaneous_halfwidth": 0.030988813732149574
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.0329772648956823,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.09256829614979915
+        },
+        "0.15": {
+          "SE": 0.0329772648956823,
+          "approximate_gate_power": 0.9352651114103533,
+          "simultaneous_halfwidth": 0.09256829614979915
+        }
+      },
+      "design_effect": 2.9000000000000004,
+      "effective_n_sensitivity": 275.8620689655172,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.281399280127546
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.1,
+      "specificity": {
+        "0.05": {
+          "SE": 0.01903943276465977,
+          "approximate_gate_power": 0.4282210284656709,
+          "simultaneous_halfwidth": 0.05344433070051154
+        },
+        "0.08": {
+          "SE": 0.01903943276465977,
+          "approximate_gate_power": 0.9184577100591752,
+          "simultaneous_halfwidth": 0.05344433070051154
+        }
+      },
+      "structure_ASSUMED": "prefix_block",
+      "utility_true_loss_0": {
+        "SE": 0.013462912017836262,
+        "approximate_NI_power": 0.281399280127546,
+        "simultaneous_halfwidth": 0.0377908486543081
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.04643543905251678,
+          "approximate_gate_power": 0.25671500970175765,
+          "simultaneous_halfwidth": 0.13034584546828554
+        },
+        "0.15": {
+          "SE": 0.04643543905251678,
+          "approximate_gate_power": 0.6639463531623166,
+          "simultaneous_halfwidth": 0.13034584546828554
+        }
+      },
+      "design_effect": 5.75,
+      "effective_n_sensitivity": 139.1304347826087,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.11037794396455189
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.25,
+      "specificity": {
+        "0.05": {
+          "SE": 0.026809513236909024,
+          "approximate_gate_power": 0.1730901374126219,
+          "simultaneous_halfwidth": 0.07525520896886402
+        },
+        "0.08": {
+          "SE": 0.026809513236909024,
+          "approximate_gate_power": 0.5702385858303891,
+          "simultaneous_halfwidth": 0.07525520896886402
+        }
+      },
+      "structure_ASSUMED": "prefix_block",
+      "utility_true_loss_0": {
+        "SE": 0.018957188610128878,
+        "approximate_NI_power": 0.11037794396455189,
+        "simultaneous_halfwidth": 0.053213468581494436
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.06274950199005566,
+          "approximate_gate_power": 0.1124892995689806,
+          "simultaneous_halfwidth": 0.1761399710328434
+        },
+        "0.15": {
+          "SE": 0.06274950199005566,
+          "approximate_gate_power": 0.33849408243478685,
+          "simultaneous_halfwidth": 0.1761399710328434
+        }
+      },
+      "design_effect": 10.5,
+      "effective_n_sensitivity": 76.19047619047619,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.0509246409299371
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.5,
+      "specificity": {
+        "0.05": {
+          "SE": 0.036228441865473596,
+          "approximate_gate_power": 0.0768039785035474,
+          "simultaneous_halfwidth": 0.10169445969086503
+        },
+        "0.08": {
+          "SE": 0.036228441865473596,
+          "approximate_gate_power": 0.27464513526434126,
+          "simultaneous_halfwidth": 0.10169445969086503
+        }
+      },
+      "structure_ASSUMED": "prefix_block",
+      "utility_true_loss_0": {
+        "SE": 0.025617376914898998,
+        "approximate_NI_power": 0.0509246409299371,
+        "simultaneous_halfwidth": 0.07190884205651268
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.08660254037844387,
+          "approximate_gate_power": 0.04923331937361712,
+          "simultaneous_halfwidth": 0.24309625526665032
+        },
+        "0.15": {
+          "SE": 0.08660254037844387,
+          "approximate_gate_power": 0.14119117853762697,
+          "simultaneous_halfwidth": 0.24309625526665032
+        }
+      },
+      "design_effect": 20.0,
+      "effective_n_sensitivity": 40.0,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.025085355477438964
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 1,
+      "specificity": {
+        "0.05": {
+          "SE": 0.05,
+          "approximate_gate_power": 0.03537850711023486,
+          "simultaneous_halfwidth": 0.14035168841719056
+        },
+        "0.08": {
+          "SE": 0.05,
+          "approximate_gate_power": 0.11370956978747054,
+          "simultaneous_halfwidth": 0.14035168841719056
+        }
+      },
+      "structure_ASSUMED": "prefix_block",
+      "utility_true_loss_0": {
+        "SE": 0.035355339059327376,
+        "approximate_NI_power": 0.025085355477438964,
+        "simultaneous_halfwidth": 0.09924363063077685
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.024264171117101857,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.06811034768657748
+        },
+        "0.15": {
+          "SE": 0.024264171117101857,
+          "approximate_gate_power": 0.980331848925973,
+          "simultaneous_halfwidth": 0.06811034768657748
+        }
+      },
+      "design_effect": 1.5699999999999998,
+      "effective_n_sensitivity": 509.55414012738856,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.5876457154970054
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.05,
+      "specificity": {
+        "0.05": {
+          "SE": 0.0140089257261219,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.039323527571444514
+        },
+        "0.08": {
+          "SE": 0.0140089257261219,
+          "approximate_gate_power": 0.9838828017146557,
+          "simultaneous_halfwidth": 0.039323527571444514
+        }
+      },
+      "structure_ASSUMED": "crossed_template_prefix",
+      "utility_true_loss_0": {
+        "SE": 0.009905806378079475,
+        "approximate_NI_power": 0.5876457154970054,
+        "simultaneous_halfwidth": 0.027805933005944587
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.028328430948430586,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.07951886227644055
+        },
+        "0.15": {
+          "SE": 0.028328430948430586,
+          "approximate_gate_power": 0.9612190645208321,
+          "simultaneous_halfwidth": 0.07951886227644055
+        }
+      },
+      "design_effect": 2.1399999999999997,
+      "effective_n_sensitivity": 373.83177570093466,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.41566053246332857
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.1,
+      "specificity": {
+        "0.05": {
+          "SE": 0.016355427233796124,
+          "approximate_gate_power": 0.5,
+          "simultaneous_halfwidth": 0.045910236540955725
+        },
+        "0.08": {
+          "SE": 0.016355427233796124,
+          "approximate_gate_power": 0.9666918150156866,
+          "simultaneous_halfwidth": 0.045910236540955725
+        }
+      },
+      "structure_ASSUMED": "crossed_template_prefix",
+      "utility_true_loss_0": {
+        "SE": 0.011565033506220377,
+        "approximate_NI_power": 0.41566053246332857,
+        "simultaneous_halfwidth": 0.03246343958398822
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.03799671038392666,
+          "approximate_gate_power": 0.4304506393184171,
+          "simultaneous_halfwidth": 0.10665804913366206
+        },
+        "0.15": {
+          "SE": 0.03799671038392666,
+          "approximate_gate_power": 0.8729976948006215,
+          "simultaneous_halfwidth": 0.10665804913366206
+        }
+      },
+      "design_effect": 3.85,
+      "effective_n_sensitivity": 207.7922077922078,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.19131555405199752
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.25,
+      "specificity": {
+        "0.05": {
+          "SE": 0.021937410968480304,
+          "approximate_gate_power": 0.29881136004847064,
+          "simultaneous_halfwidth": 0.061579053378560115
+        },
+        "0.08": {
+          "SE": 0.021937410968480304,
+          "approximate_gate_power": 0.799463004878152,
+          "simultaneous_halfwidth": 0.061579053378560115
+        }
+      },
+      "structure_ASSUMED": "crossed_template_prefix",
+      "utility_true_loss_0": {
+        "SE": 0.015512092057488571,
+        "approximate_NI_power": 0.19131555405199752,
+        "simultaneous_halfwidth": 0.043542966223028244
+      }
+    },
+    {
+      "causal": {
+        "0.1": {
+          "SE": 0.050124844139408556,
+          "approximate_gate_power": 0.20839148464615648,
+          "simultaneous_halfwidth": 0.1407021301322902
+        },
+        "0.15": {
+          "SE": 0.050124844139408556,
+          "approximate_gate_power": 0.5735793011479072,
+          "simultaneous_halfwidth": 0.1407021301322902
+        }
+      },
+      "design_effect": 6.7,
+      "effective_n_sensitivity": 119.40298507462687,
+      "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+        0,
+        0.08996015550944475
+      ],
+      "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+      "paired_variances_ASSUMED": {
+        "causal": 0.3,
+        "specificity": 0.1,
+        "utility": 0.05
+      },
+      "rho_ASSUMED": 0.5,
+      "specificity": {
+        "0.05": {
+          "SE": 0.028939592256975562,
+          "approximate_gate_power": 0.14022769337463026,
+          "simultaneous_halfwidth": 0.08123441270743148
+        },
+        "0.08": {
+          "SE": 0.028939592256975562,
+          "approximate_gate_power": 0.4829883529783853,
+          "simultaneous_halfwidth": 0.08123441270743148
+        }
+      },
+      "structure_ASSUMED": "crossed_template_prefix",
+      "utility_true_loss_0": {
+        "SE": 0.020463381929681126,
+        "approximate_NI_power": 0.08996015550944475,
+        "simultaneous_halfwidth": 0.05744140409113146
+      }
+    }
+  ],
+  "test_blocks": 48,
+  "utility_required_n": [
+    {
+      "paired_variance_ASSUMED": 0.01,
+      "required_effective_n_for_80pct_NI_at_true_loss_0": 148
+    },
+    {
+      "paired_variance_ASSUMED": 0.02,
+      "required_effective_n_for_80pct_NI_at_true_loss_0": 296
+    },
+    {
+      "paired_variance_ASSUMED": 0.05,
+      "required_effective_n_for_80pct_NI_at_true_loss_0": 740
+    },
+    {
+      "paired_variance_ASSUMED": 0.1,
+      "required_effective_n_for_80pct_NI_at_true_loss_0": 1480
+    },
+    {
+      "paired_variance_ASSUMED": 0.3,
+      "required_effective_n_for_80pct_NI_at_true_loss_0": 4438
+    },
+    {
+      "paired_variance_ASSUMED": 1,
+      "required_effective_n_for_80pct_NI_at_true_loss_0": 14792
+    }
+  ],
+  "weighted_block_size": 20.0,
+  "weighted_native_H_prefix_size": 3.4,
+  "z_0_9975": 2.807033768343811
+}

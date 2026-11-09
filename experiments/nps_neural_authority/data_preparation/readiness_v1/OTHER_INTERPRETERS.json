@@ -1,0 +1,14 @@
+[
+  {
+    "interpreter": ".venv/bin/python",
+    "exit_code": 0,
+    "stdout": "{\"python\": \"3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]\", \"packages\": {\"torch\": null, \"transformers\": null, \"tokenizers\": null}}\n",
+    "stderr": ""
+  },
+  {
+    "interpreter": "venv/bin/python",
+    "exit_code": 0,
+    "stdout": "{\"python\": \"3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]\", \"packages\": {\"torch\": null, \"transformers\": null, \"tokenizers\": null}}\n",
+    "stderr": ""
+  }
+]

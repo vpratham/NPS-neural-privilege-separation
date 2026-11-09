@@ -1,0 +1,85 @@
+{
+  "retrieval_completed_utc": "2026-11-09T19:03:47.302628+00:00",
+  "sources": [
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/raw/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json",
+      "status": "VERIFIED_UPSTREAM_TEXT",
+      "facts": {
+        "architecture": "Qwen2ForCausalLM",
+        "layers": 36,
+        "hidden_size": 2048,
+        "intermediate_size": 11008,
+        "query_heads": 16,
+        "kv_heads": 2,
+        "vocab_size": 151936,
+        "tied_embeddings": true,
+        "default_dtype": "bfloat16",
+        "default_use_cache": true
+      }
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/raw/aa8e72537993ba99e69dfaafa59ed015b17504d1/LICENSE",
+      "status": "VERIFIED_UPSTREAM_TEXT",
+      "facts": {
+        "license": "Qwen Research License",
+        "release_date": "2024-09-19",
+        "scope": "Research/noncommercial; commercial use requires separate licensing"
+      }
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/raw/aa8e72537993ba99e69dfaafa59ed015b17504d1/README.md",
+      "status": "VERIFIED_UPSTREAM_TEXT_BY_RESEARCHER",
+      "facts": {
+        "reported_parameters_approximate": "3.09B"
+      }
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/raw/aa8e72537993ba99e69dfaafa59ed015b17504d1/tokenizer_config.json",
+      "status": "RETRIEVAL_FAILED_NOT_EVIDENCE_OF_ABSENCE",
+      "local_file_sha256": null
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/raw/aa8e72537993ba99e69dfaafa59ed015b17504d1/model.safetensors.index.json",
+      "status": "RETRIEVAL_FAILED_NOT_EVIDENCE_OF_ABSENCE",
+      "local_file_sha256": null
+    },
+    {
+      "url": "https://github.com/huggingface/transformers/releases/tag/v4.57.6",
+      "status": "VERIFIED_BY_RESEARCHER",
+      "resolved_commit": "753d61104116eefc8ffc977327b441ee0c8d599f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.57.6/src/transformers/models/qwen2/modeling_qwen2.py",
+      "status": "TAG_SOURCE_STATICALLY_INSPECTED_BY_RESEARCHER",
+      "facts": {
+        "decoder_layer_return": "Tensor",
+        "block_path": "model.model.layers",
+        "after_block_final_norm": false
+      },
+      "full_SHA_raw_file_hash_verified": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.57.6/src/transformers/utils/import_utils.py",
+      "status": "TAG_SOURCE_STATICALLY_INSPECTED_BY_RESEARCHER",
+      "facts": {
+        "torch_load_minimum_in_inspected_guard": "2.6",
+        "safetensors_exception": true
+      }
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.6/notes/serialization.html",
+      "status": "VERIFIED_BY_RESEARCHER",
+      "facts": {
+        "weights_only_default_without_pickle_module": true
+      }
+    }
+  ],
+  "exact_remote_asset_bytes_saved": false,
+  "raw_remote_asset_hashes_claimed": false,
+  "tool_blockers": [
+    "Tokenizer/index web retrieval failure",
+    "Metadata-only shell fallback DNS failure; escalated retry aborted without usable output"
+  ],
+  "model_weights_downloaded": false,
+  "model_calls": 0
+}

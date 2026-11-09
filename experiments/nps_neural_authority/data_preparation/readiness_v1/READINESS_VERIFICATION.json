@@ -1,0 +1,25 @@
+{
+  "base_commit": "8ec03f2cf7433ac7fd7ed55b834cb092677265cf",
+  "committed_experiment_files_unchanged": 88,
+  "historical_payload_checksums_matching": 157,
+  "V2": {
+    "families": 1200,
+    "prompts": 14400,
+    "conditional_answer_balance": "PASS",
+    "source_and_mirror_checks": "PASS",
+    "packets_per_reviewer": 1152,
+    "human_validation": "PENDING",
+    "neural_readiness": "BLOCKED"
+  },
+  "native_H_test_prefixes": 324,
+  "test_prefix_connected_blocks": 48,
+  "reviewer_packet_sha256": {
+    "A": "619685158ac4126264676a31c9f0ffd582c37e950592d03205da40e0f35ec16e",
+    "B": "c2ecbd7cfe25bae2148ef94cb31df8bacdb299cd120d777e65040edea1f5b170"
+  },
+  "human_review_status": "HUMAN_REVIEW_PENDING",
+  "actual_human_judgments": 0,
+  "neural_model_calls": 0,
+  "Candidate_V2_activations_collected": 0,
+  "verdict": "BLOCKED"
+}

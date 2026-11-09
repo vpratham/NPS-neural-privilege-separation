@@ -1,0 +1,14 @@
+{
+  "kind": "ARCHITECTURE_ARITHMETIC_NOT_MEASURED_ALLOCATION",
+  "theoretical_parameters": 3085938688,
+  "FP32_weight_bytes": 12343754752,
+  "FP32_weight_GiB": 11.496017456054688,
+  "one_1024token_hidden_bytes": 8388608,
+  "one_attention_scores_bytes": 67108864,
+  "full_sequence_logits_bytes": 622329856,
+  "three_selected_site_vectors_bytes": 24576,
+  "measured_host_RAM_bytes": 8589934592,
+  "registered_host_RAM_minimum_bytes": 34359738368,
+  "GPU_memory_available_bytes": null,
+  "actual_peak_memory_measured": false
+}
