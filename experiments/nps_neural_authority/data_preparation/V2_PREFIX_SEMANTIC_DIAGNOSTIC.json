@@ -1,0 +1,35 @@
+{
+  "classification": "EXPLORATORY_IDEALIZED_SEMANTIC_READOUT_NOT_RAW_TEXT_GENERALIZATION",
+  "explanation": "V2 crosses every conflict prefix with both answer orientations.",
+  "results": [
+    {
+      "balanced_accuracy": 0.5,
+      "conditional_component_bootstrap_95": [
+        0.5,
+        0.5
+      ],
+      "n": 320,
+      "predicted_counts": {
+        "A": 320
+      },
+      "seen_key_rows": 320,
+      "split": "dev"
+    },
+    {
+      "balanced_accuracy": 0.5,
+      "conditional_component_bootstrap_95": [
+        0.5,
+        0.5
+      ],
+      "n": 3200,
+      "predicted_counts": {
+        "A": 3200
+      },
+      "seen_key_rows": 3200,
+      "split": "test"
+    }
+  ],
+  "source": "Saved host operation/binding/selector semantics; their English interpretation remains human-unvalidated.",
+  "timing": "Added after categorical-key audit, before any neural outputs; do not describe as original audit preregistration.",
+  "uses_facts_options_expected_labels_as_features": false
+}

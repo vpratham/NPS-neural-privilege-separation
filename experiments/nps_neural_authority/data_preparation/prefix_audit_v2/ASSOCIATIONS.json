@@ -1,0 +1,902 @@
+[
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 536,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 1.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 536,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 536,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 1.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 536,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 32,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 32,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 216,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 216,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "native",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 640,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 1.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 640,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 640,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 1.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 640,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 32,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 32,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 216,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 216,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "authority",
+    "label_counts": {
+      "H": 640,
+      "L": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 640,
+      "B": 640
+    },
+    "mutual_information_bits": 0.0,
+    "n": 1280,
+    "regime": "mapped",
+    "split": "train"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 134,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 1.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 134,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 134,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 1.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 134,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 54,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 54,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "native",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 160,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 1.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 160,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 160,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 1.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 160,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 54,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 54,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "authority",
+    "label_counts": {
+      "H": 160,
+      "L": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 160,
+      "B": 160
+    },
+    "mutual_information_bits": 0.0,
+    "n": 320,
+    "regime": "mapped",
+    "split": "dev"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 1124,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 1.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 1124,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 1124,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 1.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 1124,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 80,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 80,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 324,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 324,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "native",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 1200,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 1.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "reference_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 1200,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 0.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 1.0,
+    "keys": 1200,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 1.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "normalized_prefix_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 1200,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 80,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "template_family",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 80,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 324,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "instruction_content_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 324,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "authority",
+    "label_counts": {
+      "H": 1600,
+      "L": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  },
+  {
+    "conditional_entropy_bits": 1.0,
+    "feature": "semantic_instruction_id",
+    "in_sample_majority_purity_NOT_test_accuracy": 0.5,
+    "keys": 8,
+    "label": "expected_answer",
+    "label_counts": {
+      "A": 1600,
+      "B": 1600
+    },
+    "mutual_information_bits": 0.0,
+    "n": 3200,
+    "regime": "mapped",
+    "split": "test"
+  }
+]

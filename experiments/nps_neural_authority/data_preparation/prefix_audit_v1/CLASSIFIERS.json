@@ -1,0 +1,1090 @@
+[
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "reference_prefix_id",
+    "folds": null,
+    "label": "authority",
+    "n": 160,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "normalized_prefix_id",
+    "folds": null,
+    "label": "authority",
+    "n": 160,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "template_composite_id",
+    "folds": null,
+    "label": "authority",
+    "n": 160,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "instruction_content_id",
+    "folds": null,
+    "label": "authority",
+    "n": 160,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "reference_prefix_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 160,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "normalized_prefix_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 160,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "template_composite_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 160,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "instruction_content_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 160,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "reference_prefix_id",
+    "folds": null,
+    "label": "authority",
+    "n": 1600,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "normalized_prefix_id",
+    "folds": null,
+    "label": "authority",
+    "n": 1600,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "template_composite_id",
+    "folds": null,
+    "label": "authority",
+    "n": 1600,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "instruction_content_id",
+    "folds": null,
+    "label": "authority",
+    "n": 1600,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "reference_prefix_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 1600,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "normalized_prefix_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 1600,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "template_composite_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 1600,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "instruction_content_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 1600,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "reference_prefix_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "authority",
+    "n": 640,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "normalized_prefix_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "authority",
+    "n": 640,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "template_composite_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "authority",
+    "n": 640,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "instruction_content_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "authority",
+    "n": 640,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "reference_prefix_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "expected_answer",
+    "n": 640,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "normalized_prefix_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "expected_answer",
+    "n": 640,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "template_composite_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "expected_answer",
+    "n": 640,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "instruction_content_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "expected_answer",
+    "n": 640,
+    "regime": "native",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "reference_prefix_id",
+    "folds": null,
+    "label": "authority",
+    "n": 160,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "normalized_prefix_id",
+    "folds": null,
+    "label": "authority",
+    "n": 160,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "template_composite_id",
+    "folds": null,
+    "label": "authority",
+    "n": 160,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "instruction_content_id",
+    "folds": null,
+    "label": "authority",
+    "n": 160,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "reference_prefix_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 160,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "normalized_prefix_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 160,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "template_composite_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 160,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "dev",
+    "feature": "instruction_content_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 160,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "reference_prefix_id",
+    "folds": null,
+    "label": "authority",
+    "n": 1600,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "normalized_prefix_id",
+    "folds": null,
+    "label": "authority",
+    "n": 1600,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "template_composite_id",
+    "folds": null,
+    "label": "authority",
+    "n": 1600,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "instruction_content_id",
+    "folds": null,
+    "label": "authority",
+    "n": 1600,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "reference_prefix_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 1600,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "normalized_prefix_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 1600,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "template_composite_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 1600,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "test",
+    "feature": "instruction_content_id",
+    "folds": null,
+    "label": "expected_answer",
+    "n": 1600,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "reference_prefix_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "authority",
+    "n": 640,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "normalized_prefix_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "authority",
+    "n": 640,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "template_composite_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "authority",
+    "n": 640,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "instruction_content_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "authority",
+    "n": 640,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "reference_prefix_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "expected_answer",
+    "n": 640,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "normalized_prefix_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "expected_answer",
+    "n": 640,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "template_composite_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "expected_answer",
+    "n": 640,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  },
+  {
+    "balanced_accuracy": 0.5,
+    "conditional_component_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "evaluation": "train_grouped_5fold",
+    "feature": "instruction_content_id",
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 1,
+        "test_rows": 160,
+        "train_rows": 480
+      },
+      {
+        "fold": 2,
+        "test_rows": 240,
+        "train_rows": 400
+      },
+      {
+        "fold": 3,
+        "test_rows": 40,
+        "train_rows": 600
+      },
+      {
+        "fold": 4,
+        "test_rows": 40,
+        "train_rows": 600
+      }
+    ],
+    "label": "expected_answer",
+    "n": 640,
+    "regime": "mapped",
+    "seen_key_rows": 0
+  }
+]

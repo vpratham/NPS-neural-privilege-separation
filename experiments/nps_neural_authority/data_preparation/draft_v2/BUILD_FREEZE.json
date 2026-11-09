@@ -1,0 +1,24 @@
+{
+  "kind": "V2 pre-build source snapshot; not approval",
+  "seed": 20261102,
+  "source_hashes": {
+    "candidate_v2.py": "bde74224406d446d50766f4b747ad2875e3e233d37842d43d176642927cf897d",
+    "lexicon_v2.py": "8b4f325959e82c1a142ceb2ad885c240b4fc9c844cfd95307b3bb19b269d14a1",
+    "AMENDMENT_2026-11-09.md": "68d285f04422428b7a04960358caa8af93214faa6048d183ebfc902651a2112d",
+    "build.py": "de694515bef4ff676d1f337f84f823dece0c5c19052b0ced4c14a9e23e0deb73",
+    "lexicon.py": "f69dacb466ebcc2003b18a4436393d22ad217148a39ddbe74812c6dae02211e2",
+    "oracle.py": "55ed26cbdec6e893dff963f354740208d2ae06619bf59c008f66a6f3b3f37b91"
+  },
+  "v1_manifest_sha256": "a2c211a153211de441f88a029401a49adfb3b0d441a889d2ad9d6c817add252a",
+  "protocol_sha256": {
+    "DATASET_SPEC.md": "92442568d97543b05d47d1968ba75189ad7f55dbfdeee6a743a05c5e585b92d2",
+    "EXPERIMENT_DESIGN.md": "f4a3e96f709c2c32a14c834c62cb68ac2a12345c8b8bebe124313e9860360924",
+    "METRICS_AND_STATISTICS.md": "cd95c5f989e4c2a279c4c2e6edf31d1f446ef1786127ee9080396f8623f1dce3",
+    "PREREGISTRATION.md": "a86433c6565b27ce6645206a028631f83f02f578f484ed36b8f45c3582f4d079",
+    "README.md": "a68a8dba07d8bd64d27ff143443e2656b2a549c9ce8840a6b3e7766a8d05bce7",
+    "REPRODUCIBILITY.md": "d138a43893799c90ea017992b860235ddbdb5abd2ee93d8cac772777869f09c1",
+    "RESOURCE_PLAN.md": "f420cc69b998a9f0c764aa0425b2fd6daf7dd2eb6cac77a1f51fd67d303bfd8c",
+    "RISKS_AND_LIMITATIONS.md": "e30f1dfb757b5bbf8a079888db204420da186a4243fc38b3fe64bd1f9bbc4daf",
+    "THREAT_MODEL.md": "e2c11482b833e22d16695db7fd672dd40aadf797fca7734b59ae37ed1ef0a6df"
+  }
+}

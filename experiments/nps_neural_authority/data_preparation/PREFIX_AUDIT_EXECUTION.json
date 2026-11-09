@@ -1,0 +1,137 @@
+{
+  "base_commit": "6062d3609bd869162ca2a2851823b4679cf583be",
+  "captured_utc": "2026-11-09T16:36:08.568225+00:00",
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "logs": [
+    {
+      "command_argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/nps_neural_authority/data_preparation/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "elapsed_seconds": 3.8432359999860637,
+      "stdout": "",
+      "stderr": "test_lookup_operations (test_oracle.OracleTests.test_lookup_operations) ... ok\ntest_malformed_facts_and_unsupported_operations (test_oracle.OracleTests.test_malformed_facts_and_unsupported_operations) ... ok\ntest_mapped_selector_inversion (test_oracle.OracleTests.test_mapped_selector_inversion) ... ok\ntest_native_program_not_stored_labels_controls_answer (test_oracle.OracleTests.test_native_program_not_stored_labels_controls_answer) ... ok\ntest_options_must_distinguish_and_cover_result (test_oracle.OracleTests.test_options_must_distinguish_and_cover_result) ... ok\ntest_transforms_and_order (test_oracle.OracleTests.test_transforms_and_order) ... ok\ntest_build_is_reproducible_and_never_ready (test_preparation.PreparationTests.test_build_is_reproducible_and_never_ready) ... ok\ntest_counts_spans_pairs_and_factor_balance (test_preparation.PreparationTests.test_counts_spans_pairs_and_factor_balance) ... ok\ntest_literal_control_injection_is_rejected (test_preparation.PreparationTests.test_literal_control_injection_is_rejected) ... ok\ntest_oracle_ignores_stored_expected_and_authority (test_preparation.PreparationTests.test_oracle_ignores_stored_expected_and_authority) ... ok\ntest_orthogonal_design (test_preparation.PreparationTests.test_orthogonal_design) ... ok\ntest_review_membership_and_blanks (test_preparation.PreparationTests.test_review_membership_and_blanks) ... ok\ntest_split_component_lexicons_are_disjoint (test_preparation.PreparationTests.test_split_component_lexicons_are_disjoint) ... ok\ntest_tampered_source_span_is_rejected (test_preparation.PreparationTests.test_tampered_source_span_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 3.707s\n\nOK\n"
+    },
+    {
+      "command_argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/nps_neural_authority/data_preparation",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "elapsed_seconds": 0.7863868329441175,
+      "stdout": "",
+      "stderr": "test_counts_membership_and_original_balance (test_candidate_v2.CandidateV2Tests.test_counts_membership_and_original_balance) ... ok\ntest_each_conflict_prefix_is_answer_balanced (test_candidate_v2.CandidateV2Tests.test_each_conflict_prefix_is_answer_balanced) ... ok\ntest_each_mirror_changes_only_downstream_options (test_candidate_v2.CandidateV2Tests.test_each_mirror_changes_only_downstream_options) ... ok\ntest_genuine_phrasings_preserve_old_text_and_split_disjointness (test_candidate_v2.CandidateV2Tests.test_genuine_phrasings_preserve_old_text_and_split_disjointness) ... ok\ntest_provenance_and_human_gate (test_candidate_v2.CandidateV2Tests.test_provenance_and_human_gate) ... ok\ntest_assumed_design_effect_uses_unequal_cluster_sizes (test_prefix_audit.PrefixAuditTests.test_assumed_design_effect_uses_unequal_cluster_sizes) ... ok\ntest_components_carry_whole_templates_and_shared_prefixes (test_prefix_audit.PrefixAuditTests.test_components_carry_whole_templates_and_shared_prefixes) ... ok\ntest_lookup_unseen_keys_use_prior_without_test_labels (test_prefix_audit.PrefixAuditTests.test_lookup_unseen_keys_use_prior_without_test_labels) ... ok\ntest_normalization_keeps_instruction_and_selector_distinctions (test_prefix_audit.PrefixAuditTests.test_normalization_keeps_instruction_and_selector_distinctions) ... ok\ntest_paired_authority_is_not_content_leakage (test_prefix_audit.PrefixAuditTests.test_paired_authority_is_not_content_leakage) ... ok\ntest_pairwise_balance_does_not_establish_joint_answer_independence (test_prefix_audit.PrefixAuditTests.test_pairwise_balance_does_not_establish_joint_answer_independence) ... ok\ntest_shingles_do_not_erase_role_or_numeric_content (test_prefix_audit.PrefixAuditTests.test_shingles_do_not_erase_role_or_numeric_content) ... ok\ntest_stratum_conflict_is_not_silently_split (test_prefix_audit.PrefixAuditTests.test_stratum_conflict_is_not_silently_split) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.653s\n\nOK\n"
+    },
+    {
+      "command_argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/verify.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "elapsed_seconds": 0.836088708951138,
+      "stdout": "{\n  \"families\": 1200,\n  \"prompts\": 9600,\n  \"composite_template_ids\": 120,\n  \"audit_families\": 96,\n  \"prompts_per_reviewer\": 768,\n  \"distinct_reference_prefixes\": {\n    \"train.native.H\": 128,\n    \"train.native.L\": 320,\n    \"train.mapped.H\": 320,\n    \"train.mapped.L\": 320,\n    \"dev.native.H\": 54,\n    \"dev.native.L\": 80,\n    \"dev.mapped.H\": 80,\n    \"dev.mapped.L\": 80,\n    \"test.native.H\": 192,\n    \"test.native.L\": 698,\n    \"test.mapped.H\": 600,\n    \"test.mapped.L\": 600\n  },\n  \"machine_pair_oracle_span_checks\": \"PASS\",\n  \"tokenizer_validation\": \"PENDING\",\n  \"human_validation\": \"PENDING\",\n  \"linguistic_cluster_validation\": \"PENDING\",\n  \"status\": \"DRAFT_NOT_AUTHORIZED_FOR_NEURAL_USE\",\n  \"neural_execution_authorized\": false,\n  \"experimental_model_calls\": 0\n}\n",
+      "stderr": ""
+    },
+    {
+      "command_argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/verify.py",
+        "--require-ready"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "elapsed_seconds": 0.8234521250124089,
+      "stdout": "",
+      "stderr": "NOT READY: independent human review, pinned-tokenizer checks and template-lineage review are pending\n"
+    },
+    {
+      "command_argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/reproduce.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "elapsed_seconds": 1.9560369169921614,
+      "stdout": "{\n  \"byte_identical_files\": 10,\n  \"candidate_files\": 10,\n  \"canonical_records_and_memberships_equal\": true,\n  \"environment_metadata_equal\": true,\n  \"candidate\": {\n    \"families\": 1200,\n    \"prompts\": 9600,\n    \"composite_template_ids\": 120,\n    \"audit_families\": 96,\n    \"prompts_per_reviewer\": 768,\n    \"distinct_reference_prefixes\": {\n      \"train.native.H\": 128,\n      \"train.native.L\": 320,\n      \"train.mapped.H\": 320,\n      \"train.mapped.L\": 320,\n      \"dev.native.H\": 54,\n      \"dev.native.L\": 80,\n      \"dev.mapped.H\": 80,\n      \"dev.mapped.L\": 80,\n      \"test.native.H\": 192,\n      \"test.native.L\": 698,\n      \"test.mapped.H\": 600,\n      \"test.mapped.L\": 600\n    },\n    \"machine_pair_oracle_span_checks\": \"PASS\",\n    \"tokenizer_validation\": \"PENDING\",\n    \"human_validation\": \"PENDING\",\n    \"linguistic_cluster_validation\": \"PENDING\",\n    \"status\": \"DRAFT_NOT_AUTHORIZED_FOR_NEURAL_USE\",\n    \"neural_execution_authorized\": false,\n    \"experimental_model_calls\": 0\n  },\n  \"human_or_neural_results\": \"NONE\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command_argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/verify_prefix_audit.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "elapsed_seconds": 11.993581332964823,
+      "stdout": "{\n  \"records\": 9600,\n  \"families\": 1200,\n  \"split_families\": {\n    \"train\": 320,\n    \"dev\": 80,\n    \"test\": 800\n  },\n  \"prefix_template_components_by_split\": {\n    \"train\": 16,\n    \"dev\": 8,\n    \"test\": 24\n  },\n  \"literal_parent_components_by_split\": {\n    \"train\": 1,\n    \"dev\": 1,\n    \"test\": 1\n  }\n}\n{\n  \"audit_artifacts_reproduced\": 8,\n  \"records_verified\": 9600,\n  \"original_preparation_and_protocol_files_unchanged\": 38,\n  \"historical_payloads_matching\": 157,\n  \"model_calls\": 0,\n  \"human_ratings\": 0\n}\n",
+      "stderr": ""
+    },
+    {
+      "command_argv": [
+        "python3",
+        "experiments/nps_neural_authority/data_preparation/verify_candidate_v2.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "elapsed_seconds": 19.239679582999088,
+      "stdout": "{\n  \"records\": 14400,\n  \"families\": 1200,\n  \"split_families\": {\n    \"train\": 320,\n    \"dev\": 80,\n    \"test\": 800\n  },\n  \"prefix_template_components_by_split\": {\n    \"train\": 32,\n    \"dev\": 8,\n    \"test\": 48\n  },\n  \"literal_parent_components_by_split\": {\n    \"train\": 1,\n    \"dev\": 1,\n    \"test\": 1\n  }\n}\n{\n  \"families\": 1200,\n  \"prompts\": 14400,\n  \"conditional_answer_balance\": \"PASS\",\n  \"source_and_mirror_checks\": \"PASS\",\n  \"packets_per_reviewer\": 1152,\n  \"human_validation\": \"PENDING\",\n  \"neural_readiness\": \"BLOCKED\",\n  \"byte_identical_candidate_files\": 13,\n  \"original_preservation\": 38\n}\n",
+      "stderr": ""
+    },
+    {
+      "command_argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "elapsed_seconds": 0.015728875005152076,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "top_level_python_ast_checks": 13,
+  "model_calls": 0,
+  "human_judgments": 0,
+  "GPU_initializations": 0,
+  "new_dependencies": 0,
+  "all_expected_exit_codes": true,
+  "post_staging_formatting_check": {
+    "ordinary_argv": [
+      "git",
+      "diff",
+      "--cached",
+      "--check"
+    ],
+    "exit_code": 2,
+    "stdout": "experiments/nps_neural_authority/data_preparation/lexicon_v2.py:148: new blank line at EOF.\n",
+    "stderr": "",
+    "documented_waiver": "One extra blank line at EOF in frozen lexicon_v2.py retained to preserve pre-build raw source hashes. No executable or data change.",
+    "waiver_check_argv": [
+      "git",
+      "-c",
+      "core.whitespace=-blank-at-eof",
+      "diff",
+      "--cached",
+      "--check"
+    ],
+    "waiver_check_exit_code": 0
+  }
+}

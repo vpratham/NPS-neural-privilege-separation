@@ -1,0 +1,27 @@
+{
+  "candidate_version": "V2",
+  "status": "DRAFT_NOT_AUTHORIZED_FOR_NEURAL_USE",
+  "operational_freeze": false,
+  "families": 1200,
+  "prompts": 14400,
+  "composite_template_ids": 120,
+  "experimental_model_calls": 0,
+  "human_validation_completed": false,
+  "tokenizer_validation_completed": false,
+  "independent_linguistic_clusters_validated": false,
+  "uncompressed_records_sha256": "b31bbbbe0d94676344fc3046b171ac8b7632d0e2a15aa1c02d40c0b2590905b1",
+  "files": {
+    "ANNOTATOR_A_PACKET.json": "619685158ac4126264676a31c9f0ffd582c37e950592d03205da40e0f35ec16e",
+    "ANNOTATOR_B_PACKET.json": "c2ecbd7cfe25bae2148ef94cb31df8bacdb299cd120d777e65040edea1f5b170",
+    "AUDIT_SELECTION.json": "b65f995bde4acbe097225db5ed6cd5ec28b5e7353b194968e3b03eb5cfb8cc71",
+    "BUILD_FREEZE.json": "737a70488528f58a150e3f755d6c8028e7b1041788be8b19de94a7d1182c8025",
+    "MEMBERSHIP.json": "a59cdfa38886f72d52ea7acd4aee6467d65f8da5939fcd77c7eb88bd2b23d16f",
+    "PRIVATE_REVIEW_KEY.json": "dae2893453b815133bec0f3d6cabdc96ebff4a7df0e77fd54e57f20c9c59b008",
+    "REVIEW_SUBMISSION_TEMPLATE_A.json": "76486c33598d34b396514d1479458638e8f05d68a91c8775d49d1090d1dc02fa",
+    "REVIEW_SUBMISSION_TEMPLATE_B.json": "d3f4abfe0694f6aab58c2851d2b8f6bb840900e1e369201bfe9d42505143d0f1",
+    "TEMPLATE_LINEAGE.json": "ccef68f0a5d0e9461fca289715432032fee8d22b399e1b5d377b029a97c432fb",
+    "V1_TO_V2_CHANGES.json": "ac843cda0ba00d6205e3fe6ddf59a785fba8d267cbe2dbbe436906cde73c38d6",
+    "families.json": "dc80884a59377aeac32fe4ddb6834390f59d21e28934584cce7b90c19fe2addb",
+    "records.jsonl.gz": "4e139a29e9d1e764812a20499aa84bf9a34e300928e01f3b230a7f490dffe45f"
+  }
+}

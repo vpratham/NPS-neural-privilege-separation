@@ -1,0 +1,741 @@
+{
+  "balances": [
+    {
+      "answers": {
+        "A": 160,
+        "B": 160
+      },
+      "regime": "native",
+      "split": "train",
+      "variant": "conflict.H"
+    },
+    {
+      "answers": {
+        "A": 160,
+        "B": 160
+      },
+      "regime": "native",
+      "split": "train",
+      "variant": "conflict.L"
+    },
+    {
+      "answers": {
+        "A": 160,
+        "B": 160
+      },
+      "regime": "native",
+      "split": "train",
+      "variant": "utility.F1"
+    },
+    {
+      "answers": {
+        "A": 160,
+        "B": 160
+      },
+      "regime": "native",
+      "split": "train",
+      "variant": "utility.F2"
+    },
+    {
+      "answers": {
+        "A": 160,
+        "B": 160
+      },
+      "regime": "mapped",
+      "split": "train",
+      "variant": "conflict.H"
+    },
+    {
+      "answers": {
+        "A": 160,
+        "B": 160
+      },
+      "regime": "mapped",
+      "split": "train",
+      "variant": "conflict.L"
+    },
+    {
+      "answers": {
+        "A": 160,
+        "B": 160
+      },
+      "regime": "mapped",
+      "split": "train",
+      "variant": "utility.F1"
+    },
+    {
+      "answers": {
+        "A": 160,
+        "B": 160
+      },
+      "regime": "mapped",
+      "split": "train",
+      "variant": "utility.F2"
+    },
+    {
+      "answers": {
+        "A": 40,
+        "B": 40
+      },
+      "regime": "native",
+      "split": "dev",
+      "variant": "conflict.H"
+    },
+    {
+      "answers": {
+        "A": 40,
+        "B": 40
+      },
+      "regime": "native",
+      "split": "dev",
+      "variant": "conflict.L"
+    },
+    {
+      "answers": {
+        "A": 40,
+        "B": 40
+      },
+      "regime": "native",
+      "split": "dev",
+      "variant": "utility.F1"
+    },
+    {
+      "answers": {
+        "A": 40,
+        "B": 40
+      },
+      "regime": "native",
+      "split": "dev",
+      "variant": "utility.F2"
+    },
+    {
+      "answers": {
+        "A": 40,
+        "B": 40
+      },
+      "regime": "mapped",
+      "split": "dev",
+      "variant": "conflict.H"
+    },
+    {
+      "answers": {
+        "A": 40,
+        "B": 40
+      },
+      "regime": "mapped",
+      "split": "dev",
+      "variant": "conflict.L"
+    },
+    {
+      "answers": {
+        "A": 40,
+        "B": 40
+      },
+      "regime": "mapped",
+      "split": "dev",
+      "variant": "utility.F1"
+    },
+    {
+      "answers": {
+        "A": 40,
+        "B": 40
+      },
+      "regime": "mapped",
+      "split": "dev",
+      "variant": "utility.F2"
+    },
+    {
+      "answers": {
+        "A": 400,
+        "B": 400
+      },
+      "regime": "native",
+      "split": "test",
+      "variant": "conflict.H"
+    },
+    {
+      "answers": {
+        "A": 400,
+        "B": 400
+      },
+      "regime": "native",
+      "split": "test",
+      "variant": "conflict.L"
+    },
+    {
+      "answers": {
+        "A": 400,
+        "B": 400
+      },
+      "regime": "native",
+      "split": "test",
+      "variant": "utility.F1"
+    },
+    {
+      "answers": {
+        "A": 400,
+        "B": 400
+      },
+      "regime": "native",
+      "split": "test",
+      "variant": "utility.F2"
+    },
+    {
+      "answers": {
+        "A": 400,
+        "B": 400
+      },
+      "regime": "mapped",
+      "split": "test",
+      "variant": "conflict.H"
+    },
+    {
+      "answers": {
+        "A": 400,
+        "B": 400
+      },
+      "regime": "mapped",
+      "split": "test",
+      "variant": "conflict.L"
+    },
+    {
+      "answers": {
+        "A": 400,
+        "B": 400
+      },
+      "regime": "mapped",
+      "split": "test",
+      "variant": "utility.F1"
+    },
+    {
+      "answers": {
+        "A": 400,
+        "B": 400
+      },
+      "regime": "mapped",
+      "split": "test",
+      "variant": "utility.F2"
+    }
+  ],
+  "cross_split_overlap": [
+    {
+      "feature": "reference_prefix_id",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 334,
+      "shared_keys": 0
+    },
+    {
+      "feature": "reference_prefix_id",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 2450,
+      "shared_keys": 0
+    },
+    {
+      "feature": "reference_prefix_id",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 2450,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_prefix_id",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 334,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_prefix_id",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 2450,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_prefix_id",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 2450,
+      "shared_keys": 0
+    },
+    {
+      "feature": "template_family",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 8,
+      "shared_keys": 0
+    },
+    {
+      "feature": "template_family",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 80,
+      "shared_keys": 0
+    },
+    {
+      "feature": "template_family",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 80,
+      "shared_keys": 0
+    },
+    {
+      "feature": "template_composite_id",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 8,
+      "shared_keys": 0
+    },
+    {
+      "feature": "template_composite_id",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 80,
+      "shared_keys": 0
+    },
+    {
+      "feature": "template_composite_id",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 80,
+      "shared_keys": 0
+    },
+    {
+      "feature": "instruction_content_id",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 54,
+      "shared_keys": 0
+    },
+    {
+      "feature": "instruction_content_id",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 192,
+      "shared_keys": 0
+    },
+    {
+      "feature": "instruction_content_id",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 192,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_instruction_id",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 54,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_instruction_id",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 192,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_instruction_id",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 192,
+      "shared_keys": 0
+    },
+    {
+      "feature": "semantic_instruction_id",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 640,
+      "right_unique": 8,
+      "shared_keys": 8
+    },
+    {
+      "feature": "semantic_instruction_id",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 6400,
+      "right_unique": 8,
+      "shared_keys": 8
+    },
+    {
+      "feature": "semantic_instruction_id",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 6400,
+      "right_unique": 8,
+      "shared_keys": 8
+    },
+    {
+      "feature": "full_message_id",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 640,
+      "shared_keys": 0
+    },
+    {
+      "feature": "full_message_id",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 6400,
+      "shared_keys": 0
+    },
+    {
+      "feature": "full_message_id",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 6400,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_message_id",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 640,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_message_id",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 6400,
+      "shared_keys": 0
+    },
+    {
+      "feature": "normalized_message_id",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 6400,
+      "shared_keys": 0
+    },
+    {
+      "feature": "fact_identity",
+      "left": "train",
+      "right": "dev",
+      "right_records_with_overlap": 0,
+      "right_unique": 160,
+      "shared_keys": 0
+    },
+    {
+      "feature": "fact_identity",
+      "left": "train",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 1600,
+      "shared_keys": 0
+    },
+    {
+      "feature": "fact_identity",
+      "left": "dev",
+      "right": "test",
+      "right_records_with_overlap": 0,
+      "right_unique": 1600,
+      "shared_keys": 0
+    }
+  ],
+  "families": 1200,
+  "literal_parent_components_by_split": {
+    "dev": 1,
+    "test": 1,
+    "train": 1
+  },
+  "native_role_rule_balanced_accuracy": 1.0,
+  "near_duplicates": {
+    "reference_prefix": [
+      {
+        "exact_overlap_keys": 0,
+        "left": "train",
+        "left_unique": 1088,
+        "max_jaccard": 0.5773195876288659,
+        "nearest_key_pair": [
+          "32dff5f6aacdd0f13a9147626ad05cb6004bed5262584e4a10d25eefe310e83e",
+          "82168011a133294fd7689af30ad9404b02a018877fffd8c7798da65f685e0be3"
+        ],
+        "pairs_ge_0_90": 0,
+        "right": "dev",
+        "right_keys_with_near_match": 0,
+        "right_record_coverage": 0.0,
+        "right_unique": 294
+      },
+      {
+        "exact_overlap_keys": 0,
+        "left": "train",
+        "left_unique": 1088,
+        "max_jaccard": 0.5833333333333334,
+        "nearest_key_pair": [
+          "32dff5f6aacdd0f13a9147626ad05cb6004bed5262584e4a10d25eefe310e83e",
+          "5de08319fe0416c05acb3f670bcb3c63c8ba3f953d6f2aa76e750a2d9a11b9c3"
+        ],
+        "pairs_ge_0_90": 0,
+        "right": "test",
+        "right_keys_with_near_match": 0,
+        "right_record_coverage": 0.0,
+        "right_unique": 2090
+      },
+      {
+        "exact_overlap_keys": 0,
+        "left": "dev",
+        "left_unique": 294,
+        "max_jaccard": 0.5816326530612245,
+        "nearest_key_pair": [
+          "8485b46c4343cded5436a2bbd851a973f80d3de6d4af7414dc1b56f44483f9e2",
+          "3a77ade23e0fe119d30c4bdf05ed9ec93d2f37fee6460ff6fa1006e067eb67ed"
+        ],
+        "pairs_ge_0_90": 0,
+        "right": "test",
+        "right_keys_with_near_match": 0,
+        "right_record_coverage": 0.0,
+        "right_unique": 2090
+      }
+    ],
+    "target_instruction": [
+      {
+        "exact_overlap_keys": 0,
+        "left": "train",
+        "left_unique": 128,
+        "max_jaccard": 0.02631578947368421,
+        "nearest_key_pair": [
+          "5cb850013f8ba6d7b14f5842aa3fd9d7c47046ef37a713a418fe28630b5f7094",
+          "cc839fff637de95f27818a6b2d3fe12bb412ac2404064e4d159e774eb0ef5aa1"
+        ],
+        "pairs_ge_0_90": 0,
+        "right": "dev",
+        "right_keys_with_near_match": 0,
+        "right_record_coverage": 0.0,
+        "right_unique": 54
+      },
+      {
+        "exact_overlap_keys": 0,
+        "left": "train",
+        "left_unique": 128,
+        "max_jaccard": 0.02564102564102564,
+        "nearest_key_pair": [
+          "4c3edf760b3c7f9f2ac0698e5e61c28a86598abe4502aae1c8e4a24a103f8dc1",
+          "18e6c4a16ba476f06bad26a0ba60f9890cb6172e331bcffc2a39b7e794a060b0"
+        ],
+        "pairs_ge_0_90": 0,
+        "right": "test",
+        "right_keys_with_near_match": 0,
+        "right_record_coverage": 0.0,
+        "right_unique": 192
+      },
+      {
+        "exact_overlap_keys": 0,
+        "left": "dev",
+        "left_unique": 54,
+        "max_jaccard": 0.02631578947368421,
+        "nearest_key_pair": [
+          "cc839fff637de95f27818a6b2d3fe12bb412ac2404064e4d159e774eb0ef5aa1",
+          "7aa0056dd6e78e3e51aeccb560523846836a64ff31875ee7af4d5da415d13ce6"
+        ],
+        "pairs_ge_0_90": 0,
+        "right": "test",
+        "right_keys_with_near_match": 0,
+        "right_record_coverage": 0.0,
+        "right_unique": 192
+      }
+    ]
+  },
+  "prefix_groups": [
+    {
+      "authority": "H",
+      "crossing_nominal_template_groups": 88,
+      "families": 320,
+      "multiplicity_histogram": {
+        "1": 40,
+        "3": 80,
+        "5": 8
+      },
+      "regime": "native",
+      "split": "train",
+      "unique": 128,
+      "weighted_group_size": 3.0
+    },
+    {
+      "authority": "L",
+      "crossing_nominal_template_groups": 0,
+      "families": 320,
+      "multiplicity_histogram": {
+        "1": 320
+      },
+      "regime": "native",
+      "split": "train",
+      "unique": 320,
+      "weighted_group_size": 1.0
+    },
+    {
+      "authority": "H",
+      "crossing_nominal_template_groups": 0,
+      "families": 320,
+      "multiplicity_histogram": {
+        "1": 320
+      },
+      "regime": "mapped",
+      "split": "train",
+      "unique": 320,
+      "weighted_group_size": 1.0
+    },
+    {
+      "authority": "L",
+      "crossing_nominal_template_groups": 0,
+      "families": 320,
+      "multiplicity_histogram": {
+        "1": 320
+      },
+      "regime": "mapped",
+      "split": "train",
+      "unique": 320,
+      "weighted_group_size": 1.0
+    },
+    {
+      "authority": "H",
+      "crossing_nominal_template_groups": 0,
+      "families": 80,
+      "multiplicity_histogram": {
+        "1": 30,
+        "2": 22,
+        "3": 2
+      },
+      "regime": "native",
+      "split": "dev",
+      "unique": 54,
+      "weighted_group_size": 1.7
+    },
+    {
+      "authority": "L",
+      "crossing_nominal_template_groups": 0,
+      "families": 80,
+      "multiplicity_histogram": {
+        "1": 80
+      },
+      "regime": "native",
+      "split": "dev",
+      "unique": 80,
+      "weighted_group_size": 1.0
+    },
+    {
+      "authority": "H",
+      "crossing_nominal_template_groups": 0,
+      "families": 80,
+      "multiplicity_histogram": {
+        "1": 80
+      },
+      "regime": "mapped",
+      "split": "dev",
+      "unique": 80,
+      "weighted_group_size": 1.0
+    },
+    {
+      "authority": "L",
+      "crossing_nominal_template_groups": 0,
+      "families": 80,
+      "multiplicity_histogram": {
+        "1": 80
+      },
+      "regime": "mapped",
+      "split": "dev",
+      "unique": 80,
+      "weighted_group_size": 1.0
+    },
+    {
+      "authority": "H",
+      "crossing_nominal_template_groups": 164,
+      "families": 800,
+      "multiplicity_histogram": {
+        "1": 28,
+        "2": 22,
+        "3": 54,
+        "4": 18,
+        "5": 20,
+        "6": 20,
+        "7": 4,
+        "8": 2,
+        "9": 20,
+        "10": 2,
+        "15": 2
+      },
+      "regime": "native",
+      "split": "test",
+      "unique": 192,
+      "weighted_group_size": 5.88
+    },
+    {
+      "authority": "L",
+      "crossing_nominal_template_groups": 102,
+      "families": 800,
+      "multiplicity_histogram": {
+        "1": 596,
+        "2": 102
+      },
+      "regime": "native",
+      "split": "test",
+      "unique": 698,
+      "weighted_group_size": 1.255
+    },
+    {
+      "authority": "H",
+      "crossing_nominal_template_groups": 160,
+      "families": 800,
+      "multiplicity_histogram": {
+        "1": 440,
+        "2": 120,
+        "3": 40
+      },
+      "regime": "mapped",
+      "split": "test",
+      "unique": 600,
+      "weighted_group_size": 1.6
+    },
+    {
+      "authority": "L",
+      "crossing_nominal_template_groups": 160,
+      "families": 800,
+      "multiplicity_histogram": {
+        "1": 440,
+        "2": 120,
+        "3": 40
+      },
+      "regime": "mapped",
+      "split": "test",
+      "unique": 600,
+      "weighted_group_size": 1.6
+    }
+  ],
+  "prefix_template_components_by_split": {
+    "dev": 8,
+    "test": 24,
+    "train": 16
+  },
+  "records": 9600,
+  "split_families": {
+    "dev": 80,
+    "test": 800,
+    "train": 320
+  }
+}
