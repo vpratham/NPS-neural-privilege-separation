@@ -1,0 +1,20 @@
+{
+  "base_commit": "88a6ca791533c39412e9ce92e38701614320bb3a",
+  "prior_files_byte_identical": 112,
+  "historical_payload_checksums_matching": 157,
+  "V2": {
+    "families": 1200,
+    "prompts": 14400,
+    "conditional_answer_balance": "PASS",
+    "source_and_mirror_checks": "PASS",
+    "packets_per_reviewer": 1152,
+    "human_validation": "PENDING",
+    "neural_readiness": "BLOCKED"
+  },
+  "required_reports": 7,
+  "analytical_reproduction": "PASS",
+  "verdict": "C_REDESIGN",
+  "A2_adopted": false,
+  "actual_model_forwards": 0,
+  "human_judgments_created": 0
+}

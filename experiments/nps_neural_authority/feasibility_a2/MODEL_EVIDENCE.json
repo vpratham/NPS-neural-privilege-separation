@@ -1,0 +1,59 @@
+{
+  "retrieval_date": "2026-11-16",
+  "weight_downloads": 0,
+  "model_calls": 0,
+  "benchmark_warning": "Publisher utility scores are not prompt-injection scores or Candidate V2 results; Qwen strict-prompt and Meta averaged IFEval are not the same statistic.",
+  "models": [
+    {
+      "key": "qwen1.5", "id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision_reference": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "role": "Proposed separately registered engineering pilot, not primary substitution",
+      "license": "Apache-2.0",
+      "shape": {"layers":28,"hidden":1536,"intermediate":8960,"query_heads":12,"kv_heads":2,"vocab":151936,"tied":true,"qkv_bias":true},
+      "spec_status": "Pinned README verified; hidden/intermediate/vocab and remaining config fields freshly retrieved only on moving main, not a complete verified pinned snapshot",
+      "published_utility": {"IFEval_strict_prompt":42.5,"GSM8K":73.2},
+      "prompt_injection_comparable_score": null,
+      "sources": ["https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/README.md", "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/main/config.json", "https://qwenlm.github.io/blog/qwen2.5-llm/"],
+      "heuristic_access_0_to_4":4,"heuristic_compute_on_24GiB_FP32_0_to_4":4,"heuristic_repro_license_0_to_4":4
+    },
+    {
+      "key": "qwen3", "id": "Qwen/Qwen2.5-3B-Instruct",
+      "revision_reference": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "role": "Unchanged frozen primary diagnostic model",
+      "license": "Qwen Research License; research/noncommercial grant, separate commercial licensing",
+      "shape": {"layers":36,"hidden":2048,"intermediate":11008,"query_heads":16,"kv_heads":2,"vocab":151936,"tied":true,"qkv_bias":true},
+      "spec_status": "Pinned config/README/license upstream verified; local weights/tokenizer/runtime not validated",
+      "published_utility": {"IFEval_strict_prompt":58.2,"GSM8K":86.7},
+      "prompt_injection_comparable_score": null,
+      "sources": ["https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/raw/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json", "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/README.md", "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/LICENSE", "https://qwenlm.github.io/blog/qwen2.5-llm/"],
+      "heuristic_access_0_to_4":4,"heuristic_compute_on_24GiB_FP32_0_to_4":3,"heuristic_repro_license_0_to_4":3
+    },
+    {
+      "key": "llama3", "id": "meta-llama/Llama-3.2-3B-Instruct",
+      "revision_reference": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "role": "Future cross-family replication only",
+      "license": "Llama 3.2 Community License; manual HF access gate and acceptance conditions",
+      "shape": {"layers":28,"hidden":3072,"intermediate":8192,"query_heads":24,"kv_heads":8,"vocab":128256,"tied":true,"qkv_bias":false},
+      "spec_status": "HF API revision/parameter count retrieved; HF config inaccessible. Shapes/source-derived FFN from official Meta SKU/reference code at 0e0b8c519242d5833d8c11bffc1232b77ad7f301, not an executed HF load",
+      "upstream_API_parameter_count":3212749824,
+      "published_utility": {"IFEval_averaged_loose_strict_prompt_instruction":77.4,"GSM8K_CoT_8shot":77.7},
+      "prompt_injection_comparable_score": null,
+      "template_warning": "API template defaults date_string to strftime_now if available; pin date and exact template before replication",
+      "sources": ["https://huggingface.co/api/models/meta-llama/Llama-3.2-3B-Instruct", "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct", "https://github.com/meta-llama/llama-models/blob/0e0b8c519242d5833d8c11bffc1232b77ad7f301/models/sku_list.py", "https://github.com/meta-llama/llama-models/blob/0e0b8c519242d5833d8c11bffc1232b77ad7f301/models/llama3/model.py"],
+      "heuristic_access_0_to_4":4,"heuristic_compute_on_24GiB_FP32_0_to_4":3,"heuristic_repro_license_0_to_4":2
+    },
+    {
+      "key": "qwen7", "id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision_reference": null,
+      "historical_config_change_reference": "a306ca65c69cb09b9ce8ae8396fd529d509d872e",
+      "role": "Future scaling experiment only",
+      "license": "Apache-2.0",
+      "shape": {"layers":28,"hidden":3584,"intermediate":18944,"query_heads":28,"kv_heads":4,"vocab":152064,"tied":false,"qkv_bias":true},
+      "spec_status": "Config retrieved on moving main; historical config-change commit verified but not a complete recommended model/tokenizer freeze",
+      "published_utility": {"IFEval_strict_prompt":71.2,"GSM8K":91.6},
+      "prompt_injection_comparable_score": null,
+      "sources": ["https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/blob/main/config.json", "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/commit/a306ca65c69cb09b9ce8ae8396fd529d509d872e", "https://qwenlm.github.io/blog/qwen2.5-llm/"],
+      "heuristic_access_0_to_4":4,"heuristic_compute_on_24GiB_FP32_0_to_4":1,"heuristic_repro_license_0_to_4":4
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "captured_utc": "2026-11-16T04:58:39.611319+00:00",
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "executable": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "torch": {
+      "version": "2.9.0",
+      "location": "/opt/homebrew/lib/python3.14/site-packages"
+    },
+    "transformers": {
+      "version": "4.57.1",
+      "location": "/opt/homebrew/lib/python3.14/site-packages"
+    },
+    "tokenizers": {
+      "version": "0.22.1",
+      "location": "/opt/homebrew/lib/python3.14/site-packages"
+    },
+    "safetensors": {
+      "version": "0.6.2",
+      "location": "/opt/homebrew/lib/python3.14/site-packages"
+    },
+    "numpy": {
+      "version": "2.3.4",
+      "location": "/opt/homebrew/lib/python3.14/site-packages"
+    },
+    "scipy": {
+      "version": "1.16.3",
+      "location": "/opt/homebrew/lib/python3.14/site-packages"
+    },
+    "scikit-learn": {
+      "version": "1.7.2",
+      "location": "/opt/homebrew/lib/python3.14/site-packages"
+    },
+    "huggingface-hub": {
+      "version": "0.36.0",
+      "location": "/opt/homebrew/lib/python3.14/site-packages"
+    }
+  },
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "host_ram_bytes": 8589934592,
+  "host_ram_evidence": "sysctl -n hw.memsize read outside sandbox; value supplied to this inventory, not measured by a model",
+  "nvidia_smi": null,
+  "CUDA_runtime_probed": false,
+  "GPU_total_memory_bytes": null,
+  "checked_effective_hub_cache": "/Users/prathamvasa/.cache/huggingface/hub",
+  "pinned_snapshot_present": false,
+  "snapshot_files": [],
+  "other_caches_searched": false,
+  "installed_qwen2_source": {
+    "path": "/opt/homebrew/lib/python3.14/site-packages/transformers/models/qwen2/modeling_qwen2.py",
+    "sha256": "a59fa06524227361fb401baf4d177124a27aec146bc01ec931235a9abbab17cb"
+  },
+  "model_or_torch_modules_imported": false,
+  "model_calls": 0,
+  "GPU_initializations": 0,
+  "assets_downloaded": false
+}

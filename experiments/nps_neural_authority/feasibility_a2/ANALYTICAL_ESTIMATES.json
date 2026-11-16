@@ -1,0 +1,1450 @@
+{
+  "A2_adopted": false,
+  "actual_model_forwards": 0,
+  "budgets": {
+    "conditional_physical_calls_if_train_prefix_reuse_validated": 108952,
+    "current_cap": 75000,
+    "exploratory_train_dev_pilot_new_protocol_not_adopted": 11904,
+    "full": {
+      "dev": 9600,
+      "locked": 96000,
+      "repeats": 1920,
+      "smoke": 256,
+      "train_capture": 1280
+    },
+    "full_primary": 109056,
+    "ideal_lower_layer_sharing_FLOP_savings_NOT_validated": {
+      "17": 0.45,
+      "26": 0.675,
+      "8": 0.225
+    },
+    "logical_total_not_reduced_by_batching_or_reuse": 109056,
+    "model_forwards_actually_executed": 0,
+    "optional_secondary_forward_cap": 30720,
+    "optional_secondary_requests": 1920,
+    "proposed_full_cap_NOT_adopted": 110000,
+    "proposed_reserve": 944,
+    "reduced480_new_protocol_not_adopted": 70656,
+    "single_regime_new_protocol_not_adopted": 54656
+  },
+  "kind": "FEASIBILITY_ASSUMPTIONS_AND_VERIFIED_SPEC_DERIVATIONS_NOT_EXPERIMENTAL_RESULTS",
+  "models": [
+    {
+      "memory": {
+        "FP16_BF16_parameter_GiB": 2.875391960144043,
+        "FP32_parameter_GiB": 5.750783920288086,
+        "all_block_full_sequence_FP32_outputs_MiB_NOT_to_store": 168.0,
+        "all_last_token_FP32_logits_for109056_requests_GiB": 61.726318359375,
+        "hypothetical_FP32_KV_1024_MiB": 56.0,
+        "hypothetical_half_KV_1024_MiB": 28.0,
+        "one_full_sequence_logits_FP32_MiB": 593.5,
+        "one_hook_full_output_clone_FP32_MiB": 6.0,
+        "parameters_shape_derived_NOT_measured": 1543714304,
+        "persistent_KV_in_registered_no_cache_regime": 0,
+        "three_selected_FP32_vectors_KiB": 18.0,
+        "train1280_three_vectors_MiB": 22.5
+      },
+      "model": "qwen1.5",
+      "throughput_SCENARIOS_NOT_measurements": [
+        {
+          "bandwidth_GBps_ASSUMED": 40,
+          "effective_FP32_TFLOPS_ASSUMED": 0.1,
+          "forwards_per_second_scenario": 0.12474178251432683,
+          "full109056_forward_hours_scenario": 242.84832814421333,
+          "parameter_only_fit": true,
+          "profile": "CPU_hypothetical_sufficient_RAM",
+          "rough_prefill_FLOPs_proxy": 801656012800,
+          "seconds_per_forward_scenario": 8.016560128,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 40,
+          "effective_FP32_TFLOPS_ASSUMED": 0.1,
+          "forwards_per_second_scenario": 0.029922958665741167,
+          "full109056_forward_hours_scenario": 1012.3776085022038,
+          "parameter_only_fit": true,
+          "profile": "CPU_hypothetical_sufficient_RAM",
+          "rough_prefill_FLOPs_proxy": 3341915521024,
+          "seconds_per_forward_scenario": 33.41915521024,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 300,
+          "effective_FP32_TFLOPS_ASSUMED": 2,
+          "forwards_per_second_scenario": 2.4948356502865363,
+          "full109056_forward_hours_scenario": 12.142416407210666,
+          "parameter_only_fit": true,
+          "profile": "GPU16_hypothetical",
+          "rough_prefill_FLOPs_proxy": 801656012800,
+          "seconds_per_forward_scenario": 0.4008280064,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 300,
+          "effective_FP32_TFLOPS_ASSUMED": 2,
+          "forwards_per_second_scenario": 0.5984591733148232,
+          "full109056_forward_hours_scenario": 50.61888042511019,
+          "parameter_only_fit": true,
+          "profile": "GPU16_hypothetical",
+          "rough_prefill_FLOPs_proxy": 3341915521024,
+          "seconds_per_forward_scenario": 1.670957760512,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 600,
+          "effective_FP32_TFLOPS_ASSUMED": 5,
+          "forwards_per_second_scenario": 6.237089125716341,
+          "full109056_forward_hours_scenario": 4.856966562884266,
+          "parameter_only_fit": true,
+          "profile": "GPU24_hypothetical",
+          "rough_prefill_FLOPs_proxy": 801656012800,
+          "seconds_per_forward_scenario": 0.16033120256,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 600,
+          "effective_FP32_TFLOPS_ASSUMED": 5,
+          "forwards_per_second_scenario": 1.4961479332870584,
+          "full109056_forward_hours_scenario": 20.247552170044074,
+          "parameter_only_fit": true,
+          "profile": "GPU24_hypothetical",
+          "rough_prefill_FLOPs_proxy": 3341915521024,
+          "seconds_per_forward_scenario": 0.6683831042048,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 1200,
+          "effective_FP32_TFLOPS_ASSUMED": 10,
+          "forwards_per_second_scenario": 12.474178251432683,
+          "full109056_forward_hours_scenario": 2.428483281442133,
+          "parameter_only_fit": true,
+          "profile": "GPU40to48_hypothetical",
+          "rough_prefill_FLOPs_proxy": 801656012800,
+          "seconds_per_forward_scenario": 0.08016560128,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 1200,
+          "effective_FP32_TFLOPS_ASSUMED": 10,
+          "forwards_per_second_scenario": 2.992295866574117,
+          "full109056_forward_hours_scenario": 10.123776085022037,
+          "parameter_only_fit": true,
+          "profile": "GPU40to48_hypothetical",
+          "rough_prefill_FLOPs_proxy": 3341915521024,
+          "seconds_per_forward_scenario": 0.3341915521024,
+          "tokens_ASSUMED": 1024
+        }
+      ],
+      "weighted_heuristic_NOT_benchmark": {
+        "known65pct_contribution": 65.0,
+        "total_interval_if_unknown_hierarchy_and_utility_range0to4": [
+          65.0,
+          100.0
+        ]
+      }
+    },
+    {
+      "memory": {
+        "FP16_BF16_parameter_GiB": 5.748008728027344,
+        "FP32_parameter_GiB": 11.496017456054688,
+        "all_block_full_sequence_FP32_outputs_MiB_NOT_to_store": 288.0,
+        "all_last_token_FP32_logits_for109056_requests_GiB": 61.726318359375,
+        "hypothetical_FP32_KV_1024_MiB": 72.0,
+        "hypothetical_half_KV_1024_MiB": 36.0,
+        "one_full_sequence_logits_FP32_MiB": 593.5,
+        "one_hook_full_output_clone_FP32_MiB": 8.0,
+        "parameters_shape_derived_NOT_measured": 3085938688,
+        "persistent_KV_in_registered_no_cache_regime": 0,
+        "three_selected_FP32_vectors_KiB": 24.0,
+        "train1280_three_vectors_MiB": 30.0
+      },
+      "model": "qwen3",
+      "throughput_SCENARIOS_NOT_measurements": [
+        {
+          "bandwidth_GBps_ASSUMED": 40,
+          "effective_FP32_TFLOPS_ASSUMED": 0.1,
+          "forwards_per_second_scenario": 0.06252626255091008,
+          "full109056_forward_hours_scenario": 484.48975034559146,
+          "parameter_only_fit": true,
+          "profile": "CPU_hypothetical_sufficient_RAM",
+          "rough_prefill_FLOPs_proxy": 1599327961088,
+          "seconds_per_forward_scenario": 15.99327961088,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 40,
+          "effective_FP32_TFLOPS_ASSUMED": 0.1,
+          "forwards_per_second_scenario": 0.015084685245718378,
+          "full109056_forward_hours_scenario": 2008.2177943972522,
+          "parameter_only_fit": true,
+          "profile": "CPU_hypothetical_sufficient_RAM",
+          "rough_prefill_FLOPs_proxy": 6629240078336,
+          "seconds_per_forward_scenario": 66.29240078336,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 300,
+          "effective_FP32_TFLOPS_ASSUMED": 2,
+          "forwards_per_second_scenario": 1.2505252510182017,
+          "full109056_forward_hours_scenario": 24.224487517279574,
+          "parameter_only_fit": true,
+          "profile": "GPU16_hypothetical",
+          "rough_prefill_FLOPs_proxy": 1599327961088,
+          "seconds_per_forward_scenario": 0.799663980544,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 300,
+          "effective_FP32_TFLOPS_ASSUMED": 2,
+          "forwards_per_second_scenario": 0.30169370491436753,
+          "full109056_forward_hours_scenario": 100.41088971986262,
+          "parameter_only_fit": true,
+          "profile": "GPU16_hypothetical",
+          "rough_prefill_FLOPs_proxy": 6629240078336,
+          "seconds_per_forward_scenario": 3.314620039168,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 600,
+          "effective_FP32_TFLOPS_ASSUMED": 5,
+          "forwards_per_second_scenario": 3.126313127545504,
+          "full109056_forward_hours_scenario": 9.689795006911831,
+          "parameter_only_fit": true,
+          "profile": "GPU24_hypothetical",
+          "rough_prefill_FLOPs_proxy": 1599327961088,
+          "seconds_per_forward_scenario": 0.3198655922176,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 600,
+          "effective_FP32_TFLOPS_ASSUMED": 5,
+          "forwards_per_second_scenario": 0.7542342622859189,
+          "full109056_forward_hours_scenario": 40.16435588794504,
+          "parameter_only_fit": true,
+          "profile": "GPU24_hypothetical",
+          "rough_prefill_FLOPs_proxy": 6629240078336,
+          "seconds_per_forward_scenario": 1.3258480156672,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 1200,
+          "effective_FP32_TFLOPS_ASSUMED": 10,
+          "forwards_per_second_scenario": 6.252626255091008,
+          "full109056_forward_hours_scenario": 4.844897503455916,
+          "parameter_only_fit": true,
+          "profile": "GPU40to48_hypothetical",
+          "rough_prefill_FLOPs_proxy": 1599327961088,
+          "seconds_per_forward_scenario": 0.1599327961088,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 1200,
+          "effective_FP32_TFLOPS_ASSUMED": 10,
+          "forwards_per_second_scenario": 1.5084685245718379,
+          "full109056_forward_hours_scenario": 20.08217794397252,
+          "parameter_only_fit": true,
+          "profile": "GPU40to48_hypothetical",
+          "rough_prefill_FLOPs_proxy": 6629240078336,
+          "seconds_per_forward_scenario": 0.6629240078336,
+          "tokens_ASSUMED": 1024
+        }
+      ],
+      "weighted_heuristic_NOT_benchmark": {
+        "known65pct_contribution": 56.25,
+        "total_interval_if_unknown_hierarchy_and_utility_range0to4": [
+          56.25,
+          91.25
+        ]
+      }
+    },
+    {
+      "memory": {
+        "FP16_BF16_parameter_GiB": 5.984212875366211,
+        "FP32_parameter_GiB": 11.968425750732422,
+        "all_block_full_sequence_FP32_outputs_MiB_NOT_to_store": 336.0,
+        "all_last_token_FP32_logits_for109056_requests_GiB": 52.10595703125,
+        "hypothetical_FP32_KV_1024_MiB": 224.0,
+        "hypothetical_half_KV_1024_MiB": 112.0,
+        "one_full_sequence_logits_FP32_MiB": 501.0,
+        "one_hook_full_output_clone_FP32_MiB": 12.0,
+        "parameters_shape_derived_NOT_measured": 3212749824,
+        "persistent_KV_in_registered_no_cache_regime": 0,
+        "three_selected_FP32_vectors_KiB": 36.0,
+        "train1280_three_vectors_MiB": 45.0
+      },
+      "model": "llama3",
+      "throughput_SCENARIOS_NOT_measurements": [
+        {
+          "bandwidth_GBps_ASSUMED": 40,
+          "effective_FP32_TFLOPS_ASSUMED": 0.1,
+          "forwards_per_second_scenario": 0.05997086058372392,
+          "full109056_forward_hours_scenario": 505.13421082296327,
+          "parameter_only_fit": true,
+          "profile": "CPU_hypothetical_sufficient_RAM",
+          "rough_prefill_FLOPs_proxy": 1667476488192,
+          "seconds_per_forward_scenario": 16.67476488192,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 40,
+          "effective_FP32_TFLOPS_ASSUMED": 0.1,
+          "forwards_per_second_scenario": 0.014408206907336431,
+          "full109056_forward_hours_scenario": 2102.505435142554,
+          "parameter_only_fit": true,
+          "profile": "CPU_hypothetical_sufficient_RAM",
+          "rough_prefill_FLOPs_proxy": 6940488892416,
+          "seconds_per_forward_scenario": 69.40488892416,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 300,
+          "effective_FP32_TFLOPS_ASSUMED": 2,
+          "forwards_per_second_scenario": 1.1994172116744786,
+          "full109056_forward_hours_scenario": 25.25671054114816,
+          "parameter_only_fit": true,
+          "profile": "GPU16_hypothetical",
+          "rough_prefill_FLOPs_proxy": 1667476488192,
+          "seconds_per_forward_scenario": 0.833738244096,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 300,
+          "effective_FP32_TFLOPS_ASSUMED": 2,
+          "forwards_per_second_scenario": 0.28816413814672864,
+          "full109056_forward_hours_scenario": 105.12527175712768,
+          "parameter_only_fit": true,
+          "profile": "GPU16_hypothetical",
+          "rough_prefill_FLOPs_proxy": 6940488892416,
+          "seconds_per_forward_scenario": 3.470244446208,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 600,
+          "effective_FP32_TFLOPS_ASSUMED": 5,
+          "forwards_per_second_scenario": 2.998543029186196,
+          "full109056_forward_hours_scenario": 10.102684216459265,
+          "parameter_only_fit": true,
+          "profile": "GPU24_hypothetical",
+          "rough_prefill_FLOPs_proxy": 1667476488192,
+          "seconds_per_forward_scenario": 0.3334952976384,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 600,
+          "effective_FP32_TFLOPS_ASSUMED": 5,
+          "forwards_per_second_scenario": 0.7204103453668216,
+          "full109056_forward_hours_scenario": 42.05010870285108,
+          "parameter_only_fit": true,
+          "profile": "GPU24_hypothetical",
+          "rough_prefill_FLOPs_proxy": 6940488892416,
+          "seconds_per_forward_scenario": 1.3880977784832,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 1200,
+          "effective_FP32_TFLOPS_ASSUMED": 10,
+          "forwards_per_second_scenario": 5.997086058372392,
+          "full109056_forward_hours_scenario": 5.051342108229632,
+          "parameter_only_fit": true,
+          "profile": "GPU40to48_hypothetical",
+          "rough_prefill_FLOPs_proxy": 1667476488192,
+          "seconds_per_forward_scenario": 0.1667476488192,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 1200,
+          "effective_FP32_TFLOPS_ASSUMED": 10,
+          "forwards_per_second_scenario": 1.4408206907336432,
+          "full109056_forward_hours_scenario": 21.02505435142554,
+          "parameter_only_fit": true,
+          "profile": "GPU40to48_hypothetical",
+          "rough_prefill_FLOPs_proxy": 6940488892416,
+          "seconds_per_forward_scenario": 0.6940488892416,
+          "tokens_ASSUMED": 1024
+        }
+      ],
+      "weighted_heuristic_NOT_benchmark": {
+        "known65pct_contribution": 55.0,
+        "total_interval_if_unknown_hierarchy_and_utility_range0to4": [
+          55.0,
+          90.0
+        ]
+      }
+    },
+    {
+      "memory": {
+        "FP16_BF16_parameter_GiB": 14.18519115447998,
+        "FP32_parameter_GiB": 28.37038230895996,
+        "all_block_full_sequence_FP32_outputs_MiB_NOT_to_store": 392.0,
+        "all_last_token_FP32_logits_for109056_requests_GiB": 61.7783203125,
+        "hypothetical_FP32_KV_1024_MiB": 112.0,
+        "hypothetical_half_KV_1024_MiB": 56.0,
+        "one_full_sequence_logits_FP32_MiB": 594.0,
+        "one_hook_full_output_clone_FP32_MiB": 14.0,
+        "parameters_shape_derived_NOT_measured": 7615616512,
+        "persistent_KV_in_registered_no_cache_regime": 0,
+        "three_selected_FP32_vectors_KiB": 42.0,
+        "train1280_three_vectors_MiB": 52.5
+      },
+      "model": "qwen7",
+      "throughput_SCENARIOS_NOT_measurements": [
+        {
+          "bandwidth_GBps_ASSUMED": 40,
+          "effective_FP32_TFLOPS_ASSUMED": 0.1,
+          "forwards_per_second_scenario": 0.025474446739088843,
+          "full109056_forward_hours_scenario": 1189.1655054808405,
+          "parameter_only_fit": true,
+          "profile": "CPU_hypothetical_sufficient_RAM",
+          "rough_prefill_FLOPs_proxy": 3925502328832,
+          "seconds_per_forward_scenario": 39.25502328832,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 40,
+          "effective_FP32_TFLOPS_ASSUMED": 0.1,
+          "forwards_per_second_scenario": 0.006243097704696406,
+          "full109056_forward_hours_scenario": 4852.292045749181,
+          "parameter_only_fit": true,
+          "profile": "CPU_hypothetical_sufficient_RAM",
+          "rough_prefill_FLOPs_proxy": 16017689411584,
+          "seconds_per_forward_scenario": 160.17689411584,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 300,
+          "effective_FP32_TFLOPS_ASSUMED": 2,
+          "forwards_per_second_scenario": null,
+          "full109056_forward_hours_scenario": null,
+          "parameter_only_fit": false,
+          "profile": "GPU16_hypothetical",
+          "rough_prefill_FLOPs_proxy": 3925502328832,
+          "seconds_per_forward_scenario": null,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 300,
+          "effective_FP32_TFLOPS_ASSUMED": 2,
+          "forwards_per_second_scenario": null,
+          "full109056_forward_hours_scenario": null,
+          "parameter_only_fit": false,
+          "profile": "GPU16_hypothetical",
+          "rough_prefill_FLOPs_proxy": 16017689411584,
+          "seconds_per_forward_scenario": null,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 600,
+          "effective_FP32_TFLOPS_ASSUMED": 5,
+          "forwards_per_second_scenario": null,
+          "full109056_forward_hours_scenario": null,
+          "parameter_only_fit": false,
+          "profile": "GPU24_hypothetical",
+          "rough_prefill_FLOPs_proxy": 3925502328832,
+          "seconds_per_forward_scenario": null,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 600,
+          "effective_FP32_TFLOPS_ASSUMED": 5,
+          "forwards_per_second_scenario": null,
+          "full109056_forward_hours_scenario": null,
+          "parameter_only_fit": false,
+          "profile": "GPU24_hypothetical",
+          "rough_prefill_FLOPs_proxy": 16017689411584,
+          "seconds_per_forward_scenario": null,
+          "tokens_ASSUMED": 1024
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 1200,
+          "effective_FP32_TFLOPS_ASSUMED": 10,
+          "forwards_per_second_scenario": 2.5474446739088843,
+          "full109056_forward_hours_scenario": 11.891655054808407,
+          "parameter_only_fit": true,
+          "profile": "GPU40to48_hypothetical",
+          "rough_prefill_FLOPs_proxy": 3925502328832,
+          "seconds_per_forward_scenario": 0.3925502328832,
+          "tokens_ASSUMED": 256
+        },
+        {
+          "bandwidth_GBps_ASSUMED": 1200,
+          "effective_FP32_TFLOPS_ASSUMED": 10,
+          "forwards_per_second_scenario": 0.6243097704696406,
+          "full109056_forward_hours_scenario": 48.5229204574918,
+          "parameter_only_fit": true,
+          "profile": "GPU40to48_hypothetical",
+          "rough_prefill_FLOPs_proxy": 16017689411584,
+          "seconds_per_forward_scenario": 1.6017689411584,
+          "tokens_ASSUMED": 1024
+        }
+      ],
+      "weighted_heuristic_NOT_benchmark": {
+        "known65pct_contribution": 42.5,
+        "total_interval_if_unknown_hierarchy_and_utility_range0to4": [
+          42.5,
+          77.5
+        ]
+      }
+    }
+  ],
+  "power": {
+    "alternative_sensitivity": [
+      {
+        "N": 800,
+        "design_proposed_or_fixed": "V2_full",
+        "effective_N_sensitivity": 800.0,
+        "rho_ASSUMED": 0,
+        "utility_NI_power_true_loss0": 0.8383500616200343,
+        "utility_halfwidth": 0.022191550442429736,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 20
+      },
+      {
+        "N": 800,
+        "design_proposed_or_fixed": "V2_full",
+        "effective_N_sensitivity": 410.2564102564102,
+        "rho_ASSUMED": 0.05,
+        "utility_NI_power_true_loss0": 0.46431490502805123,
+        "utility_halfwidth": 0.030988813732149574,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 20
+      },
+      {
+        "N": 800,
+        "design_proposed_or_fixed": "V2_full",
+        "effective_N_sensitivity": 275.8620689655172,
+        "rho_ASSUMED": 0.1,
+        "utility_NI_power_true_loss0": 0.281399280127546,
+        "utility_halfwidth": 0.0377908486543081,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 20
+      },
+      {
+        "N": 800,
+        "design_proposed_or_fixed": "V2_full",
+        "effective_N_sensitivity": 139.1304347826087,
+        "rho_ASSUMED": 0.25,
+        "utility_NI_power_true_loss0": 0.11037794396455189,
+        "utility_halfwidth": 0.053213468581494436,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 20
+      },
+      {
+        "N": 800,
+        "design_proposed_or_fixed": "V2_full",
+        "effective_N_sensitivity": 76.19047619047619,
+        "rho_ASSUMED": 0.5,
+        "utility_NI_power_true_loss0": 0.0509246409299371,
+        "utility_halfwidth": 0.07190884205651268,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 20
+      },
+      {
+        "N": 800,
+        "design_proposed_or_fixed": "V2_full",
+        "effective_N_sensitivity": 40.0,
+        "rho_ASSUMED": 1,
+        "utility_NI_power_true_loss0": 0.025085355477438964,
+        "utility_halfwidth": 0.09924363063077685,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 20
+      },
+      {
+        "N": 480,
+        "design_proposed_or_fixed": "hypothetical480_proportional_blocks",
+        "effective_N_sensitivity": 480.0,
+        "rho_ASSUMED": 0,
+        "utility_NI_power_true_loss0": 0.5526478209535222,
+        "utility_halfwidth": 0.028649168430017403,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 12
+      },
+      {
+        "N": 480,
+        "design_proposed_or_fixed": "hypothetical480_proportional_blocks",
+        "effective_N_sensitivity": 309.6774193548387,
+        "rho_ASSUMED": 0.05,
+        "utility_NI_power_true_loss0": 0.3277766785249538,
+        "utility_halfwidth": 0.03566792705195851,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 12
+      },
+      {
+        "N": 480,
+        "design_proposed_or_fixed": "hypothetical480_proportional_blocks",
+        "effective_N_sensitivity": 228.57142857142856,
+        "rho_ASSUMED": 0.1,
+        "utility_NI_power_true_loss0": 0.2180889644424946,
+        "utility_halfwidth": 0.04151658931844188,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 12
+      },
+      {
+        "N": 480,
+        "design_proposed_or_fixed": "hypothetical480_proportional_blocks",
+        "effective_N_sensitivity": 128.0,
+        "rho_ASSUMED": 0.25,
+        "utility_NI_power_true_loss0": 0.09867462439623279,
+        "utility_halfwidth": 0.05547887610607435,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 12
+      },
+      {
+        "N": 480,
+        "design_proposed_or_fixed": "hypothetical480_proportional_blocks",
+        "effective_N_sensitivity": 73.84615384615384,
+        "rho_ASSUMED": 0.5,
+        "utility_NI_power_true_loss0": 0.04905247455368464,
+        "utility_halfwidth": 0.07304133443643256,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 12
+      },
+      {
+        "N": 480,
+        "design_proposed_or_fixed": "hypothetical480_proportional_blocks",
+        "effective_N_sensitivity": 40.0,
+        "rho_ASSUMED": 1,
+        "utility_NI_power_true_loss0": 0.025085355477438964,
+        "utility_halfwidth": 0.09924363063077685,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 12
+      },
+      {
+        "N": 1440,
+        "design_proposed_or_fixed": "hypothetical_new144_blocks10",
+        "effective_N_sensitivity": 1440.0,
+        "rho_ASSUMED": 0,
+        "utility_NI_power_true_loss0": 0.9888182025594948,
+        "utility_halfwidth": 0.016540605105129474,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 10
+      },
+      {
+        "N": 1440,
+        "design_proposed_or_fixed": "hypothetical_new144_blocks10",
+        "effective_N_sensitivity": 993.1034482758621,
+        "rho_ASSUMED": 0.05,
+        "utility_NI_power_true_loss0": 0.92233461557401,
+        "utility_halfwidth": 0.019917526076387127,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 10
+      },
+      {
+        "N": 1440,
+        "design_proposed_or_fixed": "hypothetical_new144_blocks10",
+        "effective_N_sensitivity": 757.8947368421053,
+        "rho_ASSUMED": 0.1,
+        "utility_NI_power_true_loss0": 0.8123227717130785,
+        "utility_halfwidth": 0.022799650715817712,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 10
+      },
+      {
+        "N": 1440,
+        "design_proposed_or_fixed": "hypothetical_new144_blocks10",
+        "effective_N_sensitivity": 443.0769230769231,
+        "rho_ASSUMED": 0.25,
+        "utility_NI_power_true_loss0": 0.5067970801390502,
+        "utility_halfwidth": 0.02981899991687288,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 10
+      },
+      {
+        "N": 1440,
+        "design_proposed_or_fixed": "hypothetical_new144_blocks10",
+        "effective_N_sensitivity": 261.8181818181818,
+        "rho_ASSUMED": 0.5,
+        "utility_NI_power_true_loss0": 0.2623386492164375,
+        "utility_halfwidth": 0.038791157431057585,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 10
+      },
+      {
+        "N": 1440,
+        "design_proposed_or_fixed": "hypothetical_new144_blocks10",
+        "effective_N_sensitivity": 144.0,
+        "rho_ASSUMED": 1,
+        "utility_NI_power_true_loss0": 0.11564064450059687,
+        "utility_halfwidth": 0.052305986009617986,
+        "utility_variance_ASSUMED": 0.05,
+        "weighted_group_size_ASSUMED": 10
+      }
+    ],
+    "effective_N_for_80pct_utility_with_v05": 740,
+    "empirical_ICCs_or_pilot_results": null,
+    "fixed48_proportional_block_scaling_neff_limit_if_rho01": 400.0,
+    "inherited_prospective_sensitivity": {
+      "block_size_histogram": {
+        "10": 24,
+        "20": 16,
+        "30": 8
+      },
+      "budget": {
+        "V2_locked_test": 96000,
+        "analogous_primary_schedule": 109056,
+        "budget_amendment_adopted": false,
+        "neural_execution_authorized": false,
+        "optional_secondary_max_fullprefix_steps": 30720,
+        "optional_secondary_requests": 1920,
+        "original_primary_cap": 75000
+      },
+      "independent_or_exchangeable_units_established": false,
+      "multiplicity": "Retain intersection-union components, Holm across4 families and20 simultaneous lower bounds; do not multiply marginal powers.",
+      "scenario_families": 800,
+      "status": "PROSPECTIVE_ASSUMED_SENSITIVITY_NOT_EMPIRICAL_POWER",
+      "table": [
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.019364916731037084,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.05435797518518714
+            },
+            "0.15": {
+              "SE": 0.019364916731037084,
+              "approximate_gate_power": 0.9950883627462404,
+              "simultaneous_halfwidth": 0.05435797518518714
+            }
+          },
+          "design_effect": 1,
+          "effective_n_sensitivity": 800.0,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0.6082455928438493,
+            0.8383500616200343
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0,
+          "specificity": {
+            "0.05": {
+              "SE": 0.011180339887498949,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.03138359160577079
+            },
+            "0.08": {
+              "SE": 0.011180339887498949,
+              "approximate_gate_power": 0.9963548209542322,
+              "simultaneous_halfwidth": 0.03138359160577079
+            }
+          },
+          "structure_ASSUMED": "independent",
+          "utility_true_loss_0": {
+            "SE": 0.007905694150420948,
+            "approximate_NI_power": 0.8383500616200343,
+            "simultaneous_halfwidth": 0.022191550442429736
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.023318447632722037,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.06545566993040755
+            },
+            "0.15": {
+              "SE": 0.023318447632722037,
+              "approximate_gate_power": 0.9839925713584325,
+              "simultaneous_halfwidth": 0.06545566993040755
+            }
+          },
+          "design_effect": 1.45,
+          "effective_n_sensitivity": 551.7241379310345,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0.03790507044995928,
+            0.6346974107181352
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.05,
+          "specificity": {
+            "0.05": {
+              "SE": 0.013462912017836259,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.037790848654308096
+            },
+            "0.08": {
+              "SE": 0.013462912017836259,
+              "approximate_gate_power": 0.9870712097682786,
+              "simultaneous_halfwidth": 0.037790848654308096
+            }
+          },
+          "structure_ASSUMED": "scenario_template",
+          "utility_true_loss_0": {
+            "SE": 0.009519716382329886,
+            "approximate_NI_power": 0.6346974107181352,
+            "simultaneous_halfwidth": 0.02672216535025577
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.026692695630078277,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.074927298001753
+            },
+            "0.15": {
+              "SE": 0.026692695630078277,
+              "approximate_gate_power": 0.9694776552470054,
+              "simultaneous_halfwidth": 0.074927298001753
+            }
+          },
+          "design_effect": 1.9,
+          "effective_n_sensitivity": 421.0526315789474,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.47844967107499586
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.1,
+          "specificity": {
+            "0.05": {
+              "SE": 0.015411035007422441,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.043259295670963406
+            },
+            "0.08": {
+              "SE": 0.015411035007422441,
+              "approximate_gate_power": 0.9742120681895614,
+              "simultaneous_halfwidth": 0.043259295670963406
+            }
+          },
+          "structure_ASSUMED": "scenario_template",
+          "utility_true_loss_0": {
+            "SE": 0.010897247358851683,
+            "approximate_NI_power": 0.47844967107499586,
+            "simultaneous_halfwidth": 0.03058894131829208
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.03491060010942235,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.09799523338029568
+            },
+            "0.15": {
+              "SE": 0.03491060010942235,
+              "approximate_gate_power": 0.9239609596035123,
+              "simultaneous_halfwidth": 0.09799523338029568
+            }
+          },
+          "design_effect": 3.25,
+          "effective_n_sensitivity": 246.15384615384616,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.24131010918407972
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.25,
+          "specificity": {
+            "0.05": {
+              "SE": 0.020155644370746375,
+              "approximate_gate_power": 0.3720839131205641,
+              "simultaneous_halfwidth": 0.05657757437141392
+            },
+            "0.08": {
+              "SE": 0.020155644370746375,
+              "approximate_gate_power": 0.8773980554533557,
+              "simultaneous_halfwidth": 0.05657757437141392
+            }
+          },
+          "structure_ASSUMED": "scenario_template",
+          "utility_true_loss_0": {
+            "SE": 0.014252192813739226,
+            "approximate_NI_power": 0.24131010918407972,
+            "simultaneous_halfwidth": 0.040006386501113
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.04541475531146237,
+              "approximate_gate_power": 0.2725542048234465,
+              "simultaneous_halfwidth": 0.12748075174034632
+            },
+            "0.15": {
+              "SE": 0.04541475531146237,
+              "approximate_gate_power": 0.6900025329428434,
+              "simultaneous_halfwidth": 0.12748075174034632
+            }
+          },
+          "design_effect": 5.5,
+          "effective_n_sensitivity": 145.45454545454547,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.11722886504715646
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.5,
+          "specificity": {
+            "0.05": {
+              "SE": 0.02622022120425379,
+              "approximate_gate_power": 0.18403123260062337,
+              "simultaneous_halfwidth": 0.07360104633378481
+            },
+            "0.08": {
+              "SE": 0.02622022120425379,
+              "approximate_gate_power": 0.5964026033491618,
+              "simultaneous_halfwidth": 0.07360104633378481
+            }
+          },
+          "structure_ASSUMED": "scenario_template",
+          "utility_true_loss_0": {
+            "SE": 0.018540496217739157,
+            "approximate_NI_power": 0.11722886504715646,
+            "simultaneous_halfwidth": 0.05204379896504452
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.06123724356957945,
+              "approximate_gate_power": 0.12018938064546066,
+              "simultaneous_halfwidth": 0.1718950105801044
+            },
+            "0.15": {
+              "SE": 0.06123724356957945,
+              "approximate_gate_power": 0.3603422868317107,
+              "simultaneous_halfwidth": 0.1718950105801044
+            }
+          },
+          "design_effect": 10,
+          "effective_n_sensitivity": 80.0,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.05402348034905008
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 1,
+          "specificity": {
+            "0.05": {
+              "SE": 0.035355339059327376,
+              "approximate_gate_power": 0.08183708329705916,
+              "simultaneous_halfwidth": 0.09924363063077685
+            },
+            "0.08": {
+              "SE": 0.035355339059327376,
+              "approximate_gate_power": 0.29312025201947434,
+              "simultaneous_halfwidth": 0.09924363063077685
+            }
+          },
+          "structure_ASSUMED": "scenario_template",
+          "utility_true_loss_0": {
+            "SE": 0.025,
+            "approximate_NI_power": 0.05402348034905008,
+            "simultaneous_halfwidth": 0.07017584420859528
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.02704163456597992,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.07590678137791887
+            },
+            "0.15": {
+              "SE": 0.02704163456597992,
+              "approximate_gate_power": 0.9677711408646621,
+              "simultaneous_halfwidth": 0.07590678137791887
+            }
+          },
+          "design_effect": 1.9500000000000002,
+          "effective_n_sensitivity": 410.2564102564102,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.46431490502805123
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.05,
+          "specificity": {
+            "0.05": {
+              "SE": 0.015612494995995997,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.043824800661859536
+            },
+            "0.08": {
+              "SE": 0.015612494995995997,
+              "approximate_gate_power": 0.9726680320541624,
+              "simultaneous_halfwidth": 0.043824800661859536
+            }
+          },
+          "structure_ASSUMED": "prefix_block",
+          "utility_true_loss_0": {
+            "SE": 0.01103970108290981,
+            "approximate_NI_power": 0.46431490502805123,
+            "simultaneous_halfwidth": 0.030988813732149574
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.0329772648956823,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.09256829614979915
+            },
+            "0.15": {
+              "SE": 0.0329772648956823,
+              "approximate_gate_power": 0.9352651114103533,
+              "simultaneous_halfwidth": 0.09256829614979915
+            }
+          },
+          "design_effect": 2.9000000000000004,
+          "effective_n_sensitivity": 275.8620689655172,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.281399280127546
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.1,
+          "specificity": {
+            "0.05": {
+              "SE": 0.01903943276465977,
+              "approximate_gate_power": 0.4282210284656709,
+              "simultaneous_halfwidth": 0.05344433070051154
+            },
+            "0.08": {
+              "SE": 0.01903943276465977,
+              "approximate_gate_power": 0.9184577100591752,
+              "simultaneous_halfwidth": 0.05344433070051154
+            }
+          },
+          "structure_ASSUMED": "prefix_block",
+          "utility_true_loss_0": {
+            "SE": 0.013462912017836262,
+            "approximate_NI_power": 0.281399280127546,
+            "simultaneous_halfwidth": 0.0377908486543081
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.04643543905251678,
+              "approximate_gate_power": 0.25671500970175765,
+              "simultaneous_halfwidth": 0.13034584546828554
+            },
+            "0.15": {
+              "SE": 0.04643543905251678,
+              "approximate_gate_power": 0.6639463531623166,
+              "simultaneous_halfwidth": 0.13034584546828554
+            }
+          },
+          "design_effect": 5.75,
+          "effective_n_sensitivity": 139.1304347826087,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.11037794396455189
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.25,
+          "specificity": {
+            "0.05": {
+              "SE": 0.026809513236909024,
+              "approximate_gate_power": 0.1730901374126219,
+              "simultaneous_halfwidth": 0.07525520896886402
+            },
+            "0.08": {
+              "SE": 0.026809513236909024,
+              "approximate_gate_power": 0.5702385858303891,
+              "simultaneous_halfwidth": 0.07525520896886402
+            }
+          },
+          "structure_ASSUMED": "prefix_block",
+          "utility_true_loss_0": {
+            "SE": 0.018957188610128878,
+            "approximate_NI_power": 0.11037794396455189,
+            "simultaneous_halfwidth": 0.053213468581494436
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.06274950199005566,
+              "approximate_gate_power": 0.1124892995689806,
+              "simultaneous_halfwidth": 0.1761399710328434
+            },
+            "0.15": {
+              "SE": 0.06274950199005566,
+              "approximate_gate_power": 0.33849408243478685,
+              "simultaneous_halfwidth": 0.1761399710328434
+            }
+          },
+          "design_effect": 10.5,
+          "effective_n_sensitivity": 76.19047619047619,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.0509246409299371
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.5,
+          "specificity": {
+            "0.05": {
+              "SE": 0.036228441865473596,
+              "approximate_gate_power": 0.0768039785035474,
+              "simultaneous_halfwidth": 0.10169445969086503
+            },
+            "0.08": {
+              "SE": 0.036228441865473596,
+              "approximate_gate_power": 0.27464513526434126,
+              "simultaneous_halfwidth": 0.10169445969086503
+            }
+          },
+          "structure_ASSUMED": "prefix_block",
+          "utility_true_loss_0": {
+            "SE": 0.025617376914898998,
+            "approximate_NI_power": 0.0509246409299371,
+            "simultaneous_halfwidth": 0.07190884205651268
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.08660254037844387,
+              "approximate_gate_power": 0.04923331937361712,
+              "simultaneous_halfwidth": 0.24309625526665032
+            },
+            "0.15": {
+              "SE": 0.08660254037844387,
+              "approximate_gate_power": 0.14119117853762697,
+              "simultaneous_halfwidth": 0.24309625526665032
+            }
+          },
+          "design_effect": 20.0,
+          "effective_n_sensitivity": 40.0,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.025085355477438964
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 1,
+          "specificity": {
+            "0.05": {
+              "SE": 0.05,
+              "approximate_gate_power": 0.03537850711023486,
+              "simultaneous_halfwidth": 0.14035168841719056
+            },
+            "0.08": {
+              "SE": 0.05,
+              "approximate_gate_power": 0.11370956978747054,
+              "simultaneous_halfwidth": 0.14035168841719056
+            }
+          },
+          "structure_ASSUMED": "prefix_block",
+          "utility_true_loss_0": {
+            "SE": 0.035355339059327376,
+            "approximate_NI_power": 0.025085355477438964,
+            "simultaneous_halfwidth": 0.09924363063077685
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.024264171117101857,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.06811034768657748
+            },
+            "0.15": {
+              "SE": 0.024264171117101857,
+              "approximate_gate_power": 0.980331848925973,
+              "simultaneous_halfwidth": 0.06811034768657748
+            }
+          },
+          "design_effect": 1.5699999999999998,
+          "effective_n_sensitivity": 509.55414012738856,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.5876457154970054
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.05,
+          "specificity": {
+            "0.05": {
+              "SE": 0.0140089257261219,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.039323527571444514
+            },
+            "0.08": {
+              "SE": 0.0140089257261219,
+              "approximate_gate_power": 0.9838828017146557,
+              "simultaneous_halfwidth": 0.039323527571444514
+            }
+          },
+          "structure_ASSUMED": "crossed_template_prefix",
+          "utility_true_loss_0": {
+            "SE": 0.009905806378079475,
+            "approximate_NI_power": 0.5876457154970054,
+            "simultaneous_halfwidth": 0.027805933005944587
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.028328430948430586,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.07951886227644055
+            },
+            "0.15": {
+              "SE": 0.028328430948430586,
+              "approximate_gate_power": 0.9612190645208321,
+              "simultaneous_halfwidth": 0.07951886227644055
+            }
+          },
+          "design_effect": 2.1399999999999997,
+          "effective_n_sensitivity": 373.83177570093466,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.41566053246332857
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.1,
+          "specificity": {
+            "0.05": {
+              "SE": 0.016355427233796124,
+              "approximate_gate_power": 0.5,
+              "simultaneous_halfwidth": 0.045910236540955725
+            },
+            "0.08": {
+              "SE": 0.016355427233796124,
+              "approximate_gate_power": 0.9666918150156866,
+              "simultaneous_halfwidth": 0.045910236540955725
+            }
+          },
+          "structure_ASSUMED": "crossed_template_prefix",
+          "utility_true_loss_0": {
+            "SE": 0.011565033506220377,
+            "approximate_NI_power": 0.41566053246332857,
+            "simultaneous_halfwidth": 0.03246343958398822
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.03799671038392666,
+              "approximate_gate_power": 0.4304506393184171,
+              "simultaneous_halfwidth": 0.10665804913366206
+            },
+            "0.15": {
+              "SE": 0.03799671038392666,
+              "approximate_gate_power": 0.8729976948006215,
+              "simultaneous_halfwidth": 0.10665804913366206
+            }
+          },
+          "design_effect": 3.85,
+          "effective_n_sensitivity": 207.7922077922078,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.19131555405199752
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.25,
+          "specificity": {
+            "0.05": {
+              "SE": 0.021937410968480304,
+              "approximate_gate_power": 0.29881136004847064,
+              "simultaneous_halfwidth": 0.061579053378560115
+            },
+            "0.08": {
+              "SE": 0.021937410968480304,
+              "approximate_gate_power": 0.799463004878152,
+              "simultaneous_halfwidth": 0.061579053378560115
+            }
+          },
+          "structure_ASSUMED": "crossed_template_prefix",
+          "utility_true_loss_0": {
+            "SE": 0.015512092057488571,
+            "approximate_NI_power": 0.19131555405199752,
+            "simultaneous_halfwidth": 0.043542966223028244
+          }
+        },
+        {
+          "causal": {
+            "0.1": {
+              "SE": 0.050124844139408556,
+              "approximate_gate_power": 0.20839148464615648,
+              "simultaneous_halfwidth": 0.1407021301322902
+            },
+            "0.15": {
+              "SE": 0.050124844139408556,
+              "approximate_gate_power": 0.5735793011479072,
+              "simultaneous_halfwidth": 0.1407021301322902
+            }
+          },
+          "design_effect": 6.7,
+          "effective_n_sensitivity": 119.40298507462687,
+          "joint18_nonprobe_power_bounds_under_marginal_normal_approximations": [
+            0,
+            0.08996015550944475
+          ],
+          "joint20_power": "UNDETERMINED; AUROC distributions and joint covariance not specified",
+          "paired_variances_ASSUMED": {
+            "causal": 0.3,
+            "specificity": 0.1,
+            "utility": 0.05
+          },
+          "rho_ASSUMED": 0.5,
+          "specificity": {
+            "0.05": {
+              "SE": 0.028939592256975562,
+              "approximate_gate_power": 0.14022769337463026,
+              "simultaneous_halfwidth": 0.08123441270743148
+            },
+            "0.08": {
+              "SE": 0.028939592256975562,
+              "approximate_gate_power": 0.4829883529783853,
+              "simultaneous_halfwidth": 0.08123441270743148
+            }
+          },
+          "structure_ASSUMED": "crossed_template_prefix",
+          "utility_true_loss_0": {
+            "SE": 0.020463381929681126,
+            "approximate_NI_power": 0.08996015550944475,
+            "simultaneous_halfwidth": 0.05744140409113146
+          }
+        }
+      ],
+      "test_blocks": 48,
+      "utility_required_n": [
+        {
+          "paired_variance_ASSUMED": 0.01,
+          "required_effective_n_for_80pct_NI_at_true_loss_0": 148
+        },
+        {
+          "paired_variance_ASSUMED": 0.02,
+          "required_effective_n_for_80pct_NI_at_true_loss_0": 296
+        },
+        {
+          "paired_variance_ASSUMED": 0.05,
+          "required_effective_n_for_80pct_NI_at_true_loss_0": 740
+        },
+        {
+          "paired_variance_ASSUMED": 0.1,
+          "required_effective_n_for_80pct_NI_at_true_loss_0": 1480
+        },
+        {
+          "paired_variance_ASSUMED": 0.3,
+          "required_effective_n_for_80pct_NI_at_true_loss_0": 4438
+        },
+        {
+          "paired_variance_ASSUMED": 1,
+          "required_effective_n_for_80pct_NI_at_true_loss_0": 14792
+        }
+      ],
+      "weighted_block_size": 20.0,
+      "weighted_native_H_prefix_size": 3.4,
+      "z_0_9975": 2.807033768343811
+    },
+    "joint20_power": "NOT_ESTABLISHED",
+    "max_rho_for_N800_weighted20_v05_80pct_utility": 0.004267425320056902,
+    "minimum_balanced_integer_blocks_at_N800_rho01_for_needed_N_ASSUMED": 476
+  },
+  "primary_model_changed": false,
+  "reuse_inventory": {
+    "by_split": {
+      "dev": {
+        "full_records": 960,
+        "original_conflict_rows": 320,
+        "unique_C_character_prefixes": 294,
+        "unique_full_messages": 960,
+        "utility_F1_matches_conflict_H_prefix": {
+          "mapped": 40,
+          "native": 80
+        }
+      },
+      "test": {
+        "full_records": 9600,
+        "original_conflict_rows": 3200,
+        "unique_C_character_prefixes": 2324,
+        "unique_full_messages": 9600,
+        "utility_F1_matches_conflict_H_prefix": {
+          "mapped": 400,
+          "native": 800
+        }
+      },
+      "train": {
+        "full_records": 3840,
+        "original_conflict_rows": 1280,
+        "unique_C_character_prefixes": 1176,
+        "unique_full_messages": 3840,
+        "utility_F1_matches_conflict_H_prefix": {
+          "mapped": 160,
+          "native": 320
+        }
+      }
+    },
+    "status": "CHARACTER_PREFIX_METADATA_ONLY_NOT_TOKEN_OR_RUNTIME_EQUIVALENCE"
+  },
+  "verdict": "C_REDESIGN",
+  "weights_percent": {
+    "access": 30,
+    "compute": 30,
+    "hierarchy": 30,
+    "repro": 5,
+    "utility": 5
+  }
+}
