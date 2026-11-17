@@ -1,0 +1,18 @@
+{
+  "files": {
+    "DEPENDENCY_MODEL.md": "7934b9b839c22413e33d24a11147f9e3b1e14d936e803e316d44542d4c3386cd",
+    "ESTIMANDS.md": "e69541dc6f56f3fc1eb4a4b0e5aaaceef7df8ccca485c81a3310d80c3f827a0a",
+    "SIMULATION_DESIGN.md": "c0f0fb0e7eddc13d397b42a6e1c57366591742943365a6ebadb3fd9fe91e9b4f",
+    "SIMULATION_PLAN.json": "9b9e4a80aabc89bf0593dc6f49c5e8b42962153d7257b794c64877cbbee6427f",
+    "calibration.py": "8cb2b1b3122139ef20ae14a49dc83f1f4a90cb614ba582deb445297bac7f1f43",
+    "runner.py": "60f1309b52242c4938ef891d742dcb09a8328e744a414e977042699603d65b50",
+    "scripts/prepare.py": "3d808a1a282d2fff61e8234454d134cdf79db8cf03cac5c8e5f315e39f9ac57a",
+    "scripts/run_coverage.py": "f9370de7e8c3f2219f21651918fdb4c14afd63eb8d57d52bd3a5c7e3b45dc75c",
+    "scripts/run_power.py": "fada7e8dd78024df30977ae2de9f4d54d93085f92931483193bca64b3572f9fb",
+    "scripts/run_sample_size.py": "56033e0772aa4d38ed3d47bf9bc3cdf74521be18c59793c8bda70e701877a9b9",
+    "scripts/validate_simulation.py": "4e34cc674ea06ce9e321e4f610691adbcb1680bdeb39ac8ddffcf0c05a0d481d",
+    "tests/test_calibration.py": "ee8dccce718d4cc78461dbdac6c64c734e68415865da1212948d79bad2b230af"
+  },
+  "frozen_at_UTC": "2026-11-16T07:23:02.170174+00:00",
+  "status": "FROZEN_BEFORE_PRODUCTION_MONTE_CARLO"
+}

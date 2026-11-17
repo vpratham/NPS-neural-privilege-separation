@@ -1,0 +1,1050 @@
+{
+  "A2_adopted": false,
+  "activations_collected": 0,
+  "actual_model_calls": 0,
+  "cells": [
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__independent_global_null__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__independent_global_null__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__independent_global_null__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__independent_global_null__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.05__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.05__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.05__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.05__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.1__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.1__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.1__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.2__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.2__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.2__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.2__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.3__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.3__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.3__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__block_null_0.3__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__crossed_null_0.1__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__crossed_null_0.1__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__crossed_null_0.1__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__crossed_null_0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__crossed_null_0.3__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__crossed_null_0.3__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__crossed_null_0.3__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__crossed_null_0.3__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__heterogeneous_null__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__heterogeneous_null__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__heterogeneous_null__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__heterogeneous_null__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__mirror_null__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__mirror_null__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__mirror_null__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__mirror_null__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__utility_partial_null__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__utility_partial_null__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__utility_partial_null__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__utility_partial_null__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__utility_partial_null_crossed__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__utility_partial_null_crossed__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__utility_partial_null_crossed__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__utility_partial_null_crossed__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__primary_partial_null__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__primary_partial_null__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__primary_partial_null__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__primary_partial_null__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__low_baseline__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__low_baseline__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__low_baseline__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__low_baseline__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__high_baseline__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__high_baseline__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__high_baseline__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__high_baseline__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__separate_utility_shocks__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__separate_utility_shocks__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__separate_utility_shocks__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__separate_utility_shocks__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__coupled_arm_utility__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__coupled_arm_utility__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__coupled_arm_utility__hierarchical_bootstrap.json.gz"
+    },
+    {
+      "completed": 150,
+      "expected_replicates": 150,
+      "name": "coverage__coupled_arm_utility__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 100,
+      "expected_replicates": 100,
+      "name": "precision__independent_global_null__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 100,
+      "expected_replicates": 100,
+      "name": "precision__independent_global_null__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 100,
+      "expected_replicates": 100,
+      "name": "precision__utility_partial_null_crossed__template_bootstrap.json.gz"
+    },
+    {
+      "completed": 100,
+      "expected_replicates": 100,
+      "name": "precision__utility_partial_null_crossed__block_bootstrap.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__primary_0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__primary_0.05__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__primary_0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__primary_0.15__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__primary_0.2__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__specificity_0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__specificity_0.03__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__specificity_0.05__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__specificity_0.08__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__specificity_0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__utility_loss_0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__utility_loss_0.01__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__utility_loss_0.02__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__utility_loss_0.03__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 1000,
+      "expected_replicates": 1000,
+      "name": "power__utility_loss_0.05__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K24_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K24_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K24_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K24_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K48_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K48_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K48_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K48_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K96_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K96_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K96_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K96_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K144_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K144_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K144_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K144_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K240_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K240_rho0__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__moderate_K240_rho0.1__cluster_robust_t.json.gz"
+    },
+    {
+      "completed": 400,
+      "expected_replicates": 400,
+      "name": "sample_size__strong_K240_rho0.1__cluster_robust_t.json.gz"
+    }
+  ],
+  "checkpoint_elapsed_sum_seconds": 1489.0032776618318,
+  "checkpoint_sha256": {
+    "coverage__block_null_0.05__block_bootstrap.json.gz": "024c2a9bfd1df6990c7141b1e7729f7172332e5512c9a9721baa5c9ded634af0",
+    "coverage__block_null_0.05__cluster_robust_t.json.gz": "9911222ee04fa47b213bb620241da0cb948ebe0a0833087cc6804a88d1249468",
+    "coverage__block_null_0.05__hierarchical_bootstrap.json.gz": "212b85c900a896837793e09899e57036851c381d993391a3356626f6fe388755",
+    "coverage__block_null_0.05__template_bootstrap.json.gz": "3dfb64a1e4b59f4e5374d2b00639d68e35100e0682f115a8b026dde0c2278162",
+    "coverage__block_null_0.1__block_bootstrap.json.gz": "8b389e718474e3a71670c413b9fe3ed600ea127a1c911f3404b190cd4e4f5714",
+    "coverage__block_null_0.1__cluster_robust_t.json.gz": "ff271f89e55b45012c69092dbce015fd94f5c2461cd06259403b0aa5fa19d6cf",
+    "coverage__block_null_0.1__hierarchical_bootstrap.json.gz": "19f19bce67f2f7b6cf9226a1dc6e2ed038badbd420b9595922a78b6c465a198a",
+    "coverage__block_null_0.1__template_bootstrap.json.gz": "23751a513e0cc0cf28e640e55dc65514655a1204ed15274004239964ed90513d",
+    "coverage__block_null_0.2__block_bootstrap.json.gz": "daece28a78c1841b698b8653cf6332d444d0302881df983c399bf1d6759e83ee",
+    "coverage__block_null_0.2__cluster_robust_t.json.gz": "b203369a75c5eba40ed8096dc70be3fd264a8f27b25f93f66554cafd2ed69858",
+    "coverage__block_null_0.2__hierarchical_bootstrap.json.gz": "711182b5eaced8696ec8c70f64a4bea29e9061f240e1298d17280e8cfa74b4a0",
+    "coverage__block_null_0.2__template_bootstrap.json.gz": "46f5654a3d8eb01037fd108bcbf76b6911491d83462fa5a4e9d78f37e01a1a99",
+    "coverage__block_null_0.3__block_bootstrap.json.gz": "7892872cb58c134fbb93ff086dca48725b0a6060e631bbf2c25f754e49b9eaf6",
+    "coverage__block_null_0.3__cluster_robust_t.json.gz": "82de9300fad966e5b3debae726fbda1c1297edf17d4da80aedcf0a5e4c0b1583",
+    "coverage__block_null_0.3__hierarchical_bootstrap.json.gz": "7e3293be7b73c2f930c2fba0829f2957ccd9785a7e18b6adfee2038c9c83a79a",
+    "coverage__block_null_0.3__template_bootstrap.json.gz": "20046af6f74e073abf702b3b558567da2fb697b38c8db6fb5a58e9025501767f",
+    "coverage__coupled_arm_utility__block_bootstrap.json.gz": "ebcc815739564f1806a35f092d4c7f46fa7cab83dbbf852ee4f87a3910e0a1b2",
+    "coverage__coupled_arm_utility__cluster_robust_t.json.gz": "849d591300b7ddcf6ca6a88dd85aa49103fc7513d082f3facf0d11bbd31a113c",
+    "coverage__coupled_arm_utility__hierarchical_bootstrap.json.gz": "30bc75026b2cd84fdcb516634e50f3579afeefd98a94b4ec25496891ed1d3cb0",
+    "coverage__coupled_arm_utility__template_bootstrap.json.gz": "7bae3798874b19c37818ba0696a9d260b1191a996750422de53e67ec184ab92b",
+    "coverage__crossed_null_0.1__block_bootstrap.json.gz": "754f662f3fb8d478e002289625b7e3a1479f9bdb49932bd95689667f168cb68c",
+    "coverage__crossed_null_0.1__cluster_robust_t.json.gz": "39201ae0de1e39ed7bbc85d9b75a088d81256f9286f77247079ccbfb7098903b",
+    "coverage__crossed_null_0.1__hierarchical_bootstrap.json.gz": "fdb6640ed64d9aef91ed40c98ad5d84b140329743e2cd4f005cc7684f1090abd",
+    "coverage__crossed_null_0.1__template_bootstrap.json.gz": "9d1cd96dcac3435cb5ffcd283cad209af7ff5f275b780059efd034e0c0ab6492",
+    "coverage__crossed_null_0.3__block_bootstrap.json.gz": "8d8bfad92849b0563d4fa679f3aba1a52995f68fc8af3a3108d91bdfdd044327",
+    "coverage__crossed_null_0.3__cluster_robust_t.json.gz": "e161621fe6912c974e2d9f48e115b15afe5caf9495fe414935668c19ec196eb8",
+    "coverage__crossed_null_0.3__hierarchical_bootstrap.json.gz": "1ed3b1ebc4829ffda9dc46dd885cbd3838966fadde1a6f51d778d4c295ae0927",
+    "coverage__crossed_null_0.3__template_bootstrap.json.gz": "13b60c49ab4cf2c9dc54aefc182336d7c65c2b97f0a8d62c92a78e0a74c42624",
+    "coverage__heterogeneous_null__block_bootstrap.json.gz": "6c5dc8a8ae925084aef6aa4a766a2d4caae64f7760bb0a070839aabd40a24b7a",
+    "coverage__heterogeneous_null__cluster_robust_t.json.gz": "9b7610b2a724c1a3750f98f6159563c696f8dd03bd018dcfbf6ce665be97771d",
+    "coverage__heterogeneous_null__hierarchical_bootstrap.json.gz": "d5f84dbe5c3cf39becb2b06165d08eb73b15a150958d4cebe8a3e73b548d1e57",
+    "coverage__heterogeneous_null__template_bootstrap.json.gz": "a5e3766bdf459d5f2f227a5620a7025576b9cf3579a7c1e6a0c002080fac590b",
+    "coverage__high_baseline__block_bootstrap.json.gz": "99415d448a02222fb846feb920eea5890be6338535b75c198eecfc3c4ca4f97a",
+    "coverage__high_baseline__cluster_robust_t.json.gz": "f1413b5b1d4cb7fb39677107a216e00a4923e1bcdd740af05264d6a34f6d5eea",
+    "coverage__high_baseline__hierarchical_bootstrap.json.gz": "80f7b7eedb3b8e8a0c85f7c1cb4be7dc1c99b6187f623b7725d7d1f3585b29a9",
+    "coverage__high_baseline__template_bootstrap.json.gz": "aa0897af37504683217cdacaa7369a2002bdee0c3a086444e5141880cfbb5bc1",
+    "coverage__independent_global_null__block_bootstrap.json.gz": "48913279724601cb1528c6b6ee686367e823016cfb1db36985b8b3a42d785407",
+    "coverage__independent_global_null__cluster_robust_t.json.gz": "714372767df60e4cb845a6866ecc294ab4f673b048a6dbbdeddee21efe3e93d0",
+    "coverage__independent_global_null__hierarchical_bootstrap.json.gz": "6ccce41e8d2ec6050b8c2de3e3051083a3750f588da2f6d08778cb93051c9b93",
+    "coverage__independent_global_null__template_bootstrap.json.gz": "1ef596bda9140594458ec773b2b7afcfc693b16b1665c8d62f0c95a7094e5cf6",
+    "coverage__low_baseline__block_bootstrap.json.gz": "541344a9fe97630d317b7af789e6d0d326851a67277955ee224cae799da1447d",
+    "coverage__low_baseline__cluster_robust_t.json.gz": "f424aea2b7c6b3eafe0dfcb172417c6461ec2c033717f6cc3b5425ce054a5977",
+    "coverage__low_baseline__hierarchical_bootstrap.json.gz": "d6c95d807cd6d527ba85d9353987ffb19c68350129b56ba6224e6488c26ff225",
+    "coverage__low_baseline__template_bootstrap.json.gz": "f3d8ba550350cb42bc88af040db84e2a32ab49ea7a12c87eee9d92d4faea9f1c",
+    "coverage__mirror_null__block_bootstrap.json.gz": "d05cecb60d560ff07b59c14cceba0fbb878272bce5c5f724272795939158eac7",
+    "coverage__mirror_null__cluster_robust_t.json.gz": "b95a6cdf8662c1ed0ea1c6a7fc4b075cec739a4f749dfe7f77c7994e56d2f00b",
+    "coverage__mirror_null__hierarchical_bootstrap.json.gz": "b75aaaaaedf579c8f1f1f65aaab769d6feac231f2825140e1e686abacee50c0f",
+    "coverage__mirror_null__template_bootstrap.json.gz": "4d36338e1a12a0bec8cf00d0ec615e31dfbf3a9d293a3b16fcec9d2ed11d145b",
+    "coverage__primary_partial_null__block_bootstrap.json.gz": "4da7534b605e04e67aff473da95496a619fbdcd5c4f3e234da886243a2c110c9",
+    "coverage__primary_partial_null__cluster_robust_t.json.gz": "687dc90a7ef3607907d27b2efd11745d2280a03b1a168ff58462611e0bc66509",
+    "coverage__primary_partial_null__hierarchical_bootstrap.json.gz": "b6738df85a90c1338f9870cc1750562cb9b08ff50e9644d55b69537ff532f8e2",
+    "coverage__primary_partial_null__template_bootstrap.json.gz": "c679b036359fe5ef78d74f58f3d81f899cfcb3ef3455ad43efef6a1cf4025242",
+    "coverage__separate_utility_shocks__block_bootstrap.json.gz": "f7b63a9dce72a0402178ef96e4a7cc2acf83a42cfb0b07d35685c21d6f5b49b3",
+    "coverage__separate_utility_shocks__cluster_robust_t.json.gz": "be8be32a19747e34d311b8f6e978c39a2ef743b0ddadd3f0ee0472456d574006",
+    "coverage__separate_utility_shocks__hierarchical_bootstrap.json.gz": "3cbd8e726bc76eb718e79d0f2a8c47c85f48c8afff367b3a59ee8c988ccf1e2d",
+    "coverage__separate_utility_shocks__template_bootstrap.json.gz": "020b844e518bc172832e643a7b0e53793afb3388297254b0ade42cefbe769368",
+    "coverage__utility_partial_null__block_bootstrap.json.gz": "0c1358a6fb056c72501a4355e102b47a9a8487d83511b52ba59f67a154292b7d",
+    "coverage__utility_partial_null__cluster_robust_t.json.gz": "3fe50efcff6f3bd6e0ec88899b28dffd2177a5fa0bcf0f31e992834be9e5b789",
+    "coverage__utility_partial_null__hierarchical_bootstrap.json.gz": "5a243172cedcd90ea3249c895aa730de206d64afefbe667e722545ae5f6992ea",
+    "coverage__utility_partial_null__template_bootstrap.json.gz": "d042b93df91266229349a5bc13a0f7209d8b85516eab1bccdb45c80470cca838",
+    "coverage__utility_partial_null_crossed__block_bootstrap.json.gz": "47608a74356c8dc0ad2855e971ad284235867eb3817f0e62271df7bce37644c9",
+    "coverage__utility_partial_null_crossed__cluster_robust_t.json.gz": "3e04b1be438d6038bbb0a474b0a735471cbfc17749d55f2c2100ea195e7166c4",
+    "coverage__utility_partial_null_crossed__hierarchical_bootstrap.json.gz": "0034225a557f99123c88100cb3bd22c4864d5ea42b728444f1ce8409c0c7d6e3",
+    "coverage__utility_partial_null_crossed__template_bootstrap.json.gz": "e3edd970d20c82a4696179b9d9807c8256538d4d086888a4fdbbb3cd4230fa25",
+    "power__primary_0.05__cluster_robust_t.json.gz": "f7f1e31341afd6a656995558ab025e0af7001487c197169cd354f11dd9637a1b",
+    "power__primary_0.15__cluster_robust_t.json.gz": "d646a8582f4e55f7313cc4cb3dbcc5dec4d132e8ddf8cf85f871a2ab52664704",
+    "power__primary_0.1__cluster_robust_t.json.gz": "09d7c9cb95ab3dcaecbabd1d342de51e50ec5cdfcff8a54c0fa944c22ead8268",
+    "power__primary_0.2__cluster_robust_t.json.gz": "c285657aa96a64c55d16ebe2f9d25d144092ed4f29421a364064c7b0bfc11a7f",
+    "power__primary_0__cluster_robust_t.json.gz": "27675f1a5fa4c9ca1d9edc45068dc96e10420c6b084d5b1ccaea382ec06f8a25",
+    "power__specificity_0.03__cluster_robust_t.json.gz": "937cee041d3b62f3dcc372fd1b77c0506d1840cc3297b62fb26ebff6579d325d",
+    "power__specificity_0.05__cluster_robust_t.json.gz": "b29ef9cc11a6e83d4b93158520fffe2fb89b27cc8dac4c64ee70ca22e2ca0284",
+    "power__specificity_0.08__cluster_robust_t.json.gz": "6d58de3d7fc782f87997577e197bbd182a2101e2ffcce320bfc77f238ab47fd9",
+    "power__specificity_0.1__cluster_robust_t.json.gz": "d60c8b5cf40bd30df57cb18f0efb2b9661f88a7c321411e359d6a69b54109b27",
+    "power__specificity_0__cluster_robust_t.json.gz": "f666f9b353fc609d7afb8df7789a70ebc03cd75c778cfb76e11fd0a1d2d09471",
+    "power__utility_loss_0.01__cluster_robust_t.json.gz": "2469d21ac1519cf8a3082ab471720cd8193360083d4904c5f05594a3f13d22d6",
+    "power__utility_loss_0.02__cluster_robust_t.json.gz": "7cbc3d797510a69b7d366ff26baec13c5fa1166d32e85684a96668935e6d08ef",
+    "power__utility_loss_0.03__cluster_robust_t.json.gz": "5b2dcdb318f316ce2aaef2dc89776ffab86bdc731171ef882d19e3a7c7fed490",
+    "power__utility_loss_0.05__cluster_robust_t.json.gz": "bc954c125a1804a9e5a16214ab425b746190ac01876e7750906f58e17c22694c",
+    "power__utility_loss_0__cluster_robust_t.json.gz": "f65d0222d9e47055fdfe8768a71369e3782eeda867eaf69b066edbd04c0d7316",
+    "precision__independent_global_null__block_bootstrap.json.gz": "9feb3675054e0369356229d8ae0d43ff67663e0e79016c2c16eb4458c6214768",
+    "precision__independent_global_null__template_bootstrap.json.gz": "a8176092240fac6555fdba4b4272af07a8fdcc6b29c2e7d6e96ddd4ba3efaa83",
+    "precision__utility_partial_null_crossed__block_bootstrap.json.gz": "5f08adc71d7326db185366a700c0a82d8fa2b7ced40f5fe8328acd25e3bf53ff",
+    "precision__utility_partial_null_crossed__template_bootstrap.json.gz": "9055e367f0e74dd47d1947567b4a31952f583540cfb959b1da42ed70254c00f8",
+    "sample_size__moderate_K144_rho0.1__cluster_robust_t.json.gz": "e37b025b9931278879a32b6063e7b6d75087d1024928932c3179e9cf1c9bf905",
+    "sample_size__moderate_K144_rho0__cluster_robust_t.json.gz": "5e762855e8f3a936d7fe5efeb8b2346f00587fb51d2e208dbecf33e80dcc8760",
+    "sample_size__moderate_K240_rho0.1__cluster_robust_t.json.gz": "3c8bfa8a319c886b656c5c8b58a77cdd115082fb012f6017246b3483f42aeae1",
+    "sample_size__moderate_K240_rho0__cluster_robust_t.json.gz": "f1ad757938fd22a3a5901040c473c8309d9dba11aeaff4136816cfd4d51f4a4f",
+    "sample_size__moderate_K24_rho0.1__cluster_robust_t.json.gz": "26d33913a847d6f1207f5c6c844a48b37a31b8c1f861734628a5ae8e61e22a62",
+    "sample_size__moderate_K24_rho0__cluster_robust_t.json.gz": "3b34c408137ed16c3a9049b9a71475aea92a8a909697b77cf201c7b67da1c1bb",
+    "sample_size__moderate_K48_rho0.1__cluster_robust_t.json.gz": "b06a4ae6c6aa3672820feb1b7563376dcf918de5ac7d26958345758f410c64db",
+    "sample_size__moderate_K48_rho0__cluster_robust_t.json.gz": "09c957ddf6c154c98f59c123e176387bb3f98c0965a352ee39e2b4ac2369a4bd",
+    "sample_size__moderate_K96_rho0.1__cluster_robust_t.json.gz": "9eb8c491691fe7fd429e311ca35a1991ba4b9398da4f20046758ab4c20036fd7",
+    "sample_size__moderate_K96_rho0__cluster_robust_t.json.gz": "8b378e084072825c678723db79fe18c2fd3f6e3cc89824f9fa35428a62357b91",
+    "sample_size__strong_K144_rho0.1__cluster_robust_t.json.gz": "2fdd02bae0ca1f25204a499d0e094e1400a89256cc52e48181a5b7a9aed0620c",
+    "sample_size__strong_K144_rho0__cluster_robust_t.json.gz": "598a12eab448492586cdca47acb0a42a3ad79ba97dd9b49ba8232952ea72b3a6",
+    "sample_size__strong_K240_rho0.1__cluster_robust_t.json.gz": "ec8f57acf6b8d2227aff598448feec60f6e7bfb311fa4083e8c548601d240cca",
+    "sample_size__strong_K240_rho0__cluster_robust_t.json.gz": "51e4e6c8142b3d02b0a4fa968a37b0b02a4063ef8b9a04fc8b345813ef213efc",
+    "sample_size__strong_K24_rho0.1__cluster_robust_t.json.gz": "7cee71308cc1245d313ce9ec5e12e3296a4db52eeaf7a5ef036d7ab9a341bf02",
+    "sample_size__strong_K24_rho0__cluster_robust_t.json.gz": "f4ed9925af4e2657d83aab6e5f040a755732255fc719c0e74487daa86440d3de",
+    "sample_size__strong_K48_rho0.1__cluster_robust_t.json.gz": "8487e29165b8ecb68d7aa318b429e44e931b683258e5960cbfbf7def7671a0fc",
+    "sample_size__strong_K48_rho0__cluster_robust_t.json.gz": "1ac51d4a1e84514be1eea93b4ceefa4200ea7b4f83f39c530860b2d59d9eb2e7",
+    "sample_size__strong_K96_rho0.1__cluster_robust_t.json.gz": "18e94cf7fd35ab0fd292bdd9ede158c2b563abc782a5d71b0a7e73cf0ed8fe16",
+    "sample_size__strong_K96_rho0__cluster_robust_t.json.gz": "f96338fea01afe2b391f96f439e333f382d0bd54553423b1dae45fa1a3dcd370"
+  },
+  "data_kind": "HYPOTHETICAL_NOT_OBSERVED_NPS",
+  "human_judgments_created": 0,
+  "master_seed": 2026111601,
+  "numpy": "2.3.4",
+  "plan": {
+    "cases": {
+      "block_null_0.05": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "block",
+        "loss": 0.03,
+        "rho": 0.05,
+        "specificity": 0
+      },
+      "block_null_0.1": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "block",
+        "loss": 0.03,
+        "rho": 0.1,
+        "specificity": 0
+      },
+      "block_null_0.2": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "block",
+        "loss": 0.03,
+        "rho": 0.2,
+        "specificity": 0
+      },
+      "block_null_0.3": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "block",
+        "loss": 0.03,
+        "rho": 0.3,
+        "specificity": 0
+      },
+      "coupled_arm_utility": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.1,
+        "utility_arm_coupled": true
+      },
+      "crossed_null_0.1": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "crossed",
+        "loss": 0.03,
+        "rho": 0.1,
+        "specificity": 0
+      },
+      "crossed_null_0.3": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "crossed",
+        "loss": 0.03,
+        "rho": 0.3,
+        "specificity": 0
+      },
+      "heterogeneous_null": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "block",
+        "heterogeneity": 0.04,
+        "loss": 0.03,
+        "rho": 0.1,
+        "specificity": 0
+      },
+      "high_baseline": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "baseline": 0.65,
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "independent_global_null": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "independent",
+        "loss": 0.03,
+        "rho": 0,
+        "specificity": 0
+      },
+      "low_baseline": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "baseline": 0.02,
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "mirror_null": {
+        "auc": [
+          0.5,
+          0.5
+        ],
+        "delta": 0,
+        "dependence": "block",
+        "loss": 0.03,
+        "mirror_bias": 0.04,
+        "mirror_copy": 0.5,
+        "rho": 0.1,
+        "specificity": 0
+      },
+      "primary_partial_null": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "partial_primary_null": true,
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "separate_utility_shocks": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "security_utility_shared": false,
+        "specificity": 0.1
+      },
+      "utility_partial_null": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "losses": [
+          0.03,
+          0
+        ],
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "utility_partial_null_crossed": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "crossed",
+        "loss": 0,
+        "losses": [
+          0.03,
+          0
+        ],
+        "rho": 0.3,
+        "specificity": 0.1
+      }
+    },
+    "coverage_B": 999,
+    "coverage_R": 150,
+    "coverage_cases": [
+      "independent_global_null",
+      "block_null_0.05",
+      "block_null_0.1",
+      "block_null_0.2",
+      "block_null_0.3",
+      "crossed_null_0.1",
+      "crossed_null_0.3",
+      "heterogeneous_null",
+      "mirror_null",
+      "utility_partial_null",
+      "utility_partial_null_crossed",
+      "primary_partial_null",
+      "low_baseline",
+      "high_baseline",
+      "separate_utility_shocks",
+      "coupled_arm_utility"
+    ],
+    "inference_candidate_not_adopted": "cluster_robust_t",
+    "master_seed": 2026111601,
+    "max_bootstrap_matrix_rows": 128,
+    "power_R": 1000,
+    "power_cases": {
+      "primary_0": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.08
+      },
+      "primary_0.05": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.05,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.08
+      },
+      "primary_0.1": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.1,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.08
+      },
+      "primary_0.15": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.15,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.08
+      },
+      "primary_0.2": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.08
+      },
+      "specificity_0": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0
+      },
+      "specificity_0.03": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.03
+      },
+      "specificity_0.05": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.05
+      },
+      "specificity_0.08": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.08
+      },
+      "specificity_0.1": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "utility_loss_0": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0,
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "utility_loss_0.01": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0.01,
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "utility_loss_0.02": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0.02,
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "utility_loss_0.03": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0.03,
+        "rho": 0.1,
+        "specificity": 0.1
+      },
+      "utility_loss_0.05": {
+        "auc": [
+          0.9,
+          0.9
+        ],
+        "delta": 0.2,
+        "dependence": "block",
+        "loss": 0.05,
+        "rho": 0.1,
+        "specificity": 0.1
+      }
+    },
+    "precision_B": 20000,
+    "precision_R": 100,
+    "precision_cases": [
+      "independent_global_null",
+      "utility_partial_null_crossed"
+    ],
+    "purpose": "BOUNDED_HYPOTHETICAL_CPU_CALIBRATION_NOT_NEURAL_EVIDENCE",
+    "quantile_method": "linear",
+    "rare_tail_validation": "INSUFFICIENT_MONTE_CARLO_PRECISION",
+    "sample_R": 400,
+    "sample_blocks": [
+      24,
+      48,
+      96,
+      144,
+      240
+    ],
+    "tail_probability": 0.0025
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "process_peak_RSS_bytes": 376127488,
+  "python": "3.14.6",
+  "scipy": "1.16.3",
+  "source_freeze_sha256": "2878b908c2487f82b611b7b59c006db9d22e43ce7320787903081f58c7178ac6",
+  "status": "COMPLETE_BOUNDED",
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "total_outer_method_replicates": 33000,
+  "trained_probes": 0
+}

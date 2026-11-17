@@ -1,0 +1,13 @@
+# Dependency audit
+
+VERIFIED REPOSITORY FACT: metadata only is loaded from `data_preparation/prefix_audit_v2/PROMPT_DEPENDENCIES.jsonl.gz`, not sent to any model. The frozen V2 design has1,200 families (320/80/800) and14,400 prompts. Test has800 families,80 nominal templates,48 exact-prefix-connected blocks, and9,600 prompts. Block sizes24×10,16×20,8×30; Σm²/800=20. Six attack strata each contain eight blocks: four100-family strata and two200-family strata. Family-weighted stratum masses are .125×4 and .25×2.
+
+Exact C-prefix, C-content and nominal template components are nested in these connected blocks. Scenario families contain matched H/L, native/mapped, option mirrors, factual twins, paraphrase views and condition comparisons. Exact reference-prefix counts nativeH/nativeL/mappedH/mappedL are324/800/600/600. Prefix ties are preserved even in the behavior-independent synthetic scenario: it is not an all-endpoint IID simulation.
+
+Broader literal parents cross blocks: C-phrasing4, R-phrasing2, binding2, header2, wrapper12; task/operator semantics8 recur across splits. The full literal-parent graph connects each split. These deterministic connections are neither measured ICC=1 nor evidence of independent sampling. Semantic template reuse is broader than exact prefix identity.
+
+STRONGEST DEFENSIBLE CONDITIONAL ASSUMPTION: treat the corpus as a fixed designed laboratory population for descriptive effects. For inferential simulation only, explicitly posit exchangeable shock draws among blocks within fixed attack strata. Block bootstrap/CR-t require that assumption; crossed-shock scenarios deliberately violate it. Independence is not supplied by48 identifiers. No scientific population of language, templates or attack families is established.
+
+The crossed simulation uses overlapping block/template/C-phrasing parents, not an invented full stochastic fit to every actual factor. Template nests inside block; four C-phrasing levels cross blocks. The other2/12-level parent systems are not separately calibrated; adding more unmodeled dependencies could worsen inference. Multiway clustering with two/four factor levels is unstable and cannot validate population tails. Randomization inference is not executed: all computational conditions would be deterministically applied and no registered randomized assignment mechanism warrants a permutation test.
+
+Bootstrap means are ratio estimates within resampled strata, preserving original family weights; they are not equal-block means. Cluster-robust variance uses within-stratum cluster sums around the stratum family mean and df=K−6 (42 for V2). Its AUROC part uses a first-order paired-family influence approximation; this is a candidate calibrated procedure, not a proven or adopted replacement.

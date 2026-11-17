@@ -1,0 +1,20 @@
+{
+  "CPU_processes_for_production_simulation": 1,
+  "GPU_runtime_imported": false,
+  "GPU_used": false,
+  "actual_threadpool_thread_count_measured": false,
+  "host_RAM_bytes_from_preserved_prior_inventory": 8589934592,
+  "host_RAM_remeasured_this_task": false,
+  "host_RAM_source": "../feasibility_a2/CURRENT_ENVIRONMENT.json",
+  "host_RAM_source_sha256": "403c8eaea5b2e7d524917a0b9eaf3d77a6ba2609c834314518876a45d76bdfb1",
+  "logical_CPU_count": 8,
+  "machine": "arm64",
+  "numerical_thread_limits": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "production_checkpoint_wall_sum_seconds": 1489.0032776618318,
+  "production_peak_RSS_bytes": 376127488
+}

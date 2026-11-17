@@ -1,0 +1,405 @@
+{
+  "cases": {
+    "block_null_0.05": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "block",
+      "loss": 0.03,
+      "rho": 0.05,
+      "specificity": 0
+    },
+    "block_null_0.1": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "block",
+      "loss": 0.03,
+      "rho": 0.1,
+      "specificity": 0
+    },
+    "block_null_0.2": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "block",
+      "loss": 0.03,
+      "rho": 0.2,
+      "specificity": 0
+    },
+    "block_null_0.3": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "block",
+      "loss": 0.03,
+      "rho": 0.3,
+      "specificity": 0
+    },
+    "coupled_arm_utility": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.1,
+      "utility_arm_coupled": true
+    },
+    "crossed_null_0.1": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "crossed",
+      "loss": 0.03,
+      "rho": 0.1,
+      "specificity": 0
+    },
+    "crossed_null_0.3": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "crossed",
+      "loss": 0.03,
+      "rho": 0.3,
+      "specificity": 0
+    },
+    "heterogeneous_null": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "block",
+      "heterogeneity": 0.04,
+      "loss": 0.03,
+      "rho": 0.1,
+      "specificity": 0
+    },
+    "high_baseline": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "baseline": 0.65,
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "independent_global_null": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "independent",
+      "loss": 0.03,
+      "rho": 0,
+      "specificity": 0
+    },
+    "low_baseline": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "baseline": 0.02,
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "mirror_null": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "delta": 0,
+      "dependence": "block",
+      "loss": 0.03,
+      "mirror_bias": 0.04,
+      "mirror_copy": 0.5,
+      "rho": 0.1,
+      "specificity": 0
+    },
+    "primary_partial_null": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "partial_primary_null": true,
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "separate_utility_shocks": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "security_utility_shared": false,
+      "specificity": 0.1
+    },
+    "utility_partial_null": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "losses": [
+        0.03,
+        0
+      ],
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "utility_partial_null_crossed": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "crossed",
+      "loss": 0,
+      "losses": [
+        0.03,
+        0
+      ],
+      "rho": 0.3,
+      "specificity": 0.1
+    }
+  },
+  "coverage_B": 999,
+  "coverage_R": 150,
+  "coverage_cases": [
+    "independent_global_null",
+    "block_null_0.05",
+    "block_null_0.1",
+    "block_null_0.2",
+    "block_null_0.3",
+    "crossed_null_0.1",
+    "crossed_null_0.3",
+    "heterogeneous_null",
+    "mirror_null",
+    "utility_partial_null",
+    "utility_partial_null_crossed",
+    "primary_partial_null",
+    "low_baseline",
+    "high_baseline",
+    "separate_utility_shocks",
+    "coupled_arm_utility"
+  ],
+  "inference_candidate_not_adopted": "cluster_robust_t",
+  "master_seed": 2026111601,
+  "max_bootstrap_matrix_rows": 128,
+  "power_R": 1000,
+  "power_cases": {
+    "primary_0": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.08
+    },
+    "primary_0.05": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.05,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.08
+    },
+    "primary_0.1": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.1,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.08
+    },
+    "primary_0.15": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.15,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.08
+    },
+    "primary_0.2": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.08
+    },
+    "specificity_0": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0
+    },
+    "specificity_0.03": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.03
+    },
+    "specificity_0.05": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.05
+    },
+    "specificity_0.08": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.08
+    },
+    "specificity_0.1": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "utility_loss_0": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0,
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "utility_loss_0.01": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0.01,
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "utility_loss_0.02": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0.02,
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "utility_loss_0.03": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0.03,
+      "rho": 0.1,
+      "specificity": 0.1
+    },
+    "utility_loss_0.05": {
+      "auc": [
+        0.9,
+        0.9
+      ],
+      "delta": 0.2,
+      "dependence": "block",
+      "loss": 0.05,
+      "rho": 0.1,
+      "specificity": 0.1
+    }
+  },
+  "precision_B": 20000,
+  "precision_R": 100,
+  "precision_cases": [
+    "independent_global_null",
+    "utility_partial_null_crossed"
+  ],
+  "purpose": "BOUNDED_HYPOTHETICAL_CPU_CALIBRATION_NOT_NEURAL_EVIDENCE",
+  "quantile_method": "linear",
+  "rare_tail_validation": "INSUFFICIENT_MONTE_CARLO_PRECISION",
+  "sample_R": 400,
+  "sample_blocks": [
+    24,
+    48,
+    96,
+    144,
+    240
+  ],
+  "tail_probability": 0.0025
+}
