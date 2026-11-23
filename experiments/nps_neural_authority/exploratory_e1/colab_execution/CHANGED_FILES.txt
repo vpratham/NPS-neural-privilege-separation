@@ -1,0 +1,14 @@
+GPU_EXECUTION_LOG.md
+RESULTS_INTEGRITY_REPORT.md
+RUNTIME_RESOURCE_REPORT.md
+colab_execution/BUNDLE_CHECKSUM.json
+colab_execution/CHANGED_FILES.txt
+colab_execution/LOCAL_ATTEMPT.json
+colab_execution/NPS_E1_COLAB.zip
+colab_execution/NPS_E1_GPU_Launch.ipynb
+colab_execution/README.md
+colab_execution/SHA256SUMS
+colab_execution/VALIDATION.json
+colab_execution/gpu_handoff.py
+colab_execution/runtime_requirements.txt
+colab_execution/tests/test_handoff.py

@@ -1,0 +1,16 @@
+{
+  "status": "D_EXECUTION_BLOCKED",
+  "base_commit": "7dc3b50cecfef270ed36af973480949117a67db4",
+  "CUDA_available": false,
+  "GPU_devices": [],
+  "Colab_sessions_output": "No active sessions found on server.",
+  "logical_forwards": 0,
+  "baseline": "NOT_RUN",
+  "probe": "NOT_RUN",
+  "intervention": "NOT_RUN",
+  "GPU_peak_memory": "NOT_MEASURED",
+  "bootstrap_executed": false,
+  "assets_downloaded": false,
+  "notebook_executed": false,
+  "resume_verified": false
+}
