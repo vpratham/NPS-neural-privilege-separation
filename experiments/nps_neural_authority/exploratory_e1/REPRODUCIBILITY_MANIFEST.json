@@ -1,0 +1,20 @@
+{
+  "experiment": "NPS-E1",
+  "status": "D_EXECUTION_BLOCKED",
+  "captured_UTC": "2026-11-23T09:03:07.390178+00:00",
+  "base_commit": "fac8efa4089a109325a1f15d125d1068fa421e98",
+  "source_lock": "SOURCE_FREEZE.json",
+  "input_manifest": "DATASET_MANIFEST.json",
+  "environment": "LOCAL_ENVIRONMENT.json",
+  "verification": "VERIFICATION.json",
+  "forward_ledger": "FORWARD_LEDGER.jsonl",
+  "planned_forwards": 1912,
+  "hard_cap": 2000,
+  "actual_model_forwards": 0,
+  "baseline": "NOT_RUN",
+  "probe": "NOT_RUN",
+  "intervention": "NOT_RUN",
+  "human_review": "NOT_COMPLETED",
+  "historical_tracked_files_unchanged": 2656,
+  "historical_payload_checksums_matching": 157
+}

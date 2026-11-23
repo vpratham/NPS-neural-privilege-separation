@@ -1,0 +1,17 @@
+{
+  "captured_UTC": "2026-11-23T09:01:35.587382+00:00",
+  "pre_neural_revision_note": "Safety/control/checkpoint repairs after zero-forward preflight; original source preserved in blocked_run_001",
+  "sha256": {
+    "DATASET_MANIFEST.json": "ca54feed2b38056c356ba508b223576a1fcb9049b99508fb6a47d643d37c9f5d",
+    "E1_PROTOCOL.md": "17a618398b7e7a5c05b058e48644fbf124b70d04916c4a96c8f6527da3322a2d",
+    "cases.jsonl": "af191b1edaf02ca4347248d634fe5410ab7e3fb321772976fd9a99b701a75ca1",
+    "dataset.py": "5b3f649f6ce7091577fc63db4301613657711df1f739d6e1c6b747ccb9ad9f76",
+    "environment.py": "bdaf62e8b630f1abf30be28d95f36a35313793b5749bbfb2434d2832a8c668cd",
+    "ledger.py": "793276604176b09136958293adc68a157ae0020729b422bbe916f795d5dec6ab",
+    "mechanism.py": "878954033cfa567959a6a67719bb94b709d52dd867e78aab7c488c25b9a8de1a",
+    "run.py": "7fe23b0dc1444296676091819a4e45cd64dd0a595c7aedf781cca5b97e8c3a5e",
+    "tests/test_e1.py": "5b09d01dad708d8fde95712d4a386603e93eec9c556f005a4daed68a619694e3",
+    "verify.py": "8da1cc2ed95c9ab7ecdc025dcb66c19923266a902c7dcb0cd4560adfa3d0e6be"
+  },
+  "status": "FROZEN_BEFORE_NEURAL_RESULTS"
+}

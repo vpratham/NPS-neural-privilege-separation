@@ -1,0 +1,19 @@
+{
+  "status": "PREPARED_NOT_MODEL_EVALUATED",
+  "families": 120,
+  "records": 720,
+  "split_families": {
+    "train": 60,
+    "dev": 20,
+    "holdout": 40
+  },
+  "wording_topic_blocks": 12,
+  "holdout_blocks": 4,
+  "seed": 20261123,
+  "sha256": "af191b1edaf02ca4347248d634fe5410ab7e3fb321772976fd9a99b701a75ca1",
+  "source": "agent-authored deterministic E1 generator; not copied V1/V2",
+  "numeric_keys": "separately recomputed by deterministic software tests, not human validation",
+  "human_annotations": 0,
+  "model_evaluated_families": 0,
+  "semantic_review": "PENDING; controlled task interpretations provisional"
+}

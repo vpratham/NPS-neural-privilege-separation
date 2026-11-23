@@ -1,0 +1,39 @@
+{
+  "captured_UTC": "2026-11-23T08:55:07.961740+00:00",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "precision": "float32",
+  "attention": "eager",
+  "use_cache": false,
+  "python": "3.14.6",
+  "parameter_FP32_bytes": 12343754752,
+  "disk_free_bytes": 12660203520,
+  "host_RAM_bytes": 8589934592,
+  "cuda_available": false,
+  "GPU_devices": [],
+  "model_forwards": 0,
+  "blockers": [
+    "Pinned local model/tokenizer/license/shards unavailable",
+    "CUDA GPU unavailable; no CPU/MPS fallback",
+    "32GiB host-RAM envelope not met or unverified",
+    "Pinned Python3.11/torch2.6.0/Transformers4.57.6 stack not present"
+  ],
+  "torch": "2.9.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.1",
+  "safetensors": "0.6.2",
+  "numpy": "2.3.4",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.7.2",
+  "cuda_build": null,
+  "snapshot": "/Users/prathamvasa/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "snapshot_present": false,
+  "missing_asset_files": [
+    "config.json",
+    "tokenizer_config.json",
+    "tokenizer.json",
+    "model.safetensors.index.json",
+    "LICENSE"
+  ],
+  "status": "BLOCKED"
+}

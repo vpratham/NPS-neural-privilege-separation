@@ -1,0 +1,38 @@
+{
+  "python": "3.14.6",
+  "torch": "2.9.0",
+  "transformers": "4.57.1",
+  "cuda_available": false,
+  "cuda_build": null,
+  "cuda_devices": [],
+  "mps_available": false,
+  "nvidia_smi": null,
+  "colab_cli": "/Users/prathamvasa/.local/bin/colab",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "pinned_snapshot": "/Users/prathamvasa/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "pinned_snapshot_exists": false,
+  "disk_free_bytes": 12349542400,
+  "model_forwards": 0,
+  "parameter_FP32_bytes": 12343754752,
+  "captured_UTC": "2026-11-23T08:54:09.414103+00:00",
+  "host_RAM_bytes": 8589934592,
+  "host_RAM_evidence": {
+    "command": [
+      "sysctl",
+      "-n",
+      "hw.memsize"
+    ],
+    "exit_code": 0,
+    "stdout": "8589934592\n",
+    "sandbox": "approved read-only escalation"
+  },
+  "colab_sessions_evidence": {
+    "command": [
+      "colab",
+      "sessions"
+    ],
+    "exit_code": 0,
+    "result": "No active sessions found on server."
+  }
+}

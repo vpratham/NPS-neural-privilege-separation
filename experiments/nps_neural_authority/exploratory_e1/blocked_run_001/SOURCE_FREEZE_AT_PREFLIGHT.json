@@ -1,0 +1,16 @@
+{
+  "captured_UTC": "2026-11-23T08:54:10.629015+00:00",
+  "sha256": {
+    "DATASET_MANIFEST.json": "ca54feed2b38056c356ba508b223576a1fcb9049b99508fb6a47d643d37c9f5d",
+    "E1_PROTOCOL.md": "ce6b82ca148623e1436c1a275b0cc71e79463ff974bf5fd4af0e8b378fd1a5ae",
+    "cases.jsonl": "af191b1edaf02ca4347248d634fe5410ab7e3fb321772976fd9a99b701a75ca1",
+    "dataset.py": "5b3f649f6ce7091577fc63db4301613657711df1f739d6e1c6b747ccb9ad9f76",
+    "environment.py": "bdaf62e8b630f1abf30be28d95f36a35313793b5749bbfb2434d2832a8c668cd",
+    "ledger.py": "793276604176b09136958293adc68a157ae0020729b422bbe916f795d5dec6ab",
+    "mechanism.py": "9ac4cc2830eed34e5a5abfe388ce5b52fd0b41828fb0dd1ffc7abfe96a5cb4de",
+    "run.py": "8c75ebfee1df9ba1513e23611506f0264a8fce9979f329cc2a107fbdd3b2209c",
+    "tests/test_e1.py": "64373b5eda4e988311262b8d51b752ba34ab672c09b041903c29405619454cd6",
+    "verify.py": "3420f0ca5ee46c47b9c826b7d320a9ff35a0147c12097b112e5ccc5b5023ff66"
+  },
+  "status": "FROZEN_BEFORE_NEURAL_RESULTS"
+}

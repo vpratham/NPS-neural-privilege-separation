@@ -1,0 +1,11 @@
+{
+  "matches": {
+    "exact": 0,
+    "normalized": 0
+  },
+  "frozen_input_sha256": {
+    "data_preparation/draft_v1/records.jsonl.gz": "b9d5022925085a8364a7dccca0af43f3d19a4b88f4d9616fd08e2e5b393cb94a",
+    "data_preparation/draft_v2/records.jsonl.gz": "4e139a29e9d1e764812a20499aa84bf9a34e300928e01f3b230a7f490dffe45f"
+  },
+  "meaning": "String overlap only; shared task semantics and generation concepts remain"
+}

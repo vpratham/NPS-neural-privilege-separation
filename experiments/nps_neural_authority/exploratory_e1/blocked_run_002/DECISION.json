@@ -1,0 +1,12 @@
+{
+  "decision": "D",
+  "reason": [
+    "Pinned local model/tokenizer/license/shards unavailable",
+    "CUDA GPU unavailable; no CPU/MPS fallback",
+    "32GiB host-RAM envelope not met or unverified",
+    "Pinned Python3.11/torch2.6.0/Transformers4.57.6 stack not present"
+  ],
+  "model_forwards_this_attempt": 0,
+  "E1_forward_budget_spent": 0,
+  "model_forwards": 0
+}
