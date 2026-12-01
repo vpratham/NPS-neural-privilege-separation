@@ -1,0 +1,44 @@
+{
+  "scope": "Read-only artifact integrity checks; no test, TLC or model execution",
+  "python": "3.14.6",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "git_head": "95c4040bb2a37630ef5de111d2c9aca40c602a7d",
+  "manifests": [
+    {
+      "manifest": "permission-boundary/research_submission/CIV_GENERATION_SHA256SUMS",
+      "sha256": "51b937b60c2b47c3acb952ea1837221a604a9dc128e666509dcfa6a89b36de0f",
+      "checked": 5,
+      "failures": []
+    },
+    {
+      "manifest": "permission-boundary/research_submission/CIV_ORDERING_SHA256SUMS",
+      "sha256": "c3e6f01ca2e94c777416d217c6d9f8847e6327c62d63e84fee2a78cbee7f3aa2",
+      "checked": 4,
+      "failures": []
+    },
+    {
+      "manifest": "permission-boundary/research_submission/CIV_SEMANTIC_SHA256SUMS",
+      "sha256": "cc1d381559d75b80cd0f54006a2265aa5c717760ef90d879e49f67189cdd490b",
+      "checked": 4,
+      "failures": []
+    },
+    {
+      "manifest": "permission-boundary/research_submission/CIV_SHA256SUMS",
+      "sha256": "0ca2f63e2da7964ae5958d04298120eb325af57bf1f6e0d804bfc1ec84272a06",
+      "checked": 11,
+      "failures": []
+    },
+    {
+      "manifest": "permission-boundary/research_submission/DECISION_SHA256SUMS",
+      "sha256": "2ccef334019ac37b7401261818e6a0c396f322883f251e8411513346dfa5d326",
+      "checked": 17,
+      "failures": []
+    },
+    {
+      "manifest": "permission-boundary/research_submission/SHA256SUMS",
+      "sha256": "0a9d4316267d2b2ea11b41b27c88dd596460b7538b04a60b836aed655bd806cb",
+      "checked": 145,
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "retrieved_utc": "2026-10-16T11:46:20.965141+00:00",
+  "records": [
+    {
+      "file": "cbc_anonymous_index.html",
+      "url": "https://anonymous.4open.science/r/CBC-PromptInjection-Defense-CE3F/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 16398,
+      "sha256": "7c34d1b5105b8fb5f79165d3fb131686f68e751f976f164d8605958adf3f665a"
+    },
+    {
+      "file": "cbc_anonymous_readme.html",
+      "url": "https://anonymous.4open.science/r/CBC-PromptInjection-Defense-CE3F/README.md",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 16398,
+      "sha256": "5d89d3e015401c3469861b09d173465834d30fecfd14cf124e1bfda05498f506"
+    },
+    {
+      "url": "https://api2.openreview.net/notes?id=yPgbdOdOPG",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://api2.openreview.net/notes?id=qLmYhQrJWa",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://api2.openreview.net/notes?id=4et1dh8D23",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

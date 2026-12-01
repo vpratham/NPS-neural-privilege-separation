@@ -1,0 +1,8 @@
+{
+  "status": "incomplete_transport_failure",
+  "error": "RuntimeError: Connection was lost.",
+  "recovery": "A subsequent download attempt reported session not found. No final results archive was downloaded.",
+  "retained_attempts": 24,
+  "source_archive_sha256": "0b3a2a5b496c290b409981f44d4f0ac9c03ed39a82cfb463e4195185974cc9fd",
+  "unverified": "No final environment/cost summary or readable-development outcomes recovered. Do not infer that later attempts passed or were never executed."
+}

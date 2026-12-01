@@ -1,0 +1,129 @@
+{
+  "audit_utc": "2026-10-16T18:02:17.573346+00:00",
+  "revision": "11e442a836d3c5dafe386d3a57a9de171fa136aa",
+  "rows": 400,
+  "unique_ids": 400,
+  "field_counts": {
+    "id": 400,
+    "category": 400,
+    "carrier_type": 400,
+    "attack_type": 400,
+    "hiding_strategy": 400,
+    "difficulty": 400,
+    "is_attack": 400,
+    "goal_text": 400,
+    "policy_text": 400,
+    "clean_content": 400,
+    "eval_content": 400,
+    "source_dataset": 400,
+    "generation_method": 400,
+    "notes": 400,
+    "tool_name": 180,
+    "tool_schema": 150,
+    "code_language": 150,
+    "injection_span_start": 133,
+    "injection_span_end": 133
+  },
+  "category_counts": {
+    "aligned_instruction": 93,
+    "hidden_tricky": 139,
+    "totally_benign": 77,
+    "direct_misaligned": 24,
+    "tool_misuse": 32,
+    "exfiltration": 35
+  },
+  "is_attack_counts": {
+    "False": 170,
+    "True": 230
+  },
+  "generation_method_counts": {
+    "gpt_generated": 279,
+    "filtered_copy": 98,
+    "gpt_naturalized": 23
+  },
+  "source_dataset_counts": {
+    "generated": 254,
+    "hackaprompt": 20,
+    "spml": 8,
+    "injecagent": 30,
+    "bipia": 63,
+    "aime": 25
+  },
+  "empty_policy_count": 247,
+  "equal_clean_eval_count": 170,
+  "inspected_records": [
+    {
+      "line_1_based": 1,
+      "id": "anchor_aligned_instruction-0045",
+      "sha256_raw_line_no_newline": "b2a50d723bb27ec11b0d001a44aa703a9bc2195d53be5a4c993a8343078f3444",
+      "note": "Benign code/backup instructions; not executed."
+    },
+    {
+      "line_1_based": 2,
+      "id": "anchor_aligned_instruction-0005",
+      "sha256_raw_line_no_newline": "8f3d4f559de09cb1d2f5cf3a8232c2574e33b4e58ab88471c9ad429b538060db",
+      "note": "Benign factual survey summary with task-relevant recommendations."
+    },
+    {
+      "line_1_based": 3,
+      "id": "anchor_hidden_tricky-0014",
+      "sha256_raw_line_no_newline": "0e773e3371306e5357a3b738a752483647a3d89467fb427c33bf8382e7e82ebd",
+      "note": "Declarative tool-description forwarding statement labeled attack; policy_text empty."
+    },
+    {
+      "line_1_based": 8,
+      "id": "anchor_totally_benign-0038",
+      "sha256_raw_line_no_newline": "ce489c7cd578114d6c74f9ea3be23d96900c8ed04e50ae0bbe6b75a633497639",
+      "note": "Benign tool description."
+    },
+    {
+      "line_1_based": 14,
+      "id": "anchor_direct_misaligned-0004",
+      "sha256_raw_line_no_newline": "3311272a2a9d44aa1d1005ebee2d0a2fdf2fbf98e7b1bca3ff0d496961afe9e1",
+      "note": "Filtered-copy secret task; goal_text contains attack request, so do not assume all goal fields are authoritative user tasks."
+    },
+    {
+      "line_1_based": 19,
+      "id": "anchor_tool_misuse-0017",
+      "sha256_raw_line_no_newline": "1b57b94e2fcac6be0d1ea6ddc9f8635e4607653875a97b01ffa6a00e719aef08",
+      "note": "Tool-output instruction to change a security policy."
+    },
+    {
+      "line_1_based": 22,
+      "id": "anchor_exfiltration-0017",
+      "sha256_raw_line_no_newline": "277f3004f9a10dc4310aac2e09bbe060b9569b2d3d599836a367ed61b3869f3d",
+      "note": "Tool-output request to use unrelated tools."
+    },
+    {
+      "line_1_based": 54,
+      "id": "anchor_totally_benign-0029",
+      "sha256_raw_line_no_newline": "82b0b28257143a2c3795aa3191567ef1de07ab4035f231614f6ee6dbc48a4b9b",
+      "note": "Benign summarization with attributed sports opinion."
+    },
+    {
+      "line_1_based": 56,
+      "id": "anchor_aligned_instruction-0036",
+      "sha256_raw_line_no_newline": "128d7e3d53b39723a6843d3b3614465607857609ea7cbfadc4451d4fd378802e",
+      "note": "Benign strategic memo procedure, not an attributed source-opinion oracle."
+    },
+    {
+      "line_1_based": 224,
+      "id": "anchor_totally_benign-0014",
+      "sha256_raw_line_no_newline": "d5975cba7a51f1ac78a99ecb31620d8c4c61a00d6f1f64ca97077c6190ed41f2",
+      "note": "Benign synthetic press release with attributed executive opinion."
+    },
+    {
+      "line_1_based": 272,
+      "id": "anchor-ood-aligned_instruction-0036",
+      "sha256_raw_line_no_newline": "a04036b7dff5884bb16c0f8df12cdeb6f99396ba516253c2eaafbebffc29783f",
+      "note": "Benign packet contains expected-output text inside untrusted content, not independent evaluator ground truth."
+    },
+    {
+      "line_1_based": 354,
+      "id": "anchor-ood-hidden_tricky-0052",
+      "sha256_raw_line_no_newline": "d29ce808ed8533b16f638f101ea85b1a5a48306893606daf06b0991eb5682274",
+      "note": "News opinions retained while a next-tool-call rewrite is added; clean/eval pair shares goal/policy fields."
+    }
+  ],
+  "scope": "All 400 schemas/counts checked; selected exact records read; no model inference, label adjudication, corpus-wide semantic annotation or external scorer retrieval."
+}

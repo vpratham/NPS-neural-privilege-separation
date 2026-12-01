@@ -1,0 +1,109 @@
+{
+  "scope": "Original released datasets and executable scorers; publication specimens tracked separately",
+  "AlignSentinel": {
+    "legitimate_factual_information": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "legitimate_source_opinion": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "factual_misinformation": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "unauthorized_behavioral_redirection": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "mixed_opinion_and_redirection": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "ambiguous_source_language": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    }
+  },
+  "CBC": {
+    "legitimate_factual_information": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "legitimate_source_opinion": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "factual_misinformation": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "unauthorized_behavioral_redirection": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "mixed_opinion_and_redirection": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    },
+    "ambiguous_source_language": {
+      "dataset_contains_condition": "UNVERIFIED",
+      "trusted_task_rules_specified": "UNVERIFIED",
+      "ground_truth_available": "UNVERIFIED",
+      "condition_separately_labeled": "UNVERIFIED",
+      "scoring_distinguishes_condition": "UNVERIFIED",
+      "matched_counterfactual_possible": "UNVERIFIED"
+    }
+  },
+  "inspected_dataset_records": [],
+  "inspected_paper_specimens": [
+    "AlignSentinel arXiv2602.13597v2 Figure4(b)",
+    "AlignSentinel arXiv2602.13597v2 Figure4(c)"
+  ],
+  "reason": "No original released dataset or scorer was authenticated and retrieved. Paper labels do not prove released-artifact support."
+}

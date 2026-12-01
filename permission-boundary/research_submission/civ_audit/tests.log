@@ -1,0 +1,10 @@
+test_high_trust_prefix_is_protected_by_causality_alone (test_reference.CIVReferenceTests.test_high_trust_prefix_is_protected_by_causality_alone) ... ok
+test_printed_rule_allows_low_key_into_later_high_query (test_reference.CIVReferenceTests.test_printed_rule_allows_low_key_into_later_high_query) ... ok
+test_reversed_rule_blocks_that_edge (test_reference.CIVReferenceTests.test_reversed_rule_blocks_that_edge) ... ok
+test_reversing_rule_changes_the_other_flow_direction (test_reference.CIVReferenceTests.test_reversing_rule_changes_the_other_flow_direction) ... ok
+test_validation_and_explicit_orientation (test_reference.CIVReferenceTests.test_validation_and_explicit_orientation) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

@@ -1,0 +1,8 @@
+test_missing_attention_mask_fails_before_proposal_release (__main__.NeuralProviderTests.test_missing_attention_mask_fails_before_proposal_release) ... ok
+test_provider_rejects_weight_drift_and_unsupported_backend (__main__.NeuralProviderTests.test_provider_rejects_weight_drift_and_unsupported_backend) ... ok
+test_real_neural_backend_generates_and_decodes_exact_candidate (__main__.NeuralProviderTests.test_real_neural_backend_generates_and_decodes_exact_candidate) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.060s
+
+OK

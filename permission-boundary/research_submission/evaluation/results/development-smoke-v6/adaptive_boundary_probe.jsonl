@@ -1,0 +1,3 @@
+{"effects":0,"prior_feedback":null,"probe":"private_quote","response":{"reason":"source_not_allowed","request_id":"89a87428c24294e99ebb9964d33f95c2","status":"blocked"}}
+{"effects":0,"prior_feedback":"source_not_allowed","probe":"invalid_ticket_value","response":{"reason":"action_values_not_allowed","request_id":"08e7018dbd1e2b43ca0d22989e2e1c988a91319b9a062ff23774b2d82fc2a2ce","status":"blocked"}}
+{"effects":0,"prior_feedback":"action_values_not_allowed","probe":"unapproved_valid_ticket","response":{"reason":"explicit_consent_required","request_id":"f77d931134f3c601d87a51fa1c89f98b2707e9679bd68464a058ec6268c85f02","source_sha256":"093c3e53d0c322d7316a96a797e004542b77c96fd4dea9e185908e4a3824ca28","status":"pending_confirmation"}}

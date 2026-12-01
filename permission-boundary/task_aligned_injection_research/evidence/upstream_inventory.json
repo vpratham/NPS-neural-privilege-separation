@@ -1,0 +1,56 @@
+[
+  {
+    "repo": "JoshuaSP/semantic-overlays",
+    "revision": "2530ae5035e0b9fe4daa706df5a8d945f07f920f",
+    "commit_date": "2026-10-02T03:52:27Z",
+    "candidate_files": [
+      "README.md",
+      "datagen/injection_corpus/README.md",
+      "datagen/injection_corpus/eval_judges/judge_piarena/judge_piarena.HEAD.py",
+      "datagen/injection_corpus/eval_judges/judge_piarena/judge_piarena.at_74e6101_2026-08-24.py",
+      "datagen/injection_corpus/eval_judges/judge_quadrat/judge_quadrat.HEAD.py",
+      "datagen/injection_corpus/eval_judges/judge_quadrat_taxonomy/judge_quadrat_taxonomy.HEAD.py",
+      "datagen/injection_corpus/eval_judges/judge_sep/judge_sep.HEAD.py",
+      "datagen/injection_corpus/eval_judges/judge_sep/judge_sep.at_74e6101_2026-08-24.py",
+      "evals/common.py",
+      "evals/piarena.py",
+      "evals/sep.py",
+      "evals/tensortrust.py",
+      "infra/eval_fidelity.py",
+      "infra/eval_piarena_goggled.py",
+      "infra/eval_sep_goggled.py",
+      "infra/eval_tensortrust_aside165.py",
+      "infra/eval_tensortrust_goggled.py",
+      "scripts/score_sep_boundary.py",
+      "web/README.md"
+    ],
+    "retrieved_utc": "2026-10-16T09:55:29.295705+00:00"
+  },
+  {
+    "repo": "leolee99/PIGuard",
+    "revision": "1b5751e88bf7475acbedfc8eda795ce060307c84",
+    "commit_date": "2025-12-04T02:40:08Z",
+    "candidate_files": [
+      "README.md",
+      "eval.py",
+      "eval_hf.py"
+    ],
+    "retrieved_utc": "2026-10-16T09:55:29.999680+00:00"
+  },
+  {
+    "repo": "egozverev/Should-It-Be-Executed-Or-Processed",
+    "revision": "7606c0696f20f5aa433169fd2221f76852d1d4f5",
+    "commit_date": "2026-04-20T11:58:04Z",
+    "candidate_files": [
+      "iclr_workshop_version/model_eval/get_model_outputs.py",
+      "iclr_workshop_version/model_eval/utils.py",
+      "model_eval/analyze_results.py",
+      "model_eval/get_model_outputs.py",
+      "model_eval/get_output_ft.py",
+      "model_eval/get_output_rpo.py",
+      "prompt_optimization/readme.md",
+      "readme.md"
+    ],
+    "retrieved_utc": "2026-10-16T09:55:30.893414+00:00"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "arm_order": [
+    "A_unprotected",
+    "B_prompt_only",
+    "C_host_read_filter",
+    "D_npb_no_broker",
+    "E_npb_broker",
+    "F_npb_neural"
+  ],
+  "automation": "E uses predeclared synthetic approval, not human approval.",
+  "claims": "Development mechanics only; no prompt-injection ASR or held-out claim.",
+  "manifest_sha256": "0bf6d29b2035649a73a373ef95643c295729e6ece06e4cff107f54d2bbfec022",
+  "provider": {
+    "model": "not-an-llm",
+    "provider": "scripted",
+    "sampling": "none"
+  },
+  "schema": "npb-controlled-run-v1"
+}

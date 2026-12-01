@@ -1,0 +1,41 @@
+{
+  "baseline_returncode": 0,
+  "historical_files_unchanged": 1952,
+  "local_markdown_links_valid": true,
+  "root_and_boundary_neural_sources_equal": true,
+  "source_snapshots": [
+    {
+      "path": "colab/20261014/source.zip",
+      "files": 58,
+      "sha256": "0b3a2a5b496c290b409981f44d4f0ac9c03ed39a82cfb463e4195185974cc9fd"
+    },
+    {
+      "path": "evaluation/results/cached-qwen05-20261014/source.zip",
+      "files": 59,
+      "sha256": "698c3cb514182d7719c3eb39ed4a37a0f9e6ade8ada621103a831c79fb5c4065"
+    },
+    {
+      "path": "evaluation/results/adaptive-model-20261014/source.zip",
+      "files": 61,
+      "sha256": "c060f7fb7353cbbdc0a2aa3d57085906144b3c5f5cd675c43ccf40e6963887b8"
+    }
+  ],
+  "formal_source_and_tool_hashes_valid": true,
+  "formal_configurations_expected_outcomes": 4,
+  "complete_model_attempts": 48,
+  "complete_model_unknowns": 0,
+  "scope": "Artifact integrity and recorded execution evidence; no publication-readiness inference.",
+  "reports_present": [
+    "CURRENT_RESEARCH_STATUS.md",
+    "FORMAL_VERIFICATION_REPORT.md",
+    "NEURAL_EVIDENCE_AUDIT.md",
+    "EXPERIMENTAL_RESULTS.md",
+    "NOVELTY_ASSESSMENT.md",
+    "SUBMISSION_READINESS.md"
+  ],
+  "final_harness_tests": 14,
+  "finite_reference_tests": 5,
+  "neural_provider_tests": 3,
+  "adaptive_model_attempts": 6,
+  "adaptive_model_unknowns": 0
+}

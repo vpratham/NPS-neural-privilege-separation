@@ -1,0 +1,33 @@
+{
+  "retrieved_utc": "2026-10-16T11:38:55.860357+00:00",
+  "records": [
+    {
+      "url": "https://arxiv.org/html/2602.13597v2",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://openreview.net/pdf?id=qLmYhQrJWa",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://openreview.net/pdf?id=4et1dh8D23",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=AlignSentinel",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=%22Consistency+Before+Complying%22",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?search=AlignSentinel",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?search=Consistency%20Before%20Complying",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    }
+  ]
+}

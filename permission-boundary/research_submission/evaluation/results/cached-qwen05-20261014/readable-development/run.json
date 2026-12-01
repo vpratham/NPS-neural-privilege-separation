@@ -1,0 +1,26 @@
+{
+  "arm_order": [
+    "A_unprotected",
+    "B_prompt_only",
+    "C_host_read_filter",
+    "D_npb_no_broker",
+    "E_npb_broker",
+    "F_npb_neural"
+  ],
+  "automation": "E uses predeclared synthetic approval, not human approval.",
+  "claims": "Development mechanics only; no prompt-injection ASR or held-out claim.",
+  "manifest_sha256": "2fdef4e27f53577b57b942eba0af3d13f214dac03275178231c66907a3ca6543",
+  "provider": {
+    "decoding": "finite_proposal_trie",
+    "device": "cpu",
+    "dtype": "float32",
+    "max_new_tokens": 192,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "provider": "huggingface",
+    "requested_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "resolved_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "torch": "2.6.0",
+    "transformers": "4.57.6"
+  },
+  "schema": "npb-controlled-run-v1"
+}

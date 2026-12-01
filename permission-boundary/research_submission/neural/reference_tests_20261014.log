@@ -1,0 +1,10 @@
+test_cached_and_full_forms_are_identical (test_reference_model.ReferenceModelTests.test_cached_and_full_forms_are_identical) ... ok
+test_denied_values_have_no_path_to_public_outputs_at_each_layer_count (test_reference_model.ReferenceModelTests.test_denied_values_have_no_path_to_public_outputs_at_each_layer_count) ... ok
+test_every_denied_query_is_self_only_and_public_rows_are_causal (test_reference_model.ReferenceModelTests.test_every_denied_query_is_self_only_and_public_rows_are_causal) ... ok
+test_logical_positions_prevent_denied_slot_shift_but_physical_positions_do_not (test_reference_model.ReferenceModelTests.test_logical_positions_prevent_denied_slot_shift_but_physical_positions_do_not) ... ok
+test_sealed_policy_prefix_is_append_only (test_reference_model.ReferenceModelTests.test_sealed_policy_prefix_is_append_only) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

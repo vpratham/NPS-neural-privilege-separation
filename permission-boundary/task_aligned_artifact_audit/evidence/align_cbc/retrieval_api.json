@@ -1,0 +1,13 @@
+{
+  "retrieved_utc": "2026-10-16T11:54:02.273588+00:00",
+  "records": [
+    {
+      "url": "https://anonymous.4open.science/script/core.3b07189932.min.js",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://anonymous.4open.science/api/repo/CBC-PromptInjection-Defense-CE3F/files/",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

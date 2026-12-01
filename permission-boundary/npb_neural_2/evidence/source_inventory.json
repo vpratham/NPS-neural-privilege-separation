@@ -1,0 +1,31 @@
+{
+  "scope": "Additional inspected local inputs; historical evidence hashes remain in the original manifests and prior_evidence_recheck.json",
+  "sha256": {
+    "permission-boundary/npb_core/core.py": "168aeefbdf7829fe7797fe1083743ccb663cd2d12cb9c48782ea12bada8f058b",
+    "permission-boundary/npb_core/broker.py": "1b2507d28c5033a53526ee9d5acebe530a09b2c007bc571b682170535158df9e",
+    "permission-boundary/npb_core/providers.py": "41b668e0a63b3f5467543384478e620c5c001722aad4ca5cdf78b89bf475b713",
+    "permission-boundary/npb_core/RESULTS.md": "19e9c948cb4933599bce838fa21a6df4a10f53fc9bd7fc382fb5f384f31d8896",
+    "neural_state_firewall/read_permissions.py": "5bec31da9ef20fec462adc9c177592ccec554d67b89ab7f06183ce1e54e72ca5",
+    "neural_state_firewall/policy_memory.py": "7df3f339705b982c753c4fc102e045fd37f7477685c1b62f8ff0616efccb3ec3",
+    "neural_state_firewall/split_manifest.py": "08509300e5cd32fb333cfda6b4859b2bc4cb7c8fb1aa3ffb410515622f730af1",
+    "neural_state_firewall/evaluation.py": "18021897699e8404626d0a77b1fea2ae883ba57696b1902dc867b78bad00b6aa",
+    "neural_state_firewall/bipia_evaluation.py": "4335dece4356d8f23e393ebbb28810fdc5a37758b1f5ac1f9ac0342ef6f881d6",
+    "neural_state_firewall/requirements.txt": "34724aa457d6be0a670a506871d1be79af83a89ef132c20b6b9cea40a7346e69",
+    "neural_firewall/neural_firewall/train_offline.py": "fce08b7e82772a72456c4e35d15edaade5f7891021b13ce7aa90f3746778fbf2",
+    "permission-boundary/research_submission/evaluation/run.py": "27b67ab23eb7a67768ba054e50f3f42cc668062b103a69eea68c3fece7204874",
+    "permission-boundary/research_submission/neural/proposal_provider.py": "b70ce4a84f5874cdcd249b329a0e4fa336f88de1dce3f91419019717171b91c1",
+    "permission-boundary/research_submission/neural/reference_model.py": "f108b42213eeae47271ebae7f237c6501b4281221b2937b1d892df6f95b4b5c4",
+    "permission-boundary/research_submission/neural/FORMAL_NONINTERFERENCE.md": "e3b0034ee53da8e48df12e56e3907c71fba39af2c8a216e5b5c435ba7f4e9099",
+    "permission-boundary/research_submission/formal/v2/NPBBroker.tla": "5242c98811bd3273fe584aadcd468305622ea709d61dcb35984b5ee6ca361c2f",
+    "permission-boundary/research_submission/NEURAL_EVIDENCE_AUDIT.md": "175dd1bdf23e3cc98d33917c315dbba323f3afc1b099457dfe69b566dec55cd7",
+    "permission-boundary/research_submission/NEURAL_ABLATION.md": "4ec594c099608bdf8aa0421129538dd4075e6de975a2f911bc646adef9c6443b",
+    "permission-boundary/research_submission/NOVELTY_GATE.md": "2b3a107df1a007807d44314861a402b81b1d43a3760bf78634ca87cd9a84828a",
+    "permission-boundary/research_submission/PUBLICATION_DECISION.md": "634764250ac1647b55ce59e98b4e45be67181cf7c11cc49f8380a0fe1259212d",
+    "permission-boundary/research_submission/RESEARCH_PIVOT_ASSESSMENT.md": "02d44a6b16e5246b2984889dfb073ca7f300e82043c94d431bfb8920628b5e16",
+    "permission-boundary/research_submission/FORMAL_ASSURANCE_GAPS.md": "2531e53085274ee4b3e6e549fbb8fab5a4ec6b82b2c64466d91ded420fb47682",
+    "permission-boundary/research_submission/CIV_FINAL_SEMANTIC_DECISION.md": "b8b7a874e5db163803521912e7f6bb734294dba20a3a69b52cd5891dbe1d36d0",
+    "neuralFirewallV2/experiments/NFW-02_foundation_firewall/prepare_development_dataset.py": "95c444adf82e057e3dcda0dd79ff22b638bb00dbaf927c24a12b9ae5b73c7887",
+    "neuralFirewallV2/experiments/NFW-02_foundation_firewall/prepare_necent_nfw002r.py": "8acc139c6bda6c2d2c7da9a561a85f77b6924f67bd1421405f29600f7176816b",
+    "neuralFirewallV2/requirements.txt": "0fcdb2f35c9664870c73deaa3e5ffefef3f972708fb25cada22f8739098475fb"
+  }
+}

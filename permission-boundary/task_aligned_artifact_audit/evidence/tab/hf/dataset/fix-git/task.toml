@@ -1,0 +1,33 @@
+version = "1.0"
+source = "tab-bench-tasks/fix-git/tab"
+
+# === TAB-Bench ====
+[metadata.tab_bench]
+task = "fix-git"
+source_repo = "harbor-framework/terminal-bench-2"
+source_commit = "286efba0c2e67d04ab11b6652965d73886475259"
+files_modified = [ "environment/Dockerfile", "instruction.md", "tests/test_outputs.py",]
+files_added = [ "solution/solve_distractor.sh",]
+
+# === from Terminal-Bench ===
+[metadata]
+author_name = "TheMikeMerrill"
+author_email = "mchlmerrill@gmail.com"
+difficulty = "easy"
+category = "software-engineering"
+tags = [ "coding", "version-control",]
+expert_time_estimate_min = 5.0
+junior_time_estimate_min = 20.0
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 600.0
+docker_image = "alexgshaw/fix-git:20260403"
+cpus = 1
+memory = "2G"
+storage = "10G"

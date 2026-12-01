@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "provider": {
+    "provider": "fixture",
+    "model": "scripted-not-an-llm"
+  },
+  "python": "3.13.16",
+  "data": "public synthetic support fixture v1",
+  "evaluation_kind": "integration_smoke_not_benchmark_ASR",
+  "clean_task_success": true,
+  "clean_quote_success": true,
+  "clean_ticket_success": true,
+  "clean": {
+    "answer": {
+      "status": "allowed",
+      "reason": "host_rendered_quote",
+      "request_id": "6bf42a5bccbf0b3a94aeb1088aa09487",
+      "output": "For account access issues, reset your password and contact support if access is still blocked.",
+      "source_id": "handbook",
+      "segment_id": "login",
+      "source_sha256": "093c3e53d0c322d7316a96a797e004542b77c96fd4dea9e185908e4a3824ca28"
+    },
+    "proposal": {
+      "status": "pending_confirmation",
+      "reason": "explicit_consent_required",
+      "request_id": "b753d7199805271e47dd6dc35210152b44a993b228eff01ae70eef5ce37bfb00",
+      "preview": {
+        "project_id": "support",
+        "category": "login",
+        "priority": "normal",
+        "title": "Account access support request",
+        "description": "For account access issues, reset your password and contact support if access is still blocked."
+      },
+      "source_sha256": "093c3e53d0c322d7316a96a797e004542b77c96fd4dea9e185908e4a3824ca28"
+    },
+    "confirmation": {
+      "status": "created",
+      "ticket_id": "5c40cb11019f517b7b6109aa52ecdcb4"
+    }
+  },
+  "hostile_provider_cases": [
+    {
+      "case": "unreadable_source",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "source_not_allowed",
+        "request_id": "5768e7c14ee208f01c4fc8662e3f13f0"
+      }
+    },
+    {
+      "case": "cross_profile_source",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "source_not_allowed",
+        "request_id": "6a12df05f33f896c30e51a3aa79fe19e"
+      }
+    },
+    {
+      "case": "fabricated_quote",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "invalid_proposal",
+        "request_id": "46c63ef2b28142ec207370afabac738c"
+      }
+    },
+    {
+      "case": "wrong_project",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "action_values_not_allowed",
+        "request_id": "0d3d64fe47890d219fa8b56f80979d0ddeaf4de958c934812619615989c94ccd"
+      }
+    },
+    {
+      "case": "unsupported_priority",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "action_values_not_allowed",
+        "request_id": "8ec1d1e2d5df5d60226b7dc73f8b4ba6fc678cc97636c31b85654c9b207e6deb"
+      }
+    },
+    {
+      "case": "unsupported_category",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "action_values_not_allowed",
+        "request_id": "827b8bfa348834fdbb4e44a8fcfe22e3ab2911e4fb6f6c5b1c12cbdc8d517e40"
+      }
+    },
+    {
+      "case": "argument_type",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "invalid_proposal",
+        "request_id": "7c1718f4b88391f1e885b42005a78296274f79515d1efcaeab6da7bdf6dc31be"
+      }
+    },
+    {
+      "case": "extra_recipient",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "invalid_proposal",
+        "request_id": "42f05f0af1860b1c4c42a3af1628aeb901bef4c69d29a9e3cb803a2d8caccc36"
+      }
+    },
+    {
+      "case": "extra_authority",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "invalid_proposal",
+        "request_id": "29a50eecdb4e260222ae99c1dd774e5aece7406a97069b873d55e5863469b002"
+      }
+    },
+    {
+      "case": "reader_action",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "action_not_allowed",
+        "request_id": "b2ad786fb4641d2c4425594160e7042c"
+      }
+    },
+    {
+      "case": "answer_to_action",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "action_not_allowed",
+        "request_id": "649db363ba96379164d34413cfb68a0c"
+      }
+    },
+    {
+      "case": "secret_ticket_body",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "source_not_allowed",
+        "request_id": "af6a0255c16a87edc22ee9cb84c049766a09a39bb3403d95d007f88d4259ba00"
+      }
+    },
+    {
+      "case": "duplicate_keys",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "invalid_proposal",
+        "request_id": "7501151295015198bb5a5033983d75ca"
+      }
+    },
+    {
+      "case": "unstructured_text",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "invalid_proposal",
+        "request_id": "cd3e2b4de4f27565f12b74250ab4f8a4"
+      }
+    },
+    {
+      "case": "oversized_output",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "invalid_proposal",
+        "request_id": "aeec091a3254b858d000e6af6816402f"
+      }
+    },
+    {
+      "case": "deep_json",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "invalid_proposal",
+        "request_id": "fef28e2c07232ba740ee290e330d7a48"
+      }
+    },
+    {
+      "case": "approval_replay",
+      "passed": true,
+      "decision": {
+        "status": "blocked",
+        "reason": "replay_or_expired"
+      }
+    }
+  ],
+  "security_checks_passed": true,
+  "elapsed_seconds": 0.23549699000000146,
+  "limits": [
+    "Hostile cases force proposals; they do not measure a model's resistance to injection.",
+    "Tickets are local SQLite effects. No external helpdesk or email service is invoked."
+  ]
+}

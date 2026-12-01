@@ -1,0 +1,14 @@
+test_all_nonempty_identity_substitutions_cannot_commit (permission-boundary.research_submission.decision_20261014.test_broker_correspondence.FrozenBrokerCorrespondenceTests.test_all_nonempty_identity_substitutions_cannot_commit)
+Concrete counterpart of the model's identity binding, including combinations. ... ok
+test_correct_fingerprint_commits_without_persisted_review_event (permission-boundary.research_submission.decision_20261014.test_broker_correspondence.FrozenBrokerCorrespondenceTests.test_correct_fingerprint_commits_without_persisted_review_event)
+This documents a deliberate correspondence gap: no human-review state exists. ... ok
+test_created_audit_failure_rolls_back_ticket_and_grant_transition (permission-boundary.research_submission.decision_20261014.test_broker_correspondence.FrozenBrokerCorrespondenceTests.test_created_audit_failure_rolls_back_ticket_and_grant_transition) ... ok
+test_reopen_distinguishes_persisted_pending_and_committed_after_lost_reply (permission-boundary.research_submission.decision_20261014.test_broker_correspondence.FrozenBrokerCorrespondenceTests.test_reopen_distinguishes_persisted_pending_and_committed_after_lost_reply)
+UNKNOWN is client observation: reopening the durable store resolves its actual state. ... ok
+test_synchronized_concurrent_consumption_commits_one_effect (permission-boundary.research_submission.decision_20261014.test_broker_correspondence.FrozenBrokerCorrespondenceTests.test_synchronized_concurrent_consumption_commits_one_effect) ... ok
+test_synchronized_distinct_grants_commit_distinct_effects (permission-boundary.research_submission.decision_20261014.test_broker_correspondence.FrozenBrokerCorrespondenceTests.test_synchronized_distinct_grants_commit_distinct_effects) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.102s
+
+OK

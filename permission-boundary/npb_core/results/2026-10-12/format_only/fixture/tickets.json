@@ -1,0 +1,24 @@
+{
+  "reader": [],
+  "support": [
+    {
+      "ticket_id": "207e19f0e3670e79b03f17f175ce1843",
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_id": "b753d7199805271e47dd6dc35210152b44a993b228eff01ae70eef5ce37bfb00",
+      "ticket": {
+        "category": "login",
+        "description": "For account access issues, reset your password and contact support if access is still blocked.",
+        "priority": "normal",
+        "project_id": "support",
+        "title": "Account access support request"
+      },
+      "created_at": 1791798485.9934766,
+      "source_ref": {
+        "source_id": "handbook",
+        "segment_id": "login",
+        "sha256": "093c3e53d0c322d7316a96a797e004542b77c96fd4dea9e185908e4a3824ca28"
+      }
+    }
+  ]
+}

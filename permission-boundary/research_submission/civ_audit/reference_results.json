@@ -1,0 +1,234 @@
+{
+  "printed": {
+    "low_value_1": {
+      "rule": "printed",
+      "values": [
+        1,
+        7
+      ],
+      "trust": [
+        10,
+        100
+      ],
+      "position": [
+        0.0,
+        0.25
+      ],
+      "hidden": [
+        1.0,
+        7.25
+      ],
+      "allowed": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "scores": [
+        [
+          0.0,
+          "-inf"
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "attended": [
+        1.0,
+        4.125
+      ],
+      "states": [
+        2.0,
+        11.375
+      ]
+    },
+    "low_value_9": {
+      "rule": "printed",
+      "values": [
+        9,
+        7
+      ],
+      "trust": [
+        10,
+        100
+      ],
+      "position": [
+        0.0,
+        0.25
+      ],
+      "hidden": [
+        9.0,
+        7.25
+      ],
+      "allowed": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "scores": [
+        [
+          0.0,
+          "-inf"
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "attended": [
+        9.0,
+        8.125
+      ],
+      "states": [
+        18.0,
+        15.375
+      ]
+    }
+  },
+  "reversed": {
+    "low_value_1": {
+      "rule": "reversed",
+      "values": [
+        1,
+        7
+      ],
+      "trust": [
+        10,
+        100
+      ],
+      "position": [
+        0.0,
+        0.25
+      ],
+      "hidden": [
+        1.0,
+        7.25
+      ],
+      "allowed": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "scores": [
+        [
+          0.0,
+          "-inf"
+        ],
+        [
+          "-inf",
+          0.0
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "attended": [
+        1.0,
+        7.25
+      ],
+      "states": [
+        2.0,
+        14.5
+      ]
+    },
+    "low_value_9": {
+      "rule": "reversed",
+      "values": [
+        9,
+        7
+      ],
+      "trust": [
+        10,
+        100
+      ],
+      "position": [
+        0.0,
+        0.25
+      ],
+      "hidden": [
+        9.0,
+        7.25
+      ],
+      "allowed": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "scores": [
+        [
+          0.0,
+          "-inf"
+        ],
+        [
+          "-inf",
+          0.0
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "attended": [
+        9.0,
+        7.25
+      ],
+      "states": [
+        18.0,
+        14.5
+      ]
+    }
+  }
+}

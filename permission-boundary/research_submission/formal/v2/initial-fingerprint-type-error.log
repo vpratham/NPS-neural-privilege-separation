@@ -1,0 +1,94 @@
+TLC2 Version 2026.10.13.011403 (rev: 210df3a)
+Running breadth-first search Model-Checking with fp 8 and seed -4775411835431487566 with 1 worker on 8 cores with 1820MB heap and 64MB offheap memory [pid: 59691] (Mac OS X 26.6.2 aarch64, Eclipse Adoptium 17.0.20.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/v2/NPBBroker.tla
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-16151063100080063830/Naturals.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-16151063100080063830/FiniteSets.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-16151063100080063830/TLC.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-16151063100080063830/_TLCTrace.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-16151063100080063830/Sequences.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-16151063100080063830/TLCExt.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-16151063100080063830/Integers.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module NPBBroker
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module NPBBroker
+Starting... (2026-10-14 01:19:44)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-14 01:19:44.
+Error: TLC threw an unexpected exception.
+This was probably caused by an error in the spec or model.
+See the User Output or TLC Console for clues to what happened.
+The exception was a java.lang.RuntimeException
+: Attempted to compare string "invalid" with non-string:
+<<Alice, I1, P1, R1, CreateTicket, T1, 1>>
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ reviewedToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gAction = (K1 :> NoAction)
+/\ requestUsed = {}
+/\ gExpiry = (K1 :> 0)
+/\ reviewedFP = [c1 |-> "", c2 |-> "", c3 |-> ""]
+/\ gProfile = (K1 :> NoProfile)
+/\ commitAt = (K1 :> NoTime)
+/\ gInstance = (K1 :> NoInstance)
+/\ now = 0
+/\ reply = [c1 |-> "NONE", c2 |-> "NONE", c3 |-> "NONE"]
+/\ gRequest = (K1 :> NoRequest)
+/\ effectCount = (K1 :> 0)
+/\ attemptFP = [c1 |-> "", c2 |-> "", c3 |-> ""]
+/\ attemptToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gPrincipal = (K1 :> NoPrincipal)
+/\ gTicket = (K1 :> NoTicket)
+/\ gState = (K1 :> "UNUSED")
+/\ ticketForRequest = (R1 :> NoTicket)
+/\ committedBy = (K1 :> NoPrincipal)
+
+State 2: <Prepare line 76, col 9 to line 89, col 56 of module NPBBroker>
+/\ reviewedToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gAction = (K1 :> CreateTicket)
+/\ requestUsed = {R1}
+/\ gExpiry = (K1 :> 1)
+/\ reviewedFP = [c1 |-> "", c2 |-> "", c3 |-> ""]
+/\ gProfile = (K1 :> P1)
+/\ commitAt = (K1 :> NoTime)
+/\ gInstance = (K1 :> I1)
+/\ now = 0
+/\ reply = [c1 |-> "NONE", c2 |-> "NONE", c3 |-> "NONE"]
+/\ gRequest = (K1 :> R1)
+/\ effectCount = (K1 :> 0)
+/\ attemptFP = [c1 |-> "", c2 |-> "", c3 |-> ""]
+/\ attemptToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gPrincipal = (K1 :> Alice)
+/\ gTicket = (K1 :> T1)
+/\ gState = (K1 :> "PENDING")
+/\ ticketForRequest = (R1 :> NoTicket)
+/\ committedBy = (K1 :> NoPrincipal)
+
+Error: TLC was unable to fingerprint.
+
+Fingerprint Stack Trace:
+0. Line 161, column 5 to line 166, column 54 in NPBBroker
+1. Line 161, column 8 to line 161, column 60 in NPBBroker
+2. Line 161, column 8 to line 161, column 36 in NPBBroker
+3. Line 161, column 8 to line 161, column 20 in NPBBroker
+4. Line 161, column 25 to line 161, column 36 in NPBBroker
+5. Line 161, column 41 to line 161, column 60 in NPBBroker
+6. Line 162, column 8 to line 162, column 53 in NPBBroker
+7. Line 163, column 8 to line 163, column 87 in NPBBroker
+8. Line 163, column 18 to line 163, column 44 in NPBBroker
+
+
+Reason:
+Attempted to compare string "invalid" with non-string:
+<<Alice, I1, P1, R1, CreateTicket, T1, 1>>
+8 states generated, 8 distinct states found, 6 states left on queue.
+The depth of the complete state graph search is 3.
+Finished in 00s at (2026-10-14 01:19:44)
+Trace exploration spec path: ./NPBBroker_TTrace_1791920984.tla

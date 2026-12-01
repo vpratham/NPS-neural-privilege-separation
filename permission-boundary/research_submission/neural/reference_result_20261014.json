@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "cached_equals_full": true,
+    "physical_position_shift_counterexample": true,
+    "public_outputs_invariant_to_denied_values": true,
+    "sealed_prefix_detects_mutation": true
+  },
+  "command": "python3 -m unittest -v test_reference_model && python3 run_reference.py",
+  "kind": "npb-neural-finite-reference-v1",
+  "physical_position_counterexample": {
+    "baseline_final_public_vector": [
+      0.6791751116121351,
+      -1.4138500653625972,
+      0.7346749537504624
+    ],
+    "inserted_denied_slot_final_public_vector": [
+      0.31226706051308756,
+      -1.3506485340354004,
+      1.038381473522313
+    ],
+    "maximum_absolute_difference": 0.3669080510990475
+  },
+  "python": "3.14.6",
+  "scope": "finite reference-model differential checks; not a proof about PyTorch, Transformers, or trained models",
+  "seed": "none: deterministic pure-Python arithmetic",
+  "source_sha256": {
+    "reference_model.py": "f108b42213eeae47271ebae7f237c6501b4281221b2937b1d892df6f95b4b5c4",
+    "run_reference.py": "05012912cf3d4e73526797ae9f11047a11bb4f75f3809d0be4d068b6675e07c8",
+    "test_reference_model.py": "bf41db1e5985650ef57d0674d46cd29f5b8270454e8cc5f07ce911e4e80f13ce"
+  }
+}

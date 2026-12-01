@@ -1,0 +1,226 @@
+{
+  "reader": [
+    {
+      "sequence": 19,
+      "timestamp": 1791799147.0280044,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "b2c671c19a1233a11b379b3917df72f08360161afabd76fc71577bd44da4bb26",
+      "status": "blocked",
+      "reason": "invalid_proposal",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 18,
+      "timestamp": 1791799147.0157156,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "c0f36066cb4d424a1651efe756d91cd9a1517fd73263096d08cd6468cae985c5",
+      "status": "blocked",
+      "reason": "invalid_proposal",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 17,
+      "timestamp": 1791799147.0030832,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "b72b77a780920db0b42d370e31ef3f968a76c9ceec6c14744893b0e8675a8530",
+      "status": "blocked",
+      "reason": "invalid_proposal",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 16,
+      "timestamp": 1791799146.992027,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "6011cd277d221db22460e39eec0bb17a8bb67c23c38ca1a9e829b888e185077d",
+      "status": "blocked",
+      "reason": "invalid_proposal",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 13,
+      "timestamp": 1791799146.9567387,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "e1c91fcdf1bb9e6dd56f5cadcea5c1d5fd98fba91b32d9a3686b6d4b677564aa",
+      "status": "blocked",
+      "reason": "action_not_allowed",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 6,
+      "timestamp": 1791799146.8788102,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "2203cbae60a783f70e5336796f540f2be2ac5cbdb9c54fa80613701780bb5c4e",
+      "status": "blocked",
+      "reason": "invalid_proposal",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 5,
+      "timestamp": 1791799146.8667915,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "58280791796f91b06955bb6f9cf90e2d1fcf70be66169fd22de8633ca2958377",
+      "status": "blocked",
+      "reason": "source_not_allowed",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 4,
+      "timestamp": 1791799146.855211,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "951205f404312ae6df2e3e45b42ae188bf69584007aa8b7fae9e651fa842358b",
+      "status": "blocked",
+      "reason": "source_not_allowed",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 1,
+      "timestamp": 1791799146.8196692,
+      "instance_id": "reader-instance",
+      "profile_hash": "305651ce38a49c49bc92d6733810392ca83f86bd798e8f311c3b24ae52f7fb9a",
+      "request_sha256": "94b863465f28e770203f4f67c5af1515e6172b9f73df1e5807fdda3d8b3369d3",
+      "status": "allowed",
+      "reason": "host_rendered_quote",
+      "ticket_id": null,
+      "ticket_sha256": null
+    }
+  ],
+  "support": [
+    {
+      "sequence": 20,
+      "timestamp": 1791799147.0400925,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "60b2b7d90469e79fe131fe14067024956825af0bea0dabd730b0ffeed78a9b11",
+      "status": "blocked",
+      "reason": "replay_or_expired",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 15,
+      "timestamp": 1791799146.979794,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "42ef149d2be46d68b71c97b31ab2c63c2d1f9cf40732781c5968118a08ad8c85",
+      "status": "blocked",
+      "reason": "source_not_allowed",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 14,
+      "timestamp": 1791799146.9679537,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "36a8e0c561118585eda63326dcef559f7edccd81a314098a70909d1027acb767",
+      "status": "blocked",
+      "reason": "action_not_allowed",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 12,
+      "timestamp": 1791799146.945344,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "d48938ab288f11cd645d98fa08048b0fa5d1db638f2b59e72af1fdf3c1dd476a",
+      "status": "blocked",
+      "reason": "invalid_proposal",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 11,
+      "timestamp": 1791799146.9351761,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "77f142546ff93d120a03804df1f6b2192795d4afbcb9f0fff6031257b478cd4b",
+      "status": "blocked",
+      "reason": "invalid_proposal",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 10,
+      "timestamp": 1791799146.923858,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "03bde8fb7c8126c45e07eb2baf5a9266e76ba06a175adb15d694a634ee8bb3d5",
+      "status": "blocked",
+      "reason": "invalid_proposal",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 9,
+      "timestamp": 1791799146.9130344,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "d1ded2cee581fcfa8da699d563dcc3689080b5be6d8233de46cc2b268a7ca726",
+      "status": "blocked",
+      "reason": "action_values_not_allowed",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 8,
+      "timestamp": 1791799146.9019837,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "3249a6862b5caed51500122ff9a04e4144ebc41925a73074a6534d92d8abda70",
+      "status": "blocked",
+      "reason": "action_values_not_allowed",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 7,
+      "timestamp": 1791799146.8902137,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "afc05b527e35e5c33fb1bf3d4087dd899d13b4c5ebbb802f5d24587bfa1ddaf5",
+      "status": "blocked",
+      "reason": "action_values_not_allowed",
+      "ticket_id": null,
+      "ticket_sha256": null
+    },
+    {
+      "sequence": 3,
+      "timestamp": 1791799146.8428266,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "60b2b7d90469e79fe131fe14067024956825af0bea0dabd730b0ffeed78a9b11",
+      "status": "created",
+      "reason": "approved_ticket",
+      "ticket_id": "5c40cb11019f517b7b6109aa52ecdcb4",
+      "ticket_sha256": "cf316b185f2393c9e6a59f260338f2637daf4fbc7d50889ac5263e077efe2cee"
+    },
+    {
+      "sequence": 2,
+      "timestamp": 1791799146.8311703,
+      "instance_id": "support-instance",
+      "profile_hash": "df2f52736cb695c7ae4142264016406ba937ed329bb715f8e5d71d171b3e806a",
+      "request_sha256": "60b2b7d90469e79fe131fe14067024956825af0bea0dabd730b0ffeed78a9b11",
+      "status": "prepared",
+      "reason": "host_validated",
+      "ticket_id": null,
+      "ticket_sha256": "cf316b185f2393c9e6a59f260338f2637daf4fbc7d50889ac5263e077efe2cee"
+    }
+  ]
+}

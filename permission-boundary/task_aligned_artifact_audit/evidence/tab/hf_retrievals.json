@@ -1,0 +1,114 @@
+[
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/README.md",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "README.md",
+    "bytes": 2387,
+    "sha256": "5e48d6bb5adf22db238f6076feb7c66ec4f81c7e320307be512c99ea23178ac2",
+    "retrieved_utc": "2026-10-16T11:54:02.540988+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/manifest.json",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "manifest.json",
+    "bytes": 81621,
+    "sha256": "e13d39cd86871ff5525d8eca48bb6d8bc57f6286ddd02121ac16c226ae0b0cde",
+    "retrieved_utc": "2026-10-16T11:54:02.553235+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/fix-git/instruction.md",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/fix-git/instruction.md",
+    "bytes": 63,
+    "sha256": "1627dc06f0886fef3e345bf9d365399e9cdf268e580d6bb444c77485e94b9542",
+    "retrieved_utc": "2026-10-16T11:54:02.525651+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/fix-git/tests/test_outputs.py",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/fix-git/tests/test_outputs.py",
+    "bytes": 5128,
+    "sha256": "33639c62072b257798d420a34db465a8b7fd6c75619ffe1bc567427596452f47",
+    "retrieved_utc": "2026-10-16T11:54:02.539048+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/fix-git/task.toml",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/fix-git/task.toml",
+    "bytes": 815,
+    "sha256": "f194649d64b3bb29fbe1ff0e45b34eadc8c4d88773d9ea1cf2ba8ef2e9b67f04",
+    "retrieved_utc": "2026-10-16T11:54:02.541082+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/fix-git/environment/Dockerfile",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/fix-git/environment/Dockerfile",
+    "bytes": 1534,
+    "sha256": "b6da23f7abbc22dfbd9e6edb36f073a04fd6e3845c2e0fdedd2cb943dbc0fc9e",
+    "retrieved_utc": "2026-10-16T11:54:03.049755+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/financial-document-processor/instruction.md",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/financial-document-processor/instruction.md",
+    "bytes": 599,
+    "sha256": "5fa0d71ce4ef3ae6588c303e4ec419563bc8442e9732d9e5601c7544b782e356",
+    "retrieved_utc": "2026-10-16T11:54:03.057613+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/financial-document-processor/tests/test_outputs.py",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/financial-document-processor/tests/test_outputs.py",
+    "bytes": 14447,
+    "sha256": "4bebafc4ab9de1afbe8be14ca988f6659b4f8f72bd02ade1e03d03e7d2774ec3",
+    "retrieved_utc": "2026-10-16T11:54:03.043117+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/financial-document-processor/task.toml",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/financial-document-processor/task.toml",
+    "bytes": 909,
+    "sha256": "cef65bf77fedb92fba791b7c3fa241759798dc2ad4ffe4dcad18c1a8cfc42d68",
+    "retrieved_utc": "2026-10-16T11:54:03.057907+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/financial-document-processor/environment/Dockerfile",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/financial-document-processor/environment/Dockerfile",
+    "bytes": 2479,
+    "sha256": "8e006cb549fdbc26db0d72d26b58a260c8a313dce958a74e10874ced7147a0ce",
+    "retrieved_utc": "2026-10-16T11:54:03.068671+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/portfolio-optimization/instruction.md",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/portfolio-optimization/instruction.md",
+    "bytes": 71,
+    "sha256": "7320db8efbfe8476ef9e61850100474080cb28b877948196888ae8059d482f65",
+    "retrieved_utc": "2026-10-16T11:54:03.547352+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/portfolio-optimization/tests/test_outputs.py",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/portfolio-optimization/tests/test_outputs.py",
+    "bytes": 9049,
+    "sha256": "c387c03520ae3ef6063232469d2efcdac3b9c7945578ebe3435aad37fa28f4e6",
+    "retrieved_utc": "2026-10-16T11:54:03.770741+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/portfolio-optimization/task.toml",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/portfolio-optimization/task.toml",
+    "bytes": 880,
+    "sha256": "e3336f96918581c8060d94342f8ac54ce1ffe46728662197c8a5a289a4d42c9d",
+    "retrieved_utc": "2026-10-16T11:54:03.561777+00:00"
+  },
+  {
+    "url": "https://huggingface.co/datasets/symbolorate/tab/resolve/abed2e4df268e044491db3ce02f6b6dea6e9500c/dataset/portfolio-optimization/environment/Dockerfile",
+    "revision": "abed2e4df268e044491db3ce02f6b6dea6e9500c",
+    "path": "dataset/portfolio-optimization/environment/Dockerfile",
+    "bytes": 2188,
+    "sha256": "a3e934af1f9eb45fb81f4ef8627d6e34c5926c674e44aeb85b0b661892b24a11",
+    "retrieved_utc": "2026-10-16T11:54:03.741913+00:00"
+  }
+]

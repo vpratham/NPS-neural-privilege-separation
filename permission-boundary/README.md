@@ -4,6 +4,12 @@ Workstream for host-controlled model permissions. It enforces document read perm
 
 The staged research, data, hardware, measurement, and proof plan is [`NPB_PLAN.md`](NPB_PLAN.md).
 
+The runnable support-assistant application is [`npb_core/`](npb_core/README.md):
+per-instance profiles, host-rendered source references, an authenticated API, and
+brokered local ticket creation after confirmation. Its primary execution path is
+Colab CLI; it also runs locally without a GPU. Start with that guide for the
+end-to-end demo. Neural masking experiments remain in `neural_state_firewall/`.
+
 ## Run
 
 Install the pinned optional runtime dependencies and follow [`neural_state_firewall/DOCUMENT_QA.md`](neural_state_firewall/DOCUMENT_QA.md) for the authenticated local document-Q&A pilot. The core claim, supported model/runtime versions, limitations, and reproducible permission tests are in [`READ_PERMISSIONS.md`](neural_state_firewall/READ_PERMISSIONS.md).
@@ -14,4 +20,6 @@ Run the package tests with:
 python -m unittest discover -s neural_state_firewall/tests -v
 ```
 
-This repository deliberately has no prompt-injection classifier or neural anomaly monitor. Tool execution remains outside this repository; generated text is untrusted, and privileged effects require a separate host-authorized mediator.
+This workstream has no prompt-injection classifier or neural anomaly monitor.
+Generated text is untrusted. The new support demo mediates ticket effects through
+its host-authorized broker; the older Q&A pilot remains a separate experiment.

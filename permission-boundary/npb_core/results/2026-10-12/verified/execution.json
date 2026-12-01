@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "1ad7ca5123a3ae0a9367502c1e8ac4d4a04fa4c2fbd85b28b663379a8a23b64c",
+  "return_codes": {
+    "tests": 0,
+    "fixture": 0,
+    "dependencies": 0,
+    "model": 0
+  },
+  "model_requested": "Qwen/Qwen2.5-1.5B-Instruct"
+}

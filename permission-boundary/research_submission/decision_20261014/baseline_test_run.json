@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "permission-boundary/run_support_demo.py",
+    "check"
+  ],
+  "source_zip_sha256": "0e004216fa992fba33301a139edfe8b55d833c7228ab8474a182dcb87b0ee486",
+  "extracted_archive": true,
+  "exit_code": 1,
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "sqlite": "3.53.4",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+}

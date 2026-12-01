@@ -1,0 +1,84 @@
+{
+  "timestamp_utc": "2026-10-16T10:37:20.413631+00:00",
+  "revision": "95c4040bb2a37630ef5de111d2c9aca40c602a7d",
+  "documents": [
+    {
+      "path": "README.md",
+      "words": 389,
+      "bytes": 3439,
+      "sha256": "3c772e8f47e223d05e75ca4030baeb8e72efbdf8f786b0ede29fba22d313ad08",
+      "evidence_labels_present": true
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "words": 1114,
+      "bytes": 9304,
+      "sha256": "f2d0fcd4e3bdc40e0fe6045752639ba82ac9f4e98212c7684af4c16e3b368016",
+      "evidence_labels_present": true
+    },
+    {
+      "path": "research_submission/TASK_ALIGNED_BENCHMARK_SPEC.md",
+      "words": 1792,
+      "bytes": 12705,
+      "sha256": "282c9683fd6403a8554d6b51dc6c7695afa97316a915e63096265aa428780c1b",
+      "evidence_labels_present": true
+    },
+    {
+      "path": "research_submission/TASK_ALIGNED_EVALUATION_GAPS.md",
+      "words": 1111,
+      "bytes": 8005,
+      "sha256": "24b6655a4bff9e7987bf337082ddc310d5d9e0ffd3306b0151cf5ca15112427d",
+      "evidence_labels_present": true
+    },
+    {
+      "path": "research_submission/TASK_ALIGNED_FEASIBILITY.md",
+      "words": 1188,
+      "bytes": 8744,
+      "sha256": "9f1bd2f4ad1969806b5b0957ac46689ec03454aa604c3a88a77fa9f1bf1b910b",
+      "evidence_labels_present": true
+    },
+    {
+      "path": "research_submission/TASK_ALIGNED_PRIOR_WORK_AUDIT.md",
+      "words": 1904,
+      "bytes": 16150,
+      "sha256": "173428ed25a5ce0fa84068c1e22694d7f0cf5ceb62061d5085631efd3a9a66bf",
+      "evidence_labels_present": true
+    },
+    {
+      "path": "research_submission/TASK_ALIGNED_RESEARCH_DECISION.md",
+      "words": 969,
+      "bytes": 7466,
+      "sha256": "0ab1cb38dd14bfdacaf29eb7110a9f6de19b93b52365ec78bcee29da5741b608",
+      "evidence_labels_present": true
+    },
+    {
+      "path": "research_submission/TASK_ALIGNED_THREAT_MODEL.md",
+      "words": 1079,
+      "bytes": 7649,
+      "sha256": "7eca627e43e661859009f8f4bf77d799e22188f94bd9d6a85271c174ef8c16f5",
+      "evidence_labels_present": true
+    }
+  ],
+  "required_documents": 8,
+  "documents_verified": 8,
+  "local_links_checked": 29,
+  "broken_links": [],
+  "protected_files_checked": 353,
+  "protected_files_changed": [],
+  "old_audit_inputs_checked": 24,
+  "old_audit_inputs_changed": [],
+  "historical_manifest_entries": 186,
+  "npb2_manifest_entries": 8,
+  "new_upstream_source_files_hashed": 5,
+  "status_added": [
+    "?? permission-boundary/task_aligned_injection_research/"
+  ],
+  "status_removed": [],
+  "limitations": [
+    "Hashes prove only scoped byte integrity, not scientific validity.",
+    "No complete pre-interruption snapshot.",
+    "No model, GPU, TLC or application test execution in this recovery.",
+    "Closest source datasets and CBC protocol remain incomplete."
+  ],
+  "research_decision": "INCONCLUSIVE"
+}

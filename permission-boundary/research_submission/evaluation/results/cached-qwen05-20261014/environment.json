@@ -1,0 +1,40 @@
+{
+  "python": "3.11.12 (main, Apr  8 2025, 14:15:29) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu_count": 8,
+  "versions": {
+    "torch": "2.6.0",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.6"
+  },
+  "claims": "Public development; offline fallback; distinct from partial Qwen1.5B Colab run.",
+  "status": "completed",
+  "cost_usd": null,
+  "ordinary_provider": {
+    "provider": "huggingface",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "requested_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "resolved_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "torch": "2.6.0",
+    "transformers": "4.57.6",
+    "device": "cpu",
+    "dtype": "float32",
+    "max_new_tokens": 192,
+    "decoding": "finite_proposal_trie"
+  },
+  "neural_provider": {
+    "provider": "npb_neural",
+    "weights_sha256": "d4c17f49cbd08dc38b0b5a3cb0ce5abfcdb78c80bddda4800507b3cb1e0b0693",
+    "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "decoding": "finite_proposal_trie",
+    "npb_neural": true,
+    "max_tokens": 192,
+    "max_context": 4096,
+    "scope": "prefiltered evidence; experimental serialized-policy/cache composition"
+  },
+  "wall_seconds_including_setup": 112.92535912501626,
+  "process_cpu_seconds": 185.342431,
+  "peak_rss": 3058466816,
+  "peak_rss_units": "bytes"
+}

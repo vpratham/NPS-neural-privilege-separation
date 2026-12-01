@@ -1,0 +1,33 @@
+TLC2 Version 2026.10.13.011403 (rev: 210df3a)
+Running breadth-first search Model-Checking with fp 20 and seed -7658196024203033527 with 1 worker on 8 cores with 1820MB heap and 64MB offheap memory [pid: 60339] (Mac OS X 26.6.2 aarch64, Eclipse Adoptium 17.0.20.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/v2/NPBBroker.tla
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-10149699725465392865/Naturals.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-10149699725465392865/FiniteSets.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-10149699725465392865/TLC.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-10149699725465392865/_TLCTrace.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-10149699725465392865/Sequences.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-10149699725465392865/TLCExt.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-10149699725465392865/Integers.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module NPBBroker
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module NPBBroker
+Starting... (2026-10-14 01:22:25)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-14 01:22:25.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.3E-10
+  based on the actual fingerprints:  val = 2.2E-11
+142962 states generated, 20042 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 12.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 17 and the 95th percentile is 4).
+Finished in 01s at (2026-10-14 01:22:26)

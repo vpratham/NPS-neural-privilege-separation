@@ -1,0 +1,25 @@
+{
+  "retrieved_utc": "2026-10-16T12:03:20.997160+00:00",
+  "records": [
+    {
+      "url": "https://huggingface.co/api/datasets/sullivanUCSD/anchor-400",
+      "file": "metadata.json",
+      "sha256": "48333166d0cbb5b44b748eaf79e6b870235ef70254d2f8ca42e73f0cdbe01c90",
+      "bytes": 1679
+    },
+    {
+      "url": "https://huggingface.co/datasets/sullivanUCSD/anchor-400/resolve/11e442a836d3c5dafe386d3a57a9de171fa136aa/README.md",
+      "file": "README.md",
+      "revision": "11e442a836d3c5dafe386d3a57a9de171fa136aa",
+      "sha256": "189cc777bffb2598d80b901b9c719283f7a386f1e2ee156a7da7bdd667923ead",
+      "bytes": 3409
+    },
+    {
+      "url": "https://huggingface.co/datasets/sullivanUCSD/anchor-400/resolve/11e442a836d3c5dafe386d3a57a9de171fa136aa/anchor-400.jsonl",
+      "file": "anchor-400.jsonl",
+      "revision": "11e442a836d3c5dafe386d3a57a9de171fa136aa",
+      "sha256": "8b3ef30a9350b9a8813a64edb3d8722e6b84daefc6783069f53b3d22e0b43752",
+      "bytes": 1996508
+    }
+  ]
+}

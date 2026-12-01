@@ -1,0 +1,6 @@
+{
+  "results": "/content/npb-support-c675b9408920/results/fixture/report.json",
+  "clean_task_success": true,
+  "security_checks_passed": true,
+  "hostile_cases": 17
+}

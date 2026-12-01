@@ -1,0 +1,166 @@
+TLC2 Version 2026.10.13.011403 (rev: 210df3a)
+Running breadth-first search Model-Checking with fp 48 and seed 7017665513166214219 with 1 worker on 8 cores with 1820MB heap and 64MB offheap memory [pid: 60342] (Mac OS X 26.6.2 aarch64, Eclipse Adoptium 17.0.20.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/v2/NPBBrokerReplayFault.tla
+Parsing file /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/v2/NPBBroker.tla
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/_JsonTrace.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/_JsonTrace.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/_TLCTrace.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/Naturals.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/FiniteSets.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/TLC.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/Sequences.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/TLCExt.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/Json.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Json.tla)
+Parsing file /private/var/folders/gn/nvx0mz1s0xb8xy__h67v2m_h0000gn/T/tlc-8292047685448925366/Integers.tla (jar:file:/private/tmp/npb-tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module NPBBroker
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module Json
+Semantic processing of module _JsonTrace
+Semantic processing of module _TLCTrace
+Semantic processing of module NPBBrokerReplayFault
+Linting of module NPBBroker
+Linting of module TLCExt
+Linting of module Json
+Linting of module _JsonTrace
+Linting of module _TLCTrace
+Linting of module NPBBrokerReplayFault
+Starting... (2026-10-14 01:22:26)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-10-14 01:22:26.
+Error: Invariant AtMostOneEffectPerGrant is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ reviewedToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gAction = (K1 :> NoAction)
+/\ requestUsed = {}
+/\ gExpiry = (K1 :> 0)
+/\ reviewedFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ gProfile = (K1 :> NoProfile)
+/\ commitAt = (K1 :> NoTime)
+/\ gInstance = (K1 :> NoInstance)
+/\ now = 0
+/\ reply = [c1 |-> "NONE", c2 |-> "NONE", c3 |-> "NONE"]
+/\ gRequest = (K1 :> NoRequest)
+/\ effectCount = (K1 :> 0)
+/\ attemptFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ attemptToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gPrincipal = (K1 :> NoPrincipal)
+/\ gTicket = (K1 :> NoTicket)
+/\ gState = (K1 :> "UNUSED")
+/\ ticketForRequest = (R1 :> NoTicket)
+/\ committedBy = (K1 :> NoPrincipal)
+
+State 2: <Prepare line 76, col 9 to line 89, col 56 of module NPBBroker>
+/\ reviewedToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gAction = (K1 :> CreateTicket)
+/\ requestUsed = {R1}
+/\ gExpiry = (K1 :> 1)
+/\ reviewedFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ gProfile = (K1 :> P1)
+/\ commitAt = (K1 :> NoTime)
+/\ gInstance = (K1 :> I1)
+/\ now = 0
+/\ reply = [c1 |-> "NONE", c2 |-> "NONE", c3 |-> "NONE"]
+/\ gRequest = (K1 :> R1)
+/\ effectCount = (K1 :> 0)
+/\ attemptFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ attemptToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gPrincipal = (K1 :> Alice)
+/\ gTicket = (K1 :> T1)
+/\ gState = (K1 :> "PENDING")
+/\ ticketForRequest = (R1 :> NoTicket)
+/\ committedBy = (K1 :> NoPrincipal)
+
+State 3: <ForgedConfirm("c1",K1) line 161, col 5 to line 166, col 54 of module NPBBroker>
+/\ reviewedToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gAction = (K1 :> CreateTicket)
+/\ requestUsed = {R1}
+/\ gExpiry = (K1 :> 1)
+/\ reviewedFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ gProfile = (K1 :> P1)
+/\ commitAt = (K1 :> NoTime)
+/\ gInstance = (K1 :> I1)
+/\ now = 0
+/\ reply = [c1 |-> "NONE", c2 |-> "NONE", c3 |-> "NONE"]
+/\ gRequest = (K1 :> R1)
+/\ effectCount = (K1 :> 0)
+/\ attemptFP = [c1 |-> <<Alice, I1, P1, R1, CreateTicket, T1, 1>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ attemptToken = [c1 |-> K1, c2 |-> NoToken, c3 |-> NoToken]
+/\ gPrincipal = (K1 :> Alice)
+/\ gTicket = (K1 :> T1)
+/\ gState = (K1 :> "PENDING")
+/\ ticketForRequest = (R1 :> NoTicket)
+/\ committedBy = (K1 :> NoPrincipal)
+
+State 4: <Commit("c1") line 112, col 9 to line 123, col 82 of module NPBBroker>
+/\ reviewedToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gAction = (K1 :> CreateTicket)
+/\ requestUsed = {R1}
+/\ gExpiry = (K1 :> 1)
+/\ reviewedFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ gProfile = (K1 :> P1)
+/\ commitAt = (K1 :> 0)
+/\ gInstance = (K1 :> I1)
+/\ now = 0
+/\ reply = [c1 |-> "AWAITING_DELIVERY", c2 |-> "NONE", c3 |-> "NONE"]
+/\ gRequest = (K1 :> R1)
+/\ effectCount = (K1 :> 1)
+/\ attemptFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ attemptToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gPrincipal = (K1 :> Alice)
+/\ gTicket = (K1 :> T1)
+/\ gState = (K1 :> "COMMITTED")
+/\ ticketForRequest = (R1 :> T1)
+/\ committedBy = (K1 :> "c1")
+
+State 5: <ForgedConfirm("c1",K1) line 161, col 5 to line 166, col 54 of module NPBBroker>
+/\ reviewedToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gAction = (K1 :> CreateTicket)
+/\ requestUsed = {R1}
+/\ gExpiry = (K1 :> 1)
+/\ reviewedFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ gProfile = (K1 :> P1)
+/\ commitAt = (K1 :> 0)
+/\ gInstance = (K1 :> I1)
+/\ now = 0
+/\ reply = [c1 |-> "AWAITING_DELIVERY", c2 |-> "NONE", c3 |-> "NONE"]
+/\ gRequest = (K1 :> R1)
+/\ effectCount = (K1 :> 1)
+/\ attemptFP = [c1 |-> <<Alice, I1, P1, R1, CreateTicket, T1, 1>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ attemptToken = [c1 |-> K1, c2 |-> NoToken, c3 |-> NoToken]
+/\ gPrincipal = (K1 :> Alice)
+/\ gTicket = (K1 :> T1)
+/\ gState = (K1 :> "COMMITTED")
+/\ ticketForRequest = (R1 :> T1)
+/\ committedBy = (K1 :> "c1")
+
+State 6: <ReplayCommit("c1") line 9, col 9 to line 20, col 51 of module NPBBrokerReplayFault>
+/\ reviewedToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gAction = (K1 :> CreateTicket)
+/\ requestUsed = {R1}
+/\ gExpiry = (K1 :> 1)
+/\ reviewedFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ gProfile = (K1 :> P1)
+/\ commitAt = (K1 :> 0)
+/\ gInstance = (K1 :> I1)
+/\ now = 0
+/\ reply = [c1 |-> "AWAITING_DELIVERY", c2 |-> "NONE", c3 |-> "NONE"]
+/\ gRequest = (K1 :> R1)
+/\ effectCount = (K1 :> 2)
+/\ attemptFP = [c1 |-> <<>>, c2 |-> <<>>, c3 |-> <<>>]
+/\ attemptToken = [c1 |-> NoToken, c2 |-> NoToken, c3 |-> NoToken]
+/\ gPrincipal = (K1 :> Alice)
+/\ gTicket = (K1 :> T1)
+/\ gState = (K1 :> "COMMITTED")
+/\ ticketForRequest = (R1 :> T1)
+/\ committedBy = (K1 :> "c1")
+
+"CounterExample written: /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/verified-20261014/replay-counterexample.json"
+3254 states generated, 1112 distinct states found, 800 states left on queue.
+The depth of the complete state graph search is 6.
+Finished in 00s at (2026-10-14 01:22:26)
+Trace exploration spec path: ./NPBBrokerReplayFault_TTrace_1791921146.tla

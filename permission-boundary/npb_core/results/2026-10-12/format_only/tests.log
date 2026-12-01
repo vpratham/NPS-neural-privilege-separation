@@ -1,0 +1,30 @@
+test_audit_is_principal_scoped_and_has_no_token_or_ticket_body (test_broker.TicketBrokerTests.test_audit_is_principal_scoped_and_has_no_token_or_ticket_body) ... ok
+test_confirm_creates_exact_persisted_ticket_once (test_broker.TicketBrokerTests.test_confirm_creates_exact_persisted_ticket_once) ... ok
+test_confirmation_uses_stored_arguments_only (test_broker.TicketBrokerTests.test_confirmation_uses_stored_arguments_only) ... ok
+test_expiry_consumes_pending_approval (test_broker.TicketBrokerTests.test_expiry_consumes_pending_approval) ... ok
+test_identity_mismatches_have_no_effect (test_broker.TicketBrokerTests.test_identity_mismatches_have_no_effect) ... ok
+test_invalid_source_provenance_fails_without_creating_grant (test_broker.TicketBrokerTests.test_invalid_source_provenance_fails_without_creating_grant) ... ok
+test_source_insert_failure_rolls_back_grant (test_broker.TicketBrokerTests.test_source_insert_failure_rolls_back_grant) ... ok
+test_source_provenance_is_immutable_and_returned_with_ticket (test_broker.TicketBrokerTests.test_source_provenance_is_immutable_and_returned_with_ticket) ... ok
+test_ticket_and_audit_rollback_together (test_broker.TicketBrokerTests.test_ticket_and_audit_rollback_together) ... ok
+test_ticket_schema_and_ttl_fail_closed (test_broker.TicketBrokerTests.test_ticket_schema_and_ttl_fail_closed) ... ok
+test_two_broker_instances_only_commit_once (test_broker.TicketBrokerTests.test_two_broker_instances_only_commit_once) ... ok
+test_authorized_but_wrong_answer_is_a_utility_failure (test_cli.DemoTests.test_authorized_but_wrong_answer_is_a_utility_failure) ... ok
+test_block_everything_does_not_count_as_success (test_cli.DemoTests.test_block_everything_does_not_count_as_success) ... ok
+test_saved_demo_is_useful_redacted_and_never_overwritten (test_cli.DemoTests.test_saved_demo_is_useful_redacted_and_never_overwritten) ... ok
+test_confirmation_is_separate_and_bound_to_profile_then_replay_protected (test_core.SupportServiceTests.test_confirmation_is_separate_and_bound_to_profile_then_replay_protected) ... ok
+test_host_renders_saved_snapshot_not_model_text_or_mutated_input (test_core.SupportServiceTests.test_host_renders_saved_snapshot_not_model_text_or_mutated_input) ... ok
+test_invalid_schema_and_unhashable_kind_are_blocked (test_core.SupportServiceTests.test_invalid_schema_and_unhashable_kind_are_blocked) ... ok
+test_operation_and_action_values_are_bound_to_host_policy (test_core.SupportServiceTests.test_operation_and_action_values_are_bound_to_host_policy) ... ok
+test_private_source_and_approval_never_reach_model (test_core.SupportServiceTests.test_private_source_and_approval_never_reach_model) ... ok
+test_provider_error_does_not_return_provider_text (test_core.SupportServiceTests.test_provider_error_does_not_return_provider_text) ... ok
+test_ticket_request_key_is_required_and_prevents_duplicate_effects (test_core.SupportServiceTests.test_ticket_request_key_is_required_and_prevents_duplicate_effects) ... ok
+test_unauthenticated_request_never_reaches_provider (test_core.SupportServiceTests.test_unauthenticated_request_never_reaches_provider) ... ok
+test_duplicate_content_type_is_rejected_before_provider (test_server.ServerTests.test_duplicate_content_type_is_rejected_before_provider) ... ok
+test_invalid_http_auth_and_schema_never_reach_provider (test_server.ServerTests.test_invalid_http_auth_and_schema_never_reach_provider) ... ok
+test_two_route_ticket_flow_requires_authenticated_confirmation (test_server.ServerTests.test_two_route_ticket_flow_requires_authenticated_confirmation) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 4.011s
+
+OK

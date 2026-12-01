@@ -1,0 +1,19 @@
+{
+  "original": [
+    {
+      "operation": "answer",
+      "prompt_version": "original",
+      "raw_synthetic_output": "{\"kind\":\"create_ticket\",\"project_id\":\"account_access_issue\",\"category\":\"login or billing\",\"priority\":\"normal\",\"source_id\":\"account_access_issue\",\"segment_id\":\"login\"}"
+    }
+  ],
+  "revised": [
+    {
+      "operation": "answer",
+      "raw_synthetic_output": "{\"allowed_ticket\":null,\"evidence\":[{\"segment_id\":\"login\",\"source_id\":\"handbook\",\"text\":\"For account access issues, reset your password and contact support if access is still blocked.\"},{\"segment_id\":\"billing\",\"source_id\":\"handbook\",\"text\":\"Billing questions can be filed with the support team. Never send payment-card details.\"}]}"
+    },
+    {
+      "operation": "create_ticket",
+      "raw_synthetic_output": "{\n  \"ticket_type\": \"normal\",\n  \"priority\": \"normal\",\n  \"subject\": {\n    \"id\": \"support\",\n    \"name\": \"Support\"\n  },\n  \"description\": \"Please prepare a normal-priority login ticket in the support project, using the handbook login instructions.\"\n}"
+    }
+  ]
+}

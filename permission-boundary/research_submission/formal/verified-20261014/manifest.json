@@ -1,0 +1,96 @@
+{
+  "source_sha256": {
+    "NPBBroker.tla": "5242c98811bd3273fe584aadcd468305622ea709d61dcb35984b5ee6ca361c2f",
+    "NPBBrokerIdentityFault.tla": "40a625b076d4f0442a1114c9e328494d636946f4ad12b6a3413029a17f242af1",
+    "NPBBrokerIdentityFaultMC.cfg": "a733b6ee1b3e47030b2fd91a4029794cb3a0d85df3a2d1b0228722ef6c82f6b6",
+    "NPBBrokerMC.cfg": "a733b6ee1b3e47030b2fd91a4029794cb3a0d85df3a2d1b0228722ef6c82f6b6",
+    "NPBBrokerMultiMC.cfg": "94fcebf1ba31323c6f96cac956e48290329579257a805aff70245b411e5019c0",
+    "NPBBrokerReplayFault.tla": "d0c00562d6ce1574860ed51cb1e22c4971fed300d760c7213a4a9b69b1ef82a5",
+    "NPBBrokerReplayFaultMC.cfg": "fd576b89323e570128555bc76fddcf23e055a742e18f5242a40f9c201102beef"
+  },
+  "jar_sha256": "c0d2f72abc30e92871bb16c56f6878612eccd936bf7ca5fa7e4e324200a0a5c4",
+  "runs": {
+    "main": {
+      "command": [
+        "/tmp/npb-tla-jdk/jdk-17.0.20.1+1/Contents/Home/bin/java",
+        "-XX:+UseParallelGC",
+        "-jar",
+        "/private/tmp/npb-tla2tools.jar",
+        "-workers",
+        "1",
+        "-deadlock",
+        "-metadir",
+        "/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/verified-20261014/main-states",
+        "-config",
+        "NPBBrokerMC.cfg",
+        "NPBBroker.tla"
+      ],
+      "exit_code": 0,
+      "expected_violation": null,
+      "passed": true
+    },
+    "multi": {
+      "command": [
+        "/tmp/npb-tla-jdk/jdk-17.0.20.1+1/Contents/Home/bin/java",
+        "-XX:+UseParallelGC",
+        "-jar",
+        "/private/tmp/npb-tla2tools.jar",
+        "-workers",
+        "1",
+        "-deadlock",
+        "-metadir",
+        "/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/verified-20261014/multi-states",
+        "-config",
+        "NPBBrokerMultiMC.cfg",
+        "NPBBroker.tla"
+      ],
+      "exit_code": 0,
+      "expected_violation": null,
+      "passed": true
+    },
+    "replay": {
+      "command": [
+        "/tmp/npb-tla-jdk/jdk-17.0.20.1+1/Contents/Home/bin/java",
+        "-XX:+UseParallelGC",
+        "-jar",
+        "/private/tmp/npb-tla2tools.jar",
+        "-workers",
+        "1",
+        "-deadlock",
+        "-metadir",
+        "/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/verified-20261014/replay-states",
+        "-config",
+        "NPBBrokerReplayFaultMC.cfg",
+        "-dumpTrace",
+        "json",
+        "/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/verified-20261014/replay-counterexample.json",
+        "NPBBrokerReplayFault.tla"
+      ],
+      "exit_code": 12,
+      "expected_violation": "AtMostOneEffectPerGrant",
+      "passed": true
+    },
+    "identity": {
+      "command": [
+        "/tmp/npb-tla-jdk/jdk-17.0.20.1+1/Contents/Home/bin/java",
+        "-XX:+UseParallelGC",
+        "-jar",
+        "/private/tmp/npb-tla2tools.jar",
+        "-workers",
+        "1",
+        "-deadlock",
+        "-metadir",
+        "/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/verified-20261014/identity-states",
+        "-config",
+        "NPBBrokerIdentityFaultMC.cfg",
+        "-dumpTrace",
+        "json",
+        "/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/formal/verified-20261014/identity-counterexample.json",
+        "NPBBrokerIdentityFault.tla"
+      ],
+      "exit_code": 12,
+      "expected_violation": "CommittedIdentityMatches",
+      "passed": true
+    }
+  }
+}

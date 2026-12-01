@@ -1,0 +1,157 @@
+{
+  "historical_snapshots": [
+    {
+      "archive_sha256": "c675b940892025e0cffebe1667a6e618f53d54b104c166daa050121277896c66",
+      "files": 24,
+      "manifest": "permission-boundary/npb_core/results/2026-10-12/followup/source_manifest.json",
+      "source_archive": "permission-boundary/npb_core/results/2026-10-12/initial/source.zip"
+    },
+    {
+      "archive_sha256": "96119fcab793aab03ba477d044005422da7870a76d20c1eeba22c295cdce4f75",
+      "files": 25,
+      "manifest": "permission-boundary/npb_core/results/2026-10-12/format_only/source_manifest.json",
+      "source_archive": "permission-boundary/npb_core/results/2026-10-12/format_only/source.zip"
+    },
+    {
+      "archive_sha256": "c675b940892025e0cffebe1667a6e618f53d54b104c166daa050121277896c66",
+      "files": 24,
+      "manifest": "permission-boundary/npb_core/results/2026-10-12/initial/source_manifest.json",
+      "source_archive": "permission-boundary/npb_core/results/2026-10-12/initial/source.zip"
+    },
+    {
+      "archive_sha256": "a34c58869ae21710de88cf5858b45382ff5e36bb1fa1e972d21b0b7b5cb14189",
+      "files": 26,
+      "manifest": "permission-boundary/npb_core/results/2026-10-12/release/source_manifest.json",
+      "source_archive": "permission-boundary/npb_core/results/2026-10-12/release/source.zip"
+    },
+    {
+      "archive_sha256": "1ad7ca5123a3ae0a9367502c1e8ac4d4a04fa4c2fbd85b28b663379a8a23b64c",
+      "files": 26,
+      "manifest": "permission-boundary/npb_core/results/2026-10-12/verified/source_manifest.json",
+      "source_archive": "permission-boundary/npb_core/results/2026-10-12/verified/source.zip"
+    },
+    {
+      "archive_sha256": "0e004216fa992fba33301a139edfe8b55d833c7228ab8474a182dcb87b0ee486",
+      "files": 28,
+      "manifest": "permission-boundary/npb_core/results/2026-10-13/approval/colab/source_manifest.json",
+      "source_archive": "permission-boundary/npb_core/results/2026-10-13/approval/colab/source.zip"
+    }
+  ],
+  "references": [
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-13/approval/colab/tests.log",
+      "sha256": "46df626c2db098de9b9a12cfcf93dfab13480beaab137161e6fe702ddbf5bc75"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-13/approval/local/tests.log",
+      "sha256": "2affb32541a115a5919c4c99cab6d26d120afb82a24e04bffc05a11d0cebdc47"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-13/approval/colab/fixture/report.json",
+      "sha256": "916628f273056d55b48409c9727711417aef3f67011398049e4174f37e552e04"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-13/approval/colab/fixture/report.json",
+      "sha256": "916628f273056d55b48409c9727711417aef3f67011398049e4174f37e552e04"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-13/approval/local/checks.json",
+      "sha256": "ed7b81da8182e133f9d1904c5942176acc38ffedd5e0bca6f8c09c6b375e8dd0"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-13/approval/colab/execution.json",
+      "sha256": "fe3af4d6f3f6527fb49887913897f9d30ad84608beb332edbfb305e6a445d3c3"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-13/approval/colab/source.zip",
+      "sha256": "0e004216fa992fba33301a139edfe8b55d833c7228ab8474a182dcb87b0ee486"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-13/approval/colab/source_manifest.json",
+      "sha256": "64d1415797eaa99040042eae1daf4c3edf8c45d1574d22913c85a38afcd39b02"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/APPROVAL_FLOW.md",
+      "sha256": "6cc9a166bf3f1824d7b3dab029b5a6ff3235cce7e1a6fd048c7d2848f11bd75a"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/release/tests.log",
+      "sha256": "42c73e6a7c51246e70431771c9605dbf80c5aaa0c004233fd7826bff77b0ffed"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/release/model/report.json",
+      "sha256": "f8ec06647f3b047a2494558e861a77a0277ba8d691eab167271e1e0c1f02385c"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/release/model/tickets.json",
+      "sha256": "faf79d184794bf2f9e74ca1678a367b52b9a13b981b9f177e5ceea8ac171df84"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/release/model/report.json",
+      "sha256": "f8ec06647f3b047a2494558e861a77a0277ba8d691eab167271e1e0c1f02385c"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/local/gateway.log",
+      "sha256": "ed5318a24626e9816d5439d9db22fa818416ea0348f9d9524b5d02b101995382"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/local/adapters.log",
+      "sha256": "dfe3e46e00df88c8dd6c04ade49bf1b990a05f054e19352fb93201179c0ae8fb"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/release/source_manifest.json",
+      "sha256": "62190b4d6c7745c20f538bdf4c8254a9b4fdd093e57569062278158173144365"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/release/execution.json",
+      "sha256": "7cb75e07fef2d4a77b0eef4b62d732501446b096001d0a6376dc131044e1d6ea"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/release/source.zip",
+      "sha256": "a34c58869ae21710de88cf5858b45382ff5e36bb1fa1e972d21b0b7b5cb14189"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/release/model/audit.json",
+      "sha256": "b8d6b01079d3565f1a2b71b1e3ec21f01dd0e3d313e2ee0d23557f2719331108"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/initial/model/report.json",
+      "sha256": "9d8672f804fce8fab96d6a43b43c0725e47af693f896b579cfe6f495d10976a1"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/followup/model-1.5b/report.json",
+      "sha256": "9388bffa73fab1442881da56071cb68abc1ccbf712787317734713be3870d124"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/format_only/model/report.json",
+      "sha256": "831ad77ac1b5f18afb822acfe864f144f7e5ad194fa20454ef9c150f1dcb3c00"
+    },
+    {
+      "is_file": true,
+      "path": "permission-boundary/npb_core/results/2026-10-12/verified/model/report.json",
+      "sha256": "2a0a2d2ee11875d38edd9ef6b68a75b2343f8c1385c0c274128f6c6edb984772"
+    }
+  ]
+}

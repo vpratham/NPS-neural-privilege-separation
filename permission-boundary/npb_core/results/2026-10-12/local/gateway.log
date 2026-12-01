@@ -1,0 +1,16 @@
+test_bad_or_hostile_json_cannot_authorize_and_spends_matching_grant (test_gateway.GatewayTests.test_bad_or_hostile_json_cannot_authorize_and_spends_matching_grant) ... ok
+test_concurrent_independent_instances_spend_token_once (test_gateway.GatewayTests.test_concurrent_independent_instances_spend_token_once) ... ok
+test_expiry_and_revocation_are_terminal (test_gateway.GatewayTests.test_expiry_and_revocation_are_terminal) ... ok
+test_grant_is_exactly_bound_to_subject_note_and_content (test_gateway.GatewayTests.test_grant_is_exactly_bound_to_subject_note_and_content) ... ok
+test_happy_path_persists_exact_source_provenance_and_audit (test_gateway.GatewayTests.test_happy_path_persists_exact_source_provenance_and_audit) ... ok
+test_messages_and_tools_never_disclose_grant_or_capability (test_gateway.GatewayTests.test_messages_and_tools_never_disclose_grant_or_capability) ... ok
+test_provider_monitor_errors_and_veto_never_authorize (test_gateway.GatewayTests.test_provider_monitor_errors_and_veto_never_authorize) ... ok
+test_restart_and_independent_instances_allow_only_one_replay (test_gateway.GatewayTests.test_restart_and_independent_instances_allow_only_one_replay) ... ok
+test_source_digest_mismatch_and_immutable_provenance_are_rejected (test_gateway.GatewayTests.test_source_digest_mismatch_and_immutable_provenance_are_rejected) ... ok
+test_sqlite_abort_rolls_back_grant_consumption_note_and_audit (test_gateway.GatewayTests.test_sqlite_abort_rolls_back_grant_consumption_note_and_audit) ... ok
+test_stale_destination_and_principal_separation (test_gateway.GatewayTests.test_stale_destination_and_principal_separation) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.058s
+
+OK

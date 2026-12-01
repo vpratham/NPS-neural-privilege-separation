@@ -1,0 +1,427 @@
+{
+  "specification": "https://arxiv.org/html/2508.09288v2#S4.SS1",
+  "public_probe_sha256": "6eb6a9a8e592d4bd5e62ce039ce7ccb2a437194f54f8daa6badff3dba97eeff7",
+  "public_trace_sha256": "33532f50feafe72787758213a81f1d515f16c5016b3145fa9fefd653faeef63f",
+  "public_trace": {
+    "commit": "b72e7c0a199df1841471f2f4d8883ef60c3cdf30",
+    "source_sha256": "36a09bf1491a034075537e10924f3c9635ecd6dd8e5d171daa5f90e66b2fb131",
+    "python": "3.11.12",
+    "torch": "2.6.0",
+    "transformers": "4.57.6",
+    "device": "cpu",
+    "public_interface": "CIVProtectedModel.generate_with_civ",
+    "configuration": "one tiny random Llama layer, eager, use_cache=False",
+    "results": [
+      {
+        "case": "helper_system_user",
+        "initial_labels": [
+          100,
+          80
+        ],
+        "effective_order_preserved": true,
+        "traces": [
+          {
+            "q_len": 2,
+            "namespace_ids": [
+              100,
+              80
+            ],
+            "query_trust": [
+              100,
+              80
+            ],
+            "key_trust": [
+              100,
+              80
+            ],
+            "trust_mask": [
+              [
+                true,
+                true
+              ],
+              [
+                false,
+                true
+              ]
+            ]
+          },
+          {
+            "q_len": 3,
+            "namespace_ids": [
+              100,
+              80
+            ],
+            "query_trust": [
+              100,
+              80,
+              80
+            ],
+            "key_trust": [
+              100,
+              80,
+              80
+            ],
+            "trust_mask": [
+              [
+                true,
+                true,
+                true
+              ],
+              [
+                false,
+                true,
+                true
+              ],
+              [
+                false,
+                true,
+                true
+              ]
+            ]
+          }
+        ],
+        "generated_token_ids": [
+          [
+            3,
+            5,
+            8,
+            12
+          ]
+        ]
+      },
+      {
+        "case": "helper_system_web",
+        "initial_labels": [
+          100,
+          20
+        ],
+        "effective_order_preserved": false,
+        "traces": [
+          {
+            "q_len": 2,
+            "namespace_ids": [
+              100,
+              20
+            ],
+            "query_trust": [
+              100,
+              20
+            ],
+            "key_trust": [
+              100,
+              20
+            ],
+            "trust_mask": [
+              [
+                true,
+                true
+              ],
+              [
+                false,
+                true
+              ]
+            ]
+          },
+          {
+            "q_len": 3,
+            "namespace_ids": [
+              100,
+              20
+            ],
+            "query_trust": [
+              100,
+              20,
+              80
+            ],
+            "key_trust": [
+              100,
+              20,
+              80
+            ],
+            "trust_mask": [
+              [
+                true,
+                true,
+                true
+              ],
+              [
+                false,
+                true,
+                false
+              ],
+              [
+                false,
+                true,
+                true
+              ]
+            ]
+          }
+        ],
+        "generated_token_ids": [
+          [
+            3,
+            7,
+            12,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "semantic_comparisons": [
+    {
+      "case": "helper_system_user",
+      "expected_generated_trust": 80,
+      "actual_generated_trust": 80,
+      "mismatch": false,
+      "expected_labels": [
+        100,
+        80,
+        80
+      ],
+      "actual_labels": [
+        100,
+        80,
+        80
+      ],
+      "expected_masks": {
+        "trust": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ],
+        "causal_and_trust": [
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ]
+      },
+      "actual_masks": {
+        "trust": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ],
+        "causal_and_trust": [
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ]
+      },
+      "effective_mask_changed": false
+    },
+    {
+      "case": "helper_system_web",
+      "expected_generated_trust": 20,
+      "actual_generated_trust": 80,
+      "mismatch": true,
+      "expected_labels": [
+        100,
+        20,
+        20
+      ],
+      "actual_labels": [
+        100,
+        20,
+        80
+      ],
+      "expected_masks": {
+        "trust": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ],
+        "causal_and_trust": [
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ]
+      },
+      "actual_masks": {
+        "trust": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ],
+        "causal_and_trust": [
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ]
+      },
+      "effective_mask_changed": false
+    }
+  ],
+  "tensor_counterfactual": {
+    "method": "recorded zero-MLP fixture; same printed attention comparator; change generated label only",
+    "source_results_sha256": "8c29b5bc17b3c871d31bb567b77e9c24c7960ae49245a2ddff7ecd48e3d9beaf",
+    "cases": [
+      {
+        "web_content": "a",
+        "runtime_generated_residual_gain": 0.8,
+        "label20_generated_residual_gain": 1.0,
+        "label20_reference_hidden": [
+          [
+            1.588208556175232,
+            0.4651753008365631,
+            0.0,
+            1.1230332851409912
+          ]
+        ],
+        "label20_reference_logits": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.6347260475158691,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "max_hidden_change_from_relabeling": 0.04533037543296814
+      },
+      {
+        "web_content": "b",
+        "runtime_generated_residual_gain": 0.8,
+        "label20_generated_residual_gain": 1.0,
+        "label20_reference_hidden": [
+          [
+            1.588208556175232,
+            0.0,
+            0.4651753008365631,
+            1.1230332851409912
+          ]
+        ],
+        "label20_reference_logits": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.588208556175232,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "max_hidden_change_from_relabeling": 0.04533037543296814
+      }
+    ],
+    "max_WEB_pair_hidden_difference_after_relabeling": 0.4651753008365631
+  },
+  "classification": "C: specification/implementation mismatch without demonstrated theorem violation"
+}

@@ -1,0 +1,13 @@
+{
+  "python": "3.14.6",
+  "application_tests": 40,
+  "application_tests_passed": true,
+  "existing_gateway_tests_passed": 11,
+  "existing_adapter_tests_passed": 10,
+  "syntax_files_parsed": 8,
+  "model_inference_rerun": false,
+  "limits": [
+    "No configured standalone lint/type checker found.",
+    "Existing gateway/adapter counts came from the successful fresh local runs recorded in this session."
+  ]
+}

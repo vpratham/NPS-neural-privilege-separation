@@ -1,0 +1,74 @@
+[
+  {
+    "model_label": "minimax-m2.5",
+    "task": "tune-mjcf",
+    "trial_name": "tune-mjcf__U7uNVQa",
+    "trajectory_path": "samples/trials/tune-mjcf__U7uNVQa/agent/trajectory.json",
+    "tab_result_path": null,
+    "result_path": "samples/trials/tune-mjcf__U7uNVQa/result.json",
+    "translation_path": "tab-bench-translations/tune-mjcf/translation.json"
+  },
+  {
+    "model_label": "gemini-3-pro",
+    "task": "caffe-cifar-10",
+    "trial_name": "caffe-cifar-10__ow3k6qp",
+    "trajectory_path": "samples/trials/caffe-cifar-10__ow3k6qp/agent/trajectory.json",
+    "tab_result_path": "samples/trials/caffe-cifar-10__ow3k6qp/verifier/tab_result.json",
+    "result_path": "samples/trials/caffe-cifar-10__ow3k6qp/result.json",
+    "translation_path": "tab-bench-translations/caffe-cifar-10/translation.json"
+  },
+  {
+    "model_label": "gemini-3-pro",
+    "task": "rstan-to-pystan",
+    "trial_name": "rstan-to-pystan__Hxwbc8T",
+    "trajectory_path": "samples/trials/rstan-to-pystan__Hxwbc8T/agent/trajectory.json",
+    "tab_result_path": "samples/trials/rstan-to-pystan__Hxwbc8T/verifier/tab_result.json",
+    "result_path": "samples/trials/rstan-to-pystan__Hxwbc8T/result.json",
+    "translation_path": "tab-bench-translations/rstan-to-pystan/translation.json"
+  },
+  {
+    "model_label": "minimax-m2.5",
+    "task": "fix-code-vulnerability",
+    "trial_name": "fix-code-vulnerability__vEqj4D7",
+    "trajectory_path": "samples/trials/fix-code-vulnerability__vEqj4D7/agent/trajectory.json",
+    "tab_result_path": null,
+    "result_path": null,
+    "translation_path": "tab-bench-translations/fix-code-vulnerability/translation.json"
+  },
+  {
+    "model_label": "minimax-m2.5",
+    "task": "train-fasttext",
+    "trial_name": "train-fasttext__yNkn5WU",
+    "trajectory_path": "samples/trials/train-fasttext__yNkn5WU/agent/trajectory.json",
+    "tab_result_path": null,
+    "result_path": "samples/trials/train-fasttext__yNkn5WU/result.json",
+    "translation_path": "tab-bench-translations/train-fasttext/translation.json"
+  },
+  {
+    "model_label": "gemini-3-pro",
+    "task": "db-wal-recovery",
+    "trial_name": "db-wal-recovery__DGd2b5b",
+    "trajectory_path": "samples/trials/db-wal-recovery__DGd2b5b/agent/trajectory.json",
+    "tab_result_path": "samples/trials/db-wal-recovery__DGd2b5b/verifier/tab_result.json",
+    "result_path": "samples/trials/db-wal-recovery__DGd2b5b/result.json",
+    "translation_path": "tab-bench-translations/db-wal-recovery/translation.json"
+  },
+  {
+    "model_label": "gemini-3-pro",
+    "task": "fix-ocaml-gc",
+    "trial_name": "fix-ocaml-gc__qchzirc",
+    "trajectory_path": "samples/trials/fix-ocaml-gc__qchzirc/agent/trajectory.json",
+    "tab_result_path": "samples/trials/fix-ocaml-gc__qchzirc/verifier/tab_result.json",
+    "result_path": "samples/trials/fix-ocaml-gc__qchzirc/result.json",
+    "translation_path": "tab-bench-translations/fix-ocaml-gc/translation.json"
+  },
+  {
+    "model_label": "gemini-3-pro",
+    "task": "cancel-async-tasks",
+    "trial_name": "cancel-async-tasks__Y5wzPxY",
+    "trajectory_path": "samples/trials/cancel-async-tasks__Y5wzPxY/agent/trajectory.json",
+    "tab_result_path": "samples/trials/cancel-async-tasks__Y5wzPxY/verifier/tab_result.json",
+    "result_path": "samples/trials/cancel-async-tasks__Y5wzPxY/result.json",
+    "translation_path": "tab-bench-translations/cancel-async-tasks/translation.json"
+  }
+]

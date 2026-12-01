@@ -1,0 +1,20 @@
+{
+  "kind": "npb-neural-finite-reference-v1",
+  "command": "cd permission-boundary/research_submission/neural && python3 -m unittest -v test_reference_model && python3 run_reference.py",
+  "observed_utc_date": "2026-10-13",
+  "python": "3.14.6",
+  "seed": "none: deterministic pure-Python arithmetic",
+  "tests": {"passed": 5, "failed": 0},
+  "checks": {
+    "cached_equals_full": true,
+    "physical_position_shift_counterexample": true,
+    "public_outputs_invariant_to_denied_values": true,
+    "sealed_prefix_detects_mutation": true
+  },
+  "source_sha256": {
+    "reference_model.py": "f108b42213eeae47271ebae7f237c6501b4281221b2937b1d892df6f95b4b5c4",
+    "run_reference.py": "2da4295caa76d3b0cc2bac88fab142d522455d8e9ab6035cd4bf037e03167e7f",
+    "test_reference_model.py": "bf41db1e5985650ef57d0674d46cd29f5b8270454e8cc5f07ce911e4e80f13ce"
+  },
+  "scope": "finite reference-model differential checks; not a proof about PyTorch, Transformers, or trained models"
+}

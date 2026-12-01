@@ -1,0 +1,28 @@
+{
+  "commit": "b72e7c0a199df1841471f2f4d8883ef60c3cdf30",
+  "torch": "2.6.0",
+  "results": [
+    {
+      "low_value": 1.0,
+      "high_output": [
+        4.0,
+        0.0
+      ],
+      "high_attention_weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "low_value": 9.0,
+      "high_output": [
+        8.0,
+        0.0
+      ],
+      "high_attention_weights": [
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

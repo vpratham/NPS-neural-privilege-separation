@@ -1,0 +1,122 @@
+{
+  "verified_utc": "2026-10-16T18:04:12.516057+00:00",
+  "repository_revision": "95c4040bb2a37630ef5de111d2c9aca40c602a7d",
+  "python_version": "3.14.6",
+  "required_reports": [
+    {
+      "path": "ARTIFACT_INVENTORY.md",
+      "bytes": 13062,
+      "words": 1429,
+      "sha256": "96354a4d9aa0150bae0440eee3b5520db39ebcb389c7c394668428f83ea82042"
+    },
+    {
+      "path": "COVERAGE_MATRIX.md",
+      "bytes": 10720,
+      "words": 1640,
+      "sha256": "fd9013c7f7df6e73f0b5f5d6e194ebd38fff55d040a901391b9df6bfb43b78b2"
+    },
+    {
+      "path": "SCORING_ANALYSIS.md",
+      "bytes": 8813,
+      "words": 1203,
+      "sha256": "2ec9aaa9674068e24039f49d675ae2ce691985153a6edd18a8eb0914a7a75b91"
+    },
+    {
+      "path": "NOVELTY_FALSIFICATION.md",
+      "bytes": 7612,
+      "words": 1026,
+      "sha256": "58cad04d74b159d14b4147dc51d85425a1ae4a0be84ba828d630138af8e227d2"
+    },
+    {
+      "path": "FINAL_DECISION.md",
+      "bytes": 4476,
+      "words": 557,
+      "sha256": "91e093dd095ecc34426f22fb93b3bfbd898ca4fe4e50058adbf4a095b48d6871"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "bytes": 9419,
+      "words": 1036,
+      "sha256": "751b63cceade3ff8cb0a484c671a34d695133f54420dd11e25ed6959ac086d8b"
+    }
+  ],
+  "protected_files_checked": 370,
+  "protected_file_mismatches": [],
+  "previous_manifests": [
+    {
+      "path": "permission-boundary/research_submission/SHA256SUMS",
+      "entries_checked": 145,
+      "mismatches": []
+    },
+    {
+      "path": "permission-boundary/research_submission/DECISION_SHA256SUMS",
+      "entries_checked": 17,
+      "mismatches": []
+    },
+    {
+      "path": "permission-boundary/research_submission/CIV_SHA256SUMS",
+      "entries_checked": 11,
+      "mismatches": []
+    },
+    {
+      "path": "permission-boundary/research_submission/CIV_ORDERING_SHA256SUMS",
+      "entries_checked": 4,
+      "mismatches": []
+    },
+    {
+      "path": "permission-boundary/research_submission/CIV_GENERATION_SHA256SUMS",
+      "entries_checked": 5,
+      "mismatches": []
+    },
+    {
+      "path": "permission-boundary/research_submission/CIV_SEMANTIC_SHA256SUMS",
+      "entries_checked": 4,
+      "mismatches": []
+    },
+    {
+      "path": "permission-boundary/npb_neural_2/SHA256SUMS",
+      "entries_checked": 8,
+      "mismatches": []
+    },
+    {
+      "path": "permission-boundary/task_aligned_injection_research/SHA256SUMS",
+      "entries_checked": 13,
+      "mismatches": []
+    }
+  ],
+  "previous_manifest_entries_checked": 207,
+  "source_manifests": [
+    {
+      "manifest": "evidence/tab/retrievals.json",
+      "entries_checked": 100,
+      "mismatches": []
+    },
+    {
+      "manifest": "evidence/tab/hf_retrievals.json",
+      "entries_checked": 14,
+      "mismatches": []
+    },
+    {
+      "manifest": "evidence/replay_bipia/source_manifest.json",
+      "entries_checked": 27,
+      "mismatches": []
+    },
+    {
+      "manifest": "evidence/align_cbc/sha256_manifest.json",
+      "entries_checked": 14,
+      "mismatches": []
+    },
+    {
+      "manifest": "evidence/anchor400/retrieval.json",
+      "entries_checked": 3,
+      "mismatches": []
+    }
+  ],
+  "source_manifest_entries_checked": 158,
+  "status_after": " M .gitignore\n M permission-boundary/README.md\n?? permission-boundary/colab_support.py\n?? permission-boundary/npb_core/\n?? permission-boundary/npb_neural_2/\n?? permission-boundary/package_support_demo.py\n?? \"permission-boundary/research paper/NPB_Research_Journey_and_CIV_Explained.pdf\"\n?? permission-boundary/research_submission/\n?? permission-boundary/run_support_demo.py\n?? permission-boundary/task_aligned_artifact_audit/\n?? permission-boundary/task_aligned_injection_research/\n",
+  "only_new_status_entry": "permission-boundary/task_aligned_artifact_audit/",
+  "local_report_links_checked": 49,
+  "scope": "Static artifact audit only; no model inference, training, GPU use, benchmark execution, source modification, or old research edits. Preservation applies to the 370 snapshotted files, not a claimed byte-for-byte snapshot of every repository file.",
+  "decision": "INCONCLUSIVE; broad task-alignment and paired-comparison novelty rejected",
+  "checksum_policy": "SHA256SUMS generated after this file and covers all package files except SHA256SUMS itself."
+}

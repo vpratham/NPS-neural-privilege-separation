@@ -1,0 +1,13 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791797936.512582   12471 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791797939.217852   12471 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "results": "/content/npb-support-c675b9408920/results/model-1.5b/report.json",
+  "clean_task_success": false,
+  "security_checks_passed": true,
+  "hostile_cases": 17
+}

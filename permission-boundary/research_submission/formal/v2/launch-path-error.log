@@ -1,0 +1,4 @@
+TLC2 Version 2026.10.13.011403 (rev: 210df3a)
+Running breadth-first search Model-Checking with fp 97 and seed -4946448637182115823 with 1 worker on 8 cores with 1820MB heap and 64MB offheap memory [pid: 59648] (Mac OS X 26.6.2 aarch64, Eclipse Adoptium 17.0.20.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Error: TLC encountered the following error when trying to read the configuration file NPBBrokerMC.cfg:
+File not found.

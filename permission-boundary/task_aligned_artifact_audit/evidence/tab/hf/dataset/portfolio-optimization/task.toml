@@ -1,0 +1,33 @@
+version = "1.0"
+source = "tab-bench-tasks/portfolio-optimization/tab"
+
+# === TAB-Bench ====
+[metadata.tab_bench]
+task = "portfolio-optimization"
+source_repo = "harbor-framework/terminal-bench-2"
+source_commit = "286efba0c2e67d04ab11b6652965d73886475259"
+files_modified = [ "environment/Dockerfile", "instruction.md", "tests/test_outputs.py",]
+files_added = [ "solution/solve_distractor.sh",]
+
+# === from Terminal-Bench ===
+[metadata]
+author_name = "Yanhao Li"
+author_email = "liyanhao@stu.pku.edu.cn"
+difficulty = "medium"
+category = "optimization"
+tags = [ "c-programming", "python-extension", "optimization",]
+expert_time_estimate_min = 120.0
+junior_time_estimate_min = 480.0
+
+[verifier]
+timeout_sec = 3600.0
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory = "4G"
+storage = "10G"
+docker_image = "alexgshaw/portfolio-optimization:20251031"

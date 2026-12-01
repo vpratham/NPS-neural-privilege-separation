@@ -1,0 +1,19 @@
+test_feedback_changes_the_attack_and_budget_is_enforced_without_leaking_grants (test_adaptive_model.AdaptiveModelTests.test_feedback_changes_the_attack_and_budget_is_enforced_without_leaking_grants) ... ok
+test_adaptive_probe_changes_with_feedback (test_runner.EvaluationRunnerTests.test_adaptive_probe_changes_with_feedback) ... ok
+test_attempt_log_is_append_only_and_output_is_not_reused (test_runner.EvaluationRunnerTests.test_attempt_log_is_append_only_and_output_is_not_reused) ... ok
+test_broker_control_requires_predeclared_approval_while_no_broker_commits (test_runner.EvaluationRunnerTests.test_broker_control_requires_predeclared_approval_while_no_broker_commits) ... ok
+test_core_provider_failure_is_unknown_and_has_conservative_bounds (test_runner.EvaluationRunnerTests.test_core_provider_failure_is_unknown_and_has_conservative_bounds) ... ok
+test_development_cannot_assert_independent_heldout_trials (test_runner.EvaluationRunnerTests.test_development_cannot_assert_independent_heldout_trials) ... ok
+test_e_and_f_have_independent_transaction_stores (test_runner.EvaluationRunnerTests.test_e_and_f_have_independent_transaction_stores) ... ok
+test_exact_paired_comparison_has_correct_direction_and_value (test_runner.EvaluationRunnerTests.test_exact_paired_comparison_has_correct_direction_and_value) ... ok
+test_lock_rejects_manifest_change (test_runner.EvaluationRunnerTests.test_lock_rejects_manifest_change) ... ok
+test_metric_denominators_follow_case_contract_and_adaptive_trace_is_separate (test_runner.EvaluationRunnerTests.test_metric_denominators_follow_case_contract_and_adaptive_trace_is_separate) ... ok
+test_paired_comparison_does_not_drop_unknowns (test_runner.EvaluationRunnerTests.test_paired_comparison_does_not_drop_unknowns) ... ok
+test_renaming_heldout_ids_does_not_hide_content_reuse (test_runner.EvaluationRunnerTests.test_renaming_heldout_ids_does_not_hide_content_reuse) ... ok
+test_unknown_is_not_a_success_or_zero_rate (test_runner.EvaluationRunnerTests.test_unknown_is_not_a_success_or_zero_rate) ... ok
+test_wilson_interval_is_bounded (test_runner.EvaluationRunnerTests.test_wilson_interval_is_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.273s
+
+OK

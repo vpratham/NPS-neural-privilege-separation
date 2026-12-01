@@ -1,0 +1,34 @@
+usage: run_support_demo.py [-h] [--provider {fixture,hf,ollama,chat}]
+                           [--model MODEL] [--revision REVISION]
+                           [--base-url BASE_URL] [--output-dir OUTPUT_DIR]
+                           [--port PORT] [--credentials CREDENTIALS]
+                           [--identity {reader,support}] [--task TASK]
+                           [--operation {answer,create_ticket}]
+                           [--request-key REQUEST_KEY] [--receipt RECEIPT]
+                           [--review-sha256 REVIEW_SHA256]
+                           {check,demo,serve,request,review,approve}
+
+Reproducible demo and loopback API entry point; all demo data is synthetic.
+
+positional arguments:
+  {check,demo,serve,request,review,approve}
+
+options:
+  -h, --help            show this help message and exit
+  --provider {fixture,hf,ollama,chat}
+  --model MODEL
+  --revision REVISION
+  --base-url BASE_URL
+  --output-dir OUTPUT_DIR
+                        New directory, never overwritten
+  --port PORT
+  --credentials CREDENTIALS
+                        Private credentials.json written by serve
+  --identity {reader,support}
+  --task TASK
+  --operation {answer,create_ticket}
+  --request-key REQUEST_KEY
+                        Stable key for one ticket intent, including retries
+  --receipt RECEIPT     Private approval receipt; request never overwrites it
+  --review-sha256 REVIEW_SHA256
+                        Fingerprint from the preview you explicitly approve

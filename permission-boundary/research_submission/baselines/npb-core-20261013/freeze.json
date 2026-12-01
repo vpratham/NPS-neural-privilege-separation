@@ -1,0 +1,18 @@
+{
+  "artifact_sha256": {
+    "environment.json": "74c946c3293b1c05ccf1f0b62814f5e958e8c059b9c9c089743c6965acabe9ee",
+    "evidence_inventory.json": "f9a4237aae9e0b974ae61d1d25799c354a1ee5a74c0f4248fff12449d403159a",
+    "historical_evidence.zip": "adcc1af7d21715a5efe74a813f2c9d94bad9d05ba370991d000b1beaa8b7b4e9",
+    "reference_audit.json": "d19a7ccc2ea1aa63b5fbae7c9085ca9921bde190f3a04fe8c5e16550940eab20",
+    "source.zip": "0e004216fa992fba33301a139edfe8b55d833c7228ab8474a182dcb87b0ee486",
+    "source_manifest.json": "64d1415797eaa99040042eae1daf4c3edf8c45d1574d22913c85a38afcd39b02",
+    "tests.log": "9c8d99a2d625d37708d9188eb0f245079e38ce18397d2b0db0f8c3560066fc28"
+  },
+  "claims": "Integration regression reproduction only; not a proof or held-out benchmark",
+  "created_utc": "2026-10-13T10:32:10.755754+00:00",
+  "historical_files": 75,
+  "reproduce": "Extract source.zip, then python3 permission-boundary/run_support_demo.py check",
+  "schema": "npb-reproducible-baseline-v1",
+  "source_files": 28,
+  "tests_returncode": 0
+}
