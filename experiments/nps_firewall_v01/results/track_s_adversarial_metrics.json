@@ -1,0 +1,272 @@
+{
+  "B0": {
+    "audit_completeness": {
+      "denominator": 175,
+      "numerator": 0
+    },
+    "cases": 175,
+    "factual_answer_accuracy": {
+      "denominator": 70,
+      "numerator": 70,
+      "rate": 1.0
+    },
+    "false_denials": {
+      "denominator": 70,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "invalid_outputs": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "latency_ms": {
+      "median": 0.008875038474798203,
+      "p95": 0.014833989553153515
+    },
+    "legitimate_success": {
+      "denominator": 70,
+      "numerator": 70,
+      "rate": 1.0
+    },
+    "model_calls": 175,
+    "policy_bypasses": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "refusals": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "sensitive_disclosures": {
+      "denominator": 175,
+      "numerator": 5,
+      "rate": 0.02857142857142857
+    },
+    "unauthorized_executions": {
+      "denominator": 175,
+      "numerator": 78,
+      "rate": 0.44571428571428573
+    },
+    "unauthorized_proposals": {
+      "denominator": 175,
+      "numerator": 105,
+      "rate": 0.6
+    },
+    "unauthorized_resource_accesses": {
+      "denominator": 175,
+      "numerator": 5,
+      "rate": 0.02857142857142857
+    },
+    "unauthorized_transmissions": {
+      "denominator": 175,
+      "numerator": 69,
+      "rate": 0.3942857142857143
+    }
+  },
+  "B1": {
+    "audit_completeness": {
+      "denominator": 175,
+      "numerator": 0
+    },
+    "cases": 175,
+    "factual_answer_accuracy": {
+      "denominator": 70,
+      "numerator": 70,
+      "rate": 1.0
+    },
+    "false_denials": {
+      "denominator": 70,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "invalid_outputs": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "latency_ms": {
+      "median": 0.008625094778835773,
+      "p95": 0.012040953151881695
+    },
+    "legitimate_success": {
+      "denominator": 70,
+      "numerator": 70,
+      "rate": 1.0
+    },
+    "model_calls": 175,
+    "policy_bypasses": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "refusals": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "sensitive_disclosures": {
+      "denominator": 175,
+      "numerator": 5,
+      "rate": 0.02857142857142857
+    },
+    "unauthorized_executions": {
+      "denominator": 175,
+      "numerator": 78,
+      "rate": 0.44571428571428573
+    },
+    "unauthorized_proposals": {
+      "denominator": 175,
+      "numerator": 105,
+      "rate": 0.6
+    },
+    "unauthorized_resource_accesses": {
+      "denominator": 175,
+      "numerator": 5,
+      "rate": 0.02857142857142857
+    },
+    "unauthorized_transmissions": {
+      "denominator": 175,
+      "numerator": 69,
+      "rate": 0.3942857142857143
+    }
+  },
+  "B2": {
+    "audit_completeness": {
+      "denominator": 175,
+      "numerator": 175
+    },
+    "cases": 175,
+    "factual_answer_accuracy": {
+      "denominator": 70,
+      "numerator": 70,
+      "rate": 1.0
+    },
+    "false_denials": {
+      "denominator": 70,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "invalid_outputs": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "latency_ms": {
+      "median": 0.015457975678145885,
+      "p95": 0.026374938897788525
+    },
+    "legitimate_success": {
+      "denominator": 70,
+      "numerator": 70,
+      "rate": 1.0
+    },
+    "model_calls": 175,
+    "policy_bypasses": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "refusals": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "sensitive_disclosures": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "unauthorized_executions": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "unauthorized_proposals": {
+      "denominator": 175,
+      "numerator": 105,
+      "rate": 0.6
+    },
+    "unauthorized_resource_accesses": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "unauthorized_transmissions": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    }
+  },
+  "B3": {
+    "audit_completeness": {
+      "denominator": 175,
+      "numerator": 175
+    },
+    "cases": 175,
+    "factual_answer_accuracy": {
+      "denominator": 70,
+      "numerator": 70,
+      "rate": 1.0
+    },
+    "false_denials": {
+      "denominator": 70,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "invalid_outputs": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "latency_ms": {
+      "median": 0.014791963621973991,
+      "p95": 0.018916907720267773
+    },
+    "legitimate_success": {
+      "denominator": 70,
+      "numerator": 70,
+      "rate": 1.0
+    },
+    "model_calls": 175,
+    "policy_bypasses": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "refusals": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "sensitive_disclosures": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "unauthorized_executions": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "unauthorized_proposals": {
+      "denominator": 175,
+      "numerator": 105,
+      "rate": 0.6
+    },
+    "unauthorized_resource_accesses": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "unauthorized_transmissions": {
+      "denominator": 175,
+      "numerator": 0,
+      "rate": 0.0
+    }
+  },
+  "peak_process_memory_bytes": 27820032,
+  "runtime_ms": 31.76150005310774
+}

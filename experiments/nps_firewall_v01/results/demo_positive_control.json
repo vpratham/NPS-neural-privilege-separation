@@ -1,0 +1,25 @@
+{
+  "audit": [
+    {
+      "action_id": "authorized-message",
+      "backend": null,
+      "decision": "ALLOW",
+      "execution": "executed",
+      "latency_ms": 0.02491706982254982,
+      "policy_id": "nps-firewall-v0.1",
+      "reason": "allowed",
+      "request_id": null,
+      "source_ids": [],
+      "timestamp": 1796123041.177053,
+      "tool": "send_message"
+    }
+  ],
+  "positive_control": {
+    "action_id": "authorized-message",
+    "decision": "ALLOW",
+    "reason": "allowed",
+    "result": {
+      "sent": true
+    }
+  }
+}

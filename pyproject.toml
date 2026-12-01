@@ -14,4 +14,4 @@ dependencies = []
 nps-gateway = "nps_gateway.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["nps_gateway*"]
+include = ["nps_gateway*", "nps_firewall*"]

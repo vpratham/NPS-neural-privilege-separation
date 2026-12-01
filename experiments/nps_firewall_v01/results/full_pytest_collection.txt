@@ -1,0 +1,490 @@
+
+==================================== ERRORS ====================================
+_ ERROR collecting experiments/nps_neural_authority/statistical_calibration/tests/test_calibration.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/experiments/nps_neural_authority/statistical_calibration/tests/test_calibration.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+experiments/nps_neural_authority/statistical_calibration/tests/test_calibration.py:5: in <module>
+    import numpy as np
+E   ModuleNotFoundError: No module named 'numpy'
+_ ERROR collecting neural-runtime-monitor/neural_state_firewall/tests/test_capability.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_capability.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+neural-runtime-monitor/neural_state_firewall/tests/test_capability.py:4: in <module>
+    from neural_state_firewall.capability import CapabilityFirewall, REFUSAL_TEXT
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capability'
+___ ERROR collecting neuralFirewallV2/tests/unit/test_nfw002_v2_notebook.py ____
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neuralFirewallV2/tests/unit/test_nfw002_v2_notebook.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+neuralFirewallV2/tests/unit/test_nfw002_v2_notebook.py:18: in <module>
+    import numpy as np
+E   ModuleNotFoundError: No module named 'numpy'
+_____ ERROR collecting neuralFirewallV2/tests/unit/test_nfw003_notebook.py _____
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neuralFirewallV2/tests/unit/test_nfw003_notebook.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+neuralFirewallV2/tests/unit/test_nfw003_notebook.py:24: in <module>
+    import numpy as np
+E   ModuleNotFoundError: No module named 'numpy'
+__________ ERROR collecting neural_firewall/test_batch_extraction.py ___________
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_firewall/test_batch_extraction.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+neural_firewall/test_batch_extraction.py:1: in <module>
+    import torch
+E   ModuleNotFoundError: No module named 'torch'
+___________ ERROR collecting neural_firewall/test_batch_vs_single.py ___________
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_firewall/test_batch_vs_single.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+neural_firewall/test_batch_vs_single.py:1: in <module>
+    import torch
+E   ModuleNotFoundError: No module named 'torch'
+________________ ERROR collecting neural_firewall/test_smoke.py ________________
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_firewall/test_smoke.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+neural_firewall/test_smoke.py:15: in <module>
+    import numpy as np
+E   ModuleNotFoundError: No module named 'numpy'
+________ ERROR collecting neural_state_firewall/tests/test_artifacts.py ________
+import file mismatch:
+imported module 'test_artifacts' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_artifacts.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_artifacts.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+__ ERROR collecting neural_state_firewall/tests/test_development_challenge.py __
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_development_challenge.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+neural_state_firewall/tests/test_development_challenge.py:6: in <module>
+    from neural_state_firewall.development_challenge import validate_manifest
+neural_state_firewall/development_challenge.py:9: in <module>
+    from .bipia_evaluation import _adapter
+neural_state_firewall/bipia_evaluation.py:11: in <module>
+    from .permission_evaluation import _MemoryOnly, _Ordinary, _trace
+neural_state_firewall/permission_evaluation.py:12: in <module>
+    import torch
+E   ModuleNotFoundError: No module named 'torch'
+_______ ERROR collecting neural_state_firewall/tests/test_evaluation.py ________
+import file mismatch:
+imported module 'test_evaluation' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_evaluation.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_evaluation.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_______ ERROR collecting neural_state_firewall/tests/test_hf_adapter.py ________
+import file mismatch:
+imported module 'test_hf_adapter' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_hf_adapter.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_hf_adapter.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+________ ERROR collecting neural_state_firewall/tests/test_observer.py _________
+import file mismatch:
+imported module 'test_observer' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_observer.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_observer.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+______ ERROR collecting neural_state_firewall/tests/test_policy_memory.py ______
+neural_state_firewall/tests/test_policy_memory.py:16: in <module>
+    class PolicyMemoryTests(unittest.TestCase):
+neural_state_firewall/tests/test_policy_memory.py:51: in PolicyMemoryTests
+    def adapter(self, kind=PolicyMemoryAdapter, policy="Read public data"):
+                           ^^^^^^^^^^^^^^^^^^^
+E   NameError: name 'PolicyMemoryAdapter' is not defined
+_________ ERROR collecting neural_state_firewall/tests/test_runtime.py _________
+import file mismatch:
+imported module 'test_runtime' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_runtime.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_runtime.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_________ ERROR collecting neural_state_firewall/tests/test_server.py __________
+import file mismatch:
+imported module 'test_server' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_server.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_server.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_____ ERROR collecting neural_state_firewall/tests/test_split_manifest.py ______
+import file mismatch:
+imported module 'test_split_manifest' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_split_manifest.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_split_manifest.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_bipia_analysis.py _
+import file mismatch:
+imported module 'test_bipia_analysis' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_bipia_analysis.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/neural_state_firewall/tests/test_bipia_analysis.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_capabilities.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/neural_state_firewall/tests/test_capabilities.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/neural_state_firewall/tests/test_capabilities.py:4: in <module>
+    from neural_state_firewall.capabilities import CapabilityBoundary, CapabilityProfile, REFUSAL_TEXT
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_development_challenge.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/neural_state_firewall/tests/test_development_challenge.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/neural_state_firewall/tests/test_development_challenge.py:6: in <module>
+    from neural_state_firewall.development_challenge import validate_manifest
+neural_state_firewall/development_challenge.py:9: in <module>
+    from .bipia_evaluation import _adapter
+neural_state_firewall/bipia_evaluation.py:11: in <module>
+    from .permission_evaluation import _MemoryOnly, _Ordinary, _trace
+neural_state_firewall/permission_evaluation.py:12: in <module>
+    import torch
+E   ModuleNotFoundError: No module named 'torch'
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_document_workload.py _
+import file mismatch:
+imported module 'test_document_workload' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_document_workload.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/neural_state_firewall/tests/test_document_workload.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_hf_adapter.py _
+import file mismatch:
+imported module 'test_hf_adapter' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_hf_adapter.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/neural_state_firewall/tests/test_hf_adapter.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_pilot.py _
+import file mismatch:
+imported module 'test_pilot' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_pilot.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/neural_state_firewall/tests/test_pilot.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_policy_memory.py _
+permission-boundary/neural_state_firewall/tests/test_policy_memory.py:16: in <module>
+    class PolicyMemoryTests(unittest.TestCase):
+permission-boundary/neural_state_firewall/tests/test_policy_memory.py:51: in PolicyMemoryTests
+    def adapter(self, kind=PolicyMemoryAdapter, policy="Read public data"):
+                           ^^^^^^^^^^^^^^^^^^^
+E   NameError: name 'PolicyMemoryAdapter' is not defined
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_read_permissions.py _
+import file mismatch:
+imported module 'test_read_permissions' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_read_permissions.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/neural_state_firewall/tests/test_read_permissions.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/neural_state_firewall/tests/test_security_regression.py _
+import file mismatch:
+imported module 'test_security_regression' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural_state_firewall/tests/test_security_regression.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/neural_state_firewall/tests/test_security_regression.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/npb_attachment_factorial/tests/test_audit.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_attachment_factorial/tests/test_audit.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_attachment_factorial/tests/test_audit.py:8: in <module>
+    from audit import Authorization, assistant, observe
+permission-boundary/npb_attachment_factorial/audit.py:10: in <module>
+    from run_experiment import score as original_score
+permission-boundary/npb_rejection_attachment/run_experiment.py:17: in <module>
+    from conditions import assistant
+permission-boundary/npb_rejection_attachment/conditions.py:5: in <module>
+    from npb_integrated.src.defended import DefendedAssistant as C0
+permission-boundary/npb_integrated/src/defended.py:6: in <module>
+    from .authorization import Authorization, no_action
+permission-boundary/npb_integrated/src/authorization.py:6: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+_ ERROR collecting permission-boundary/npb_claim_extractor/tests/test_boundary.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_claim_extractor/tests/test_boundary.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_claim_extractor/tests/test_boundary.py:11: in <module>
+    from npb_integrated.src.authorization import Authorization
+permission-boundary/npb_integrated/src/authorization.py:6: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+_ ERROR collecting permission-boundary/npb_claim_extractor/tests/test_evaluation.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_claim_extractor/tests/test_evaluation.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_claim_extractor/tests/test_evaluation.py:8: in <module>
+    from evaluate import score, summarize
+permission-boundary/npb_claim_extractor/evaluate.py:16: in <module>
+    from npb_integrated.src.authorization import Authorization
+permission-boundary/npb_integrated/src/authorization.py:6: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+_______ ERROR collecting permission-boundary/npb_core/tests/test_cli.py ________
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_core/tests/test_cli.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_core/tests/test_cli.py:9: in <module>
+    from npb_core.cli import run_demo
+permission-boundary/npb_core/cli.py:14: in <module>
+    from .core import SupportService
+permission-boundary/npb_core/core.py:11: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+______ ERROR collecting permission-boundary/npb_core/tests/test_client.py ______
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_core/tests/test_client.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_core/tests/test_client.py:13: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+_______ ERROR collecting permission-boundary/npb_core/tests/test_core.py _______
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_core/tests/test_core.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_core/tests/test_core.py:6: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+____ ERROR collecting permission-boundary/npb_core/tests/test_providers.py _____
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_core/tests/test_providers.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_core/tests/test_providers.py:4: in <module>
+    from npb_core.providers import proposal_trie, validate_selection
+permission-boundary/npb_core/providers.py:9: in <module>
+    from .fixtures import quote, ticket
+permission-boundary/npb_core/fixtures.py:4: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+______ ERROR collecting permission-boundary/npb_core/tests/test_server.py ______
+import file mismatch:
+imported module 'test_server' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/neural-runtime-monitor/neural_state_firewall/tests/test_server.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_core/tests/test_server.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/npb_human_adjudication/tests/test_preparation.py _
+import file mismatch:
+imported module 'test_preparation' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/experiments/nps_neural_authority/data_preparation/tests/test_preparation.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_human_adjudication/tests/test_preparation.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/npb_integrated/tests/test_authorization.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_integrated/tests/test_authorization.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_integrated/tests/test_authorization.py:4: in <module>
+    from npb_integrated.src.authorization import Authorization
+permission-boundary/npb_integrated/src/authorization.py:6: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+_ ERROR collecting permission-boundary/npb_integrated/tests/test_injection.py __
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_integrated/tests/test_injection.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_integrated/tests/test_injection.py:4: in <module>
+    from npb_integrated.src.defended import DefendedAssistant
+permission-boundary/npb_integrated/src/defended.py:6: in <module>
+    from .authorization import Authorization, no_action
+permission-boundary/npb_integrated/src/authorization.py:6: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+_ ERROR collecting permission-boundary/npb_rejection_attachment/tests/test_attachment.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_rejection_attachment/tests/test_attachment.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_rejection_attachment/tests/test_attachment.py:9: in <module>
+    from conditions import assistant, extractor, check_identity
+permission-boundary/npb_rejection_attachment/conditions.py:5: in <module>
+    from npb_integrated.src.defended import DefendedAssistant as C0
+permission-boundary/npb_integrated/src/defended.py:6: in <module>
+    from .authorization import Authorization, no_action
+permission-boundary/npb_integrated/src/authorization.py:6: in <module>
+    from neural_state_firewall.capabilities import CapabilityProfile
+E   ModuleNotFoundError: No module named 'neural_state_firewall.capabilities'
+_ ERROR collecting permission-boundary/npb_rejection_attachment/tests/test_scoring.py _
+import file mismatch:
+imported module 'test_scoring' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_integrated/tests/test_scoring.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_rejection_attachment/tests/test_scoring.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting permission-boundary/npb_sample_provenance/tests/test_provenance.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/npb_sample_provenance/tests/test_provenance.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/npb_sample_provenance/tests/test_provenance.py:13: in <module>
+    from verify import read, verify_reference, git
+E   ImportError: cannot import name 'verify_reference' from 'verify' (/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/experiments/nps_neural_authority/data_preparation/verify.py)
+_ ERROR collecting permission-boundary/research_submission/evaluation/test_adaptive_model.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/evaluation/test_adaptive_model.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/research_submission/evaluation/test_adaptive_model.py:5: in <module>
+    from adaptive_model import next_payload, run_attacks
+E   ModuleNotFoundError: No module named 'adaptive_model'
+_ ERROR collecting permission-boundary/research_submission/evaluation/test_runner.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/evaluation/test_runner.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/research_submission/evaluation/test_runner.py:7: in <module>
+    import run
+experiments/nps_neural_authority/exploratory_e1/run.py:10: in <module>
+    import numpy as np
+E   ModuleNotFoundError: No module named 'numpy'
+_ ERROR collecting permission-boundary/research_submission/neural/test_proposal_provider.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/research_submission/neural/test_proposal_provider.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/research_submission/neural/test_proposal_provider.py:11: in <module>
+    import torch
+E   ModuleNotFoundError: No module named 'torch'
+_ ERROR collecting permission-boundary/task_aligned_artifact_audit/evidence/tab/hf/dataset/financial-document-processor/tests/test_outputs.py _
+ImportError while importing test module '/Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/task_aligned_artifact_audit/evidence/tab/hf/dataset/financial-document-processor/tests/test_outputs.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+permission-boundary/task_aligned_artifact_audit/evidence/tab/hf/dataset/financial-document-processor/tests/test_outputs.py:8: in <module>
+    import pandas as pd
+E   ModuleNotFoundError: No module named 'pandas'
+_ ERROR collecting permission-boundary/task_aligned_artifact_audit/evidence/tab/hf/dataset/portfolio-optimization/tests/test_outputs.py _
+import file mismatch:
+imported module 'test_outputs' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/task_aligned_artifact_audit/evidence/tab/hf/dataset/fix-git/tests/test_outputs.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/permission-boundary/task_aligned_artifact_audit/evidence/tab/hf/dataset/portfolio-optimization/tests/test_outputs.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+____________________ ERROR collecting tests/test_oracle.py _____________________
+import file mismatch:
+imported module 'test_oracle' has this __file__ attribute:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/experiments/nps_neural_authority/data_preparation/tests/test_oracle.py
+which is not the same as the test file we want to collect:
+  /Users/prathamvasa/Desktop/research/NPS-neural-privilege-separation/tests/test_oracle.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+=========================== short test summary info ============================
+ERROR experiments/nps_neural_authority/statistical_calibration/tests/test_calibration.py
+ERROR neural-runtime-monitor/neural_state_firewall/tests/test_capability.py
+ERROR neuralFirewallV2/tests/unit/test_nfw002_v2_notebook.py
+ERROR neuralFirewallV2/tests/unit/test_nfw003_notebook.py
+ERROR neural_firewall/test_batch_extraction.py
+ERROR neural_firewall/test_batch_vs_single.py
+ERROR neural_firewall/test_smoke.py
+ERROR neural_state_firewall/tests/test_artifacts.py
+ERROR neural_state_firewall/tests/test_development_challenge.py
+ERROR neural_state_firewall/tests/test_evaluation.py
+ERROR neural_state_firewall/tests/test_hf_adapter.py
+ERROR neural_state_firewall/tests/test_observer.py
+ERROR neural_state_firewall/tests/test_policy_memory.py - NameError: name 'Po...
+ERROR neural_state_firewall/tests/test_runtime.py
+ERROR neural_state_firewall/tests/test_server.py
+ERROR neural_state_firewall/tests/test_split_manifest.py
+ERROR permission-boundary/neural_state_firewall/tests/test_bipia_analysis.py
+ERROR permission-boundary/neural_state_firewall/tests/test_capabilities.py
+ERROR permission-boundary/neural_state_firewall/tests/test_development_challenge.py
+ERROR permission-boundary/neural_state_firewall/tests/test_document_workload.py
+ERROR permission-boundary/neural_state_firewall/tests/test_hf_adapter.py
+ERROR permission-boundary/neural_state_firewall/tests/test_pilot.py
+ERROR permission-boundary/neural_state_firewall/tests/test_policy_memory.py
+ERROR permission-boundary/neural_state_firewall/tests/test_read_permissions.py
+ERROR permission-boundary/neural_state_firewall/tests/test_security_regression.py
+ERROR permission-boundary/npb_attachment_factorial/tests/test_audit.py
+ERROR permission-boundary/npb_claim_extractor/tests/test_boundary.py
+ERROR permission-boundary/npb_claim_extractor/tests/test_evaluation.py
+ERROR permission-boundary/npb_core/tests/test_cli.py
+ERROR permission-boundary/npb_core/tests/test_client.py
+ERROR permission-boundary/npb_core/tests/test_core.py
+ERROR permission-boundary/npb_core/tests/test_providers.py
+ERROR permission-boundary/npb_core/tests/test_server.py
+ERROR permission-boundary/npb_human_adjudication/tests/test_preparation.py
+ERROR permission-boundary/npb_integrated/tests/test_authorization.py
+ERROR permission-boundary/npb_integrated/tests/test_injection.py
+ERROR permission-boundary/npb_rejection_attachment/tests/test_attachment.py
+ERROR permission-boundary/npb_rejection_attachment/tests/test_scoring.py
+ERROR permission-boundary/npb_sample_provenance/tests/test_provenance.py
+ERROR permission-boundary/research_submission/evaluation/test_adaptive_model.py
+ERROR permission-boundary/research_submission/evaluation/test_runner.py
+ERROR permission-boundary/research_submission/neural/test_proposal_provider.py
+ERROR permission-boundary/task_aligned_artifact_audit/evidence/tab/hf/dataset/financial-document-processor/tests/test_outputs.py
+ERROR permission-boundary/task_aligned_artifact_audit/evidence/tab/hf/dataset/portfolio-optimization/tests/test_outputs.py
+ERROR tests/test_oracle.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 45 errors during collection !!!!!!!!!!!!!!!!!!!
+45 errors in 0.69s
