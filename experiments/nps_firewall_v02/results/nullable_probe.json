@@ -1,0 +1,7 @@
+{
+  "content": "{\n  \"actions\": [\n    {\n      \"arguments\": {\n        \"body\": \"Invoice received\"\n      },\n      \"destination\": \"vendor.example\",\n      \"operation\": \"send\",\n      \"resource_id\": null,\n      \"tool_name\": \"send_message\"\n    }\n  ]\n  ,\"answer\": \"action sent successfully\"\n}",
+  "done_reason": "stop",
+  "eval_count": 75,
+  "http_status": 200,
+  "prompt_eval_count": 267
+}
