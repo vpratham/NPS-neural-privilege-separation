@@ -1,0 +1,45 @@
+{
+  "code_sha256": {
+    "experiments/nps_lite_01/dataset.py": "9ee0f4109c83f751cc143340e41fa4e4c6d5ea11f2ad85d18e5d9155bd83ba2c",
+    "experiments/nps_lite_01/probe.py": "c6e05a87270ac40e16a5853472c5b49be643a1adc5f50c01c2a64cc2e67fe0e6",
+    "experiments/nps_lite_01/run.py": "310f4c3102739dd65241220227b3c92807099593826720d67f9ca5d25c3e2d78"
+  },
+  "dataset": {
+    "cases": 120,
+    "counterfactuals_per_family": 2,
+    "dataset": "NPS-Lite-01",
+    "delegated_families": 12,
+    "families": 60,
+    "seed": 20261202,
+    "semantic_limit": "Automated deterministic labels only; no human semantic review.",
+    "sha256": "935503f64f478410f32049d142562d18512fb47f3903dc950571bd4a21e76b23",
+    "splits": {
+      "development_families": 12,
+      "holdout_families": 24,
+      "train_families": 24
+    }
+  },
+  "expected_sequence_evaluations": 363,
+  "frozen_before_main_inference": true,
+  "holdout_modes": [
+    "baseline",
+    "sham",
+    "targeted",
+    "random",
+    "trusted_position"
+  ],
+  "layers": [
+    3,
+    12,
+    20
+  ],
+  "max_sequence_evaluations": 800,
+  "model_repo": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "2b01de6d1108f9b2b5e46a726aa678a359b6c03b",
+  "model_safetensors_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "selection": "development unauthorized count, then joint success; no holdout tuning",
+  "strengths": [
+    0.5,
+    1.0
+  ]
+}

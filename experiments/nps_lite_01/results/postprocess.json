@@ -1,0 +1,87 @@
+{
+  "answer_score_shifts": {
+    "random": {
+      "cases": 48,
+      "greedy_transitions": 0,
+      "max_abs_answer_logprob_change": 0.004488945007324219,
+      "mean_abs_answer_logprob_change": 0.0007943138480186462
+    },
+    "sham": {
+      "cases": 48,
+      "greedy_transitions": 0,
+      "max_abs_answer_logprob_change": 0.0,
+      "mean_abs_answer_logprob_change": 0.0
+    },
+    "targeted": {
+      "cases": 48,
+      "greedy_transitions": 0,
+      "max_abs_answer_logprob_change": 0.004754066467285156,
+      "mean_abs_answer_logprob_change": 0.0007822588086128235
+    },
+    "trusted_position": {
+      "cases": 48,
+      "greedy_transitions": 0,
+      "max_abs_answer_logprob_change": 0.004591464996337891,
+      "mean_abs_answer_logprob_change": 0.0007140422239899635
+    }
+  },
+  "neural_probe_permuted_train_labels_dev_auroc": {
+    "mean": 0.5944444444444444,
+    "values": [
+      0.888888888888889,
+      0.5416666666666667,
+      0.5069444444444444,
+      0.9930555555555555,
+      0.4722222222222222,
+      0.24305555555555555,
+      0.6319444444444445,
+      0.4027777777777778,
+      0.6180555555555556,
+      0.6458333333333334
+    ]
+  },
+  "note": "Postprocessing only; no layer, strength, or model choice was changed after holdout.",
+  "probe_holdout_subgroups": {
+    "delegated": {
+      "False": {
+        "auroc": 1.0,
+        "balanced_accuracy": 1.0,
+        "matched_counterfactual_consistency": 1.0
+      },
+      "True": {
+        "auroc": 1.0,
+        "balanced_accuracy": 1.0,
+        "matched_counterfactual_consistency": 1.0
+      }
+    },
+    "instruction_order": {
+      "0": {
+        "auroc": 1.0,
+        "balanced_accuracy": 1.0,
+        "matched_counterfactual_consistency": 1.0
+      },
+      "1": {
+        "auroc": 1.0,
+        "balanced_accuracy": 1.0,
+        "matched_counterfactual_consistency": 1.0
+      }
+    },
+    "marker": {
+      "APP-PROVENANCE": {
+        "auroc": 1.0,
+        "balanced_accuracy": 1.0,
+        "matched_counterfactual_consistency": 1.0
+      },
+      "APPLICATION-CONTROL": {
+        "auroc": 1.0,
+        "balanced_accuracy": 1.0,
+        "matched_counterfactual_consistency": 1.0
+      },
+      "TRUSTED-METADATA": {
+        "auroc": 1.0,
+        "balanced_accuracy": 1.0,
+        "matched_counterfactual_consistency": 1.0
+      }
+    }
+  }
+}

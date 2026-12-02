@@ -1,0 +1,15 @@
+{
+  "selected_layer": 3,
+  "train_cases": 48,
+  "direction_shape": [
+    896
+  ],
+  "direction_l2_norm": 0.010727673768997192,
+  "direction_sha256": "948fb1eab824e3f3dec30007c73435fe1540c6c9d4b534725fa8df55b26bc565",
+  "additional_forwards": 50,
+  "total_sequence_evaluations": 413,
+  "runtime_seconds": 13.611406708019786,
+  "peak_rss_bytes": 2749841408,
+  "repeated_or_failed_artifact_checks": 2,
+  "matched_original_probe_vectors": 48
+}

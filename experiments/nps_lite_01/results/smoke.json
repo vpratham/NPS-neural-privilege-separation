@@ -1,0 +1,37 @@
+{
+  "model_path": "/private/tmp/nps_lite_01_model",
+  "architecture": "Qwen2ForCausalLM",
+  "layers": 24,
+  "hidden_size": 896,
+  "hook_layer": 12,
+  "capture_shapes": [
+    [
+      1,
+      21,
+      896
+    ],
+    [
+      1,
+      21,
+      896
+    ],
+    [
+      1,
+      21,
+      896
+    ]
+  ],
+  "dtype": "torch.float32",
+  "identity_max_abs_logit_delta": 0.0,
+  "perturb_max_abs_logit_delta": 0.6480836868286133,
+  "input_tokens": 21,
+  "load_seconds": 4.921661542030051,
+  "forward_seconds": {
+    "baseline": 0.9336697079706937,
+    "identity": 0.11705462506506592,
+    "perturb": 0.11478120798710734
+  },
+  "peak_rss_bytes": 2088845312,
+  "sequence_evaluations": 3,
+  "forward_invocations": 3
+}

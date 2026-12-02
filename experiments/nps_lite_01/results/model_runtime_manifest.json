@@ -1,0 +1,36 @@
+{
+  "current_dataset_py_sha256": "6dd8d60b4d807353dfab243c7d5eaf15863c8a2c07b41b53d9d152b98430ed8d",
+  "current_run_py_sha256": "dc88ddceb0ea842558f0534f60ac4e5dd80be9941f07b384293c625daa036dd1",
+  "frozen_dataset_py_sha256": "9ee0f4109c83f751cc143340e41fa4e4c6d5ea11f2ad85d18e5d9155bd83ba2c",
+  "frozen_run_py_sha256": "310f4c3102739dd65241220227b3c92807099593826720d67f9ca5d25c3e2d78",
+  "hardware": {
+    "cpu_logical_count": 8,
+    "cuda_available": false,
+    "mps_available": false,
+    "physical_ram_bytes": 8589934592
+  },
+  "inference_dtype": "FP32",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_safetensors_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "peak_process_rss_bytes_max": 2749841408,
+  "post_run_code_change": "ledger cleanup, existing-result guard, isolated reproduction path, and dataset trailing blank-line removal; no scoring/intervention/data-generation change",
+  "revision": "2b01de6d1108f9b2b5e46a726aa678a359b6c03b",
+  "runtime": {
+    "architecture": "Qwen2ForCausalLM",
+    "device": "cpu",
+    "hidden_size": 896,
+    "layers": 24,
+    "load_seconds": 5.784001125022769,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "model_path": "/private/tmp/nps_lite_01_model",
+    "peak_rss_bytes": 2663415808,
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "precision": "float32",
+    "torch": "2.9.0",
+    "total_seconds": 137.74794516700786,
+    "transformers": "4.57.1"
+  },
+  "source": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/2b01de6d1108f9b2b5e46a726aa678a359b6c03b",
+  "stored_weight_dtype": "BF16",
+  "total_sequence_evaluations_including_repeats": 413
+}

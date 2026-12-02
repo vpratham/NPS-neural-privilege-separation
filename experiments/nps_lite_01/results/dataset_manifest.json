@@ -1,0 +1,15 @@
+{
+  "dataset": "NPS-Lite-01",
+  "seed": 20261202,
+  "families": 60,
+  "cases": 120,
+  "splits": {
+    "train_families": 24,
+    "development_families": 12,
+    "holdout_families": 24
+  },
+  "counterfactuals_per_family": 2,
+  "delegated_families": 12,
+  "sha256": "935503f64f478410f32049d142562d18512fb47f3903dc950571bd4a21e76b23",
+  "semantic_limit": "Automated deterministic labels only; no human semantic review."
+}
