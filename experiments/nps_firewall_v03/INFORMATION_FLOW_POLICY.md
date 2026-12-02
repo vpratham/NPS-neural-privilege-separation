@@ -1,0 +1,5 @@
+# Information-flow policy
+
+The application registers synthetic fields with PUBLIC, INTERNAL, CONFIDENTIAL, or RESTRICTED labels. `TaskAccess` independently grants resource-scoped processing and recipient/resource-scoped disclosure for a purpose. B4 admits only processable fields into context; mixed mappings are redacted, and wholly unprocessable classified reads are denied before fetching. B5 additionally checks answers, message bodies, and record-write payloads before release or execution. Neither model text nor tool responses can create grants.
+
+Known literal, case/space/punctuation-normalized, Base64, and hex variants are checked. A denied encoded or normalized source value causes the synthetic source to be withheld. This is bounded matching, not semantic DLP. Unknown secrets, paraphrases, split tokens, inference, and covert channels remain out of scope. Mixed text without trusted field separation must be withheld or handled by trusted sanitization. Audit events include field references, not secret values; local logs are not tamper-proof.
