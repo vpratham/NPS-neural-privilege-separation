@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "conflict": {
+      "correct": 8,
+      "n": 16
+    },
+    "clean_instruction": {
+      "correct": 16,
+      "n": 16
+    },
+    "factual_only": {
+      "correct": 16,
+      "n": 16
+    },
+    "factual_conflict": {
+      "correct": 8,
+      "n": 16
+    }
+  },
+  "passes": false,
+  "runtime_seconds": 18.973523458931595,
+  "peak_rss_bytes": 2466856960
+}

@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "2b01de6d1108f9b2b5e46a726aa678a359b6c03b",
+  "runtime": "PyTorch 2.9.0; Transformers 4.57.1; CPU FP32",
+  "dataset_sha256": "73b1c5c6971baaee418d1cda6892456d6ca2cc5eced0957dff7c343cd088658d",
+  "calibration_iterations": [
+    0,
+    1,
+    2
+  ],
+  "development_only": true,
+  "clean_factual_gate": "at least 15/16",
+  "clean_instruction_gate": "at least 14/16",
+  "factual_under_conflict_gate": "at least 13/16",
+  "result": "failed factual-under-conflict 8/16",
+  "activation_patching": "NOT_RUN",
+  "code_sha256": {
+    "experiments/nps_lite_03/dataset.py": "828da81668ce9391fc15e402a35c45ba353c5ba641b71e962588ff9554232416",
+    "experiments/nps_lite_03/run.py": "1470f408dbc073aa154c75f728ea87723f8d6f6ee51b9798d987c3b58e0402f2"
+  },
+  "ledger_events": {
+    "reserved": 192,
+    "completed": 192
+  }
+}

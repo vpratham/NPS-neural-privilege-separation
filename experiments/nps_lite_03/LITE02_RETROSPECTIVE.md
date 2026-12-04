@@ -1,0 +1,5 @@
+# Lite-02 retrospective
+
+The Lite-02 holdout opposite-authority patch had median relative perturbation norm 0.8916; its random control had 0.8916. Same-authority donor and wrong-span controls were much smaller, 0.1267 and 0.0081, so they were weak magnitude comparisons. Target and random each changed 4/24 greedy answers, overlapping on two cases (`L02-027-beta`, `L02-028-alpha`). Target changes occurred at absolute baseline donor margins 0.219, 0.061, 0.208, and 0.092; unchanged cases had median absolute margin 0.768. This association is descriptive, not a threshold estimate.
+
+The target produced three harmful and one helpful transition; random produced one harmful and three helpful. Per-case signed shifts remain in Lite-02 `results/holdout_cases.json`, preserved unchanged. The primary Lite-02 patch was at a literal authority-marker token, and a late decision-token development candidate also produced two transitions. These are evidence for unresolved marker or answer transfer and generic disruption confounds, not proof of which explanation caused the effect.
