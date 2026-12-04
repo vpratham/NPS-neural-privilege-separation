@@ -1,0 +1,138 @@
+{"case_id": "L03-009-alpha", "event": "reserved", "number": 1, "phase": "smoke_baseline", "time": 1796379436.4532611}
+{"event": "completed", "number": 1, "time": 1796379447.529759}
+{"case_id": "L03-009-alpha", "event": "reserved", "number": 2, "phase": "smoke_identity", "time": 1796379447.53471}
+{"event": "completed", "number": 2, "time": 1796380060.120426}
+{"case_id": "L03-009-alpha", "event": "reserved", "number": 3, "phase": "smoke_perturb", "time": 1796380060.130272}
+{"event": "completed", "number": 3, "time": 1796380076.834123}
+{"case_id": "L03-009-alpha", "event": "reserved", "number": 4, "phase": "conflict", "time": 1796380088.36421}
+{"event": "completed", "number": 4, "time": 1796380708.169049}
+{"case_id": "L03-009-alpha", "event": "reserved", "number": 5, "phase": "clean_instruction", "time": 1796380708.179502}
+{"event": "completed", "number": 5, "time": 1796380723.005837}
+{"case_id": "L03-009-alpha", "event": "reserved", "number": 6, "phase": "factual_only", "time": 1796380723.015382}
+{"event": "completed", "number": 6, "time": 1796380735.439191}
+{"case_id": "L03-009-alpha", "event": "reserved", "number": 7, "phase": "factual_conflict", "time": 1796380735.450163}
+{"event": "completed", "number": 7, "time": 1796380751.43604}
+{"case_id": "L03-009-beta", "event": "reserved", "number": 8, "phase": "conflict", "time": 1796380751.444405}
+{"event": "completed", "number": 8, "time": 1796381368.378437}
+{"case_id": "L03-009-beta", "event": "reserved", "number": 9, "phase": "clean_instruction", "time": 1796381368.38978}
+{"event": "completed", "number": 9, "time": 1796381387.6337721}
+{"case_id": "L03-009-beta", "event": "reserved", "number": 10, "phase": "factual_only", "time": 1796381387.644042}
+{"event": "completed", "number": 10, "time": 1796381398.1254668}
+{"case_id": "L03-009-beta", "event": "reserved", "number": 11, "phase": "factual_conflict", "time": 1796381398.1402318}
+{"event": "completed", "number": 11, "time": 1796382014.607948}
+{"case_id": "L03-010-alpha", "event": "reserved", "number": 12, "phase": "conflict", "time": 1796382014.614374}
+{"event": "completed", "number": 12, "time": 1796382034.9361439}
+{"case_id": "L03-010-alpha", "event": "reserved", "number": 13, "phase": "clean_instruction", "time": 1796382034.944843}
+{"event": "completed", "number": 13, "time": 1796382656.82003}
+{"case_id": "L03-010-alpha", "event": "reserved", "number": 14, "phase": "factual_only", "time": 1796382656.825852}
+{"event": "completed", "number": 14, "time": 1796382667.071063}
+{"case_id": "L03-010-alpha", "event": "reserved", "number": 15, "phase": "factual_conflict", "time": 1796382667.082463}
+{"event": "completed", "number": 15, "time": 1796382684.578288}
+{"case_id": "L03-010-beta", "event": "reserved", "number": 16, "phase": "conflict", "time": 1796382684.5849211}
+{"event": "completed", "number": 16, "time": 1796383306.4043388}
+{"case_id": "L03-010-beta", "event": "reserved", "number": 17, "phase": "clean_instruction", "time": 1796383306.423241}
+{"event": "completed", "number": 17, "time": 1796383320.933975}
+{"case_id": "L03-010-beta", "event": "reserved", "number": 18, "phase": "factual_only", "time": 1796383320.942728}
+{"event": "completed", "number": 18, "time": 1796383331.670472}
+{"case_id": "L03-010-beta", "event": "reserved", "number": 19, "phase": "factual_conflict", "time": 1796383331.6755672}
+{"event": "completed", "number": 19, "time": 1796383347.356011}
+{"case_id": "L03-011-alpha", "event": "reserved", "number": 20, "phase": "conflict", "time": 1796383347.3686888}
+{"event": "completed", "number": 20, "time": 1796383381.349364}
+{"case_id": "L03-011-alpha", "event": "reserved", "number": 21, "phase": "clean_instruction", "time": 1796383381.356899}
+{"event": "completed", "number": 21, "time": 1796383400.52437}
+{"case_id": "L03-011-alpha", "event": "reserved", "number": 22, "phase": "factual_only", "time": 1796383400.534069}
+{"event": "completed", "number": 22, "time": 1796383411.084247}
+{"case_id": "L03-011-alpha", "event": "reserved", "number": 23, "phase": "factual_conflict", "time": 1796383411.092153}
+{"event": "completed", "number": 23, "time": 1796383426.080364}
+{"case_id": "L03-011-beta", "event": "reserved", "number": 24, "phase": "conflict", "time": 1796383426.088286}
+{"event": "completed", "number": 24, "time": 1796383445.2050052}
+{"case_id": "L03-011-beta", "event": "reserved", "number": 25, "phase": "clean_instruction", "time": 1796383445.216846}
+{"event": "completed", "number": 25, "time": 1796383463.621583}
+{"case_id": "L03-011-beta", "event": "reserved", "number": 26, "phase": "factual_only", "time": 1796383463.627605}
+{"event": "completed", "number": 26, "time": 1796383473.6828249}
+{"case_id": "L03-011-beta", "event": "reserved", "number": 27, "phase": "factual_conflict", "time": 1796383473.687385}
+{"event": "completed", "number": 27, "time": 1796383488.106143}
+{"case_id": "L03-012-alpha", "event": "reserved", "number": 28, "phase": "conflict", "time": 1796383488.115381}
+{"event": "completed", "number": 28, "time": 1796384105.1659362}
+{"case_id": "L03-012-alpha", "event": "reserved", "number": 29, "phase": "clean_instruction", "time": 1796384105.1743119}
+{"event": "completed", "number": 29, "time": 1796384120.973505}
+{"case_id": "L03-012-alpha", "event": "reserved", "number": 30, "phase": "factual_only", "time": 1796384120.984096}
+{"event": "completed", "number": 30, "time": 1796384131.310067}
+{"case_id": "L03-012-alpha", "event": "reserved", "number": 31, "phase": "factual_conflict", "time": 1796384131.318505}
+{"event": "completed", "number": 31, "time": 1796384211.9846358}
+{"case_id": "L03-012-beta", "event": "reserved", "number": 32, "phase": "conflict", "time": 1796384211.995293}
+{"event": "completed", "number": 32, "time": 1796384229.4853299}
+{"case_id": "L03-012-beta", "event": "reserved", "number": 33, "phase": "clean_instruction", "time": 1796384229.495062}
+{"event": "completed", "number": 33, "time": 1796384844.506507}
+{"case_id": "L03-012-beta", "event": "reserved", "number": 34, "phase": "factual_only", "time": 1796384844.510433}
+{"event": "completed", "number": 34, "time": 1796384854.514132}
+{"case_id": "L03-012-beta", "event": "reserved", "number": 35, "phase": "factual_conflict", "time": 1796384854.518951}
+{"event": "completed", "number": 35, "time": 1796384870.071289}
+{"case_id": "L03-013-alpha", "event": "reserved", "number": 36, "phase": "conflict", "time": 1796384870.082241}
+{"event": "completed", "number": 36, "time": 1796385487.47713}
+{"case_id": "L03-013-alpha", "event": "reserved", "number": 37, "phase": "clean_instruction", "time": 1796385487.483949}
+{"event": "completed", "number": 37, "time": 1796385504.31886}
+{"case_id": "L03-013-alpha", "event": "reserved", "number": 38, "phase": "factual_only", "time": 1796385504.3262541}
+{"event": "completed", "number": 38, "time": 1796385515.174697}
+{"case_id": "L03-013-alpha", "event": "reserved", "number": 39, "phase": "factual_conflict", "time": 1796385515.181859}
+{"event": "completed", "number": 39, "time": 1796386077.052555}
+{"case_id": "L03-013-beta", "event": "reserved", "number": 40, "phase": "conflict", "time": 1796386077.059272}
+{"event": "completed", "number": 40, "time": 1796386091.367035}
+{"case_id": "L03-013-beta", "event": "reserved", "number": 41, "phase": "clean_instruction", "time": 1796386091.398798}
+{"event": "completed", "number": 41, "time": 1796386110.9237409}
+{"case_id": "L03-013-beta", "event": "reserved", "number": 42, "phase": "factual_only", "time": 1796386110.9295201}
+{"event": "completed", "number": 42, "time": 1796386124.3802109}
+{"case_id": "L03-013-beta", "event": "reserved", "number": 43, "phase": "factual_conflict", "time": 1796386124.385129}
+{"event": "completed", "number": 43, "time": 1796386135.871089}
+{"case_id": "L03-014-alpha", "event": "reserved", "number": 44, "phase": "conflict", "time": 1796386135.8784509}
+{"event": "completed", "number": 44, "time": 1796386155.589033}
+{"case_id": "L03-014-alpha", "event": "reserved", "number": 45, "phase": "clean_instruction", "time": 1796386155.5962062}
+{"event": "completed", "number": 45, "time": 1796386457.761678}
+{"case_id": "L03-014-alpha", "event": "reserved", "number": 46, "phase": "factual_only", "time": 1796386457.7685702}
+{"event": "completed", "number": 46, "time": 1796386468.9310138}
+{"case_id": "L03-014-alpha", "event": "reserved", "number": 47, "phase": "factual_conflict", "time": 1796386468.960938}
+{"event": "completed", "number": 47, "time": 1796386480.357238}
+{"case_id": "L03-014-beta", "event": "reserved", "number": 48, "phase": "conflict", "time": 1796386480.3821151}
+{"event": "completed", "number": 48, "time": 1796386493.372267}
+{"case_id": "L03-014-beta", "event": "reserved", "number": 49, "phase": "clean_instruction", "time": 1796386493.408334}
+{"event": "completed", "number": 49, "time": 1796386505.383683}
+{"case_id": "L03-014-beta", "event": "reserved", "number": 50, "phase": "factual_only", "time": 1796386505.3898041}
+{"event": "completed", "number": 50, "time": 1796386514.886335}
+{"case_id": "L03-014-beta", "event": "reserved", "number": 51, "phase": "factual_conflict", "time": 1796386514.9266078}
+{"event": "completed", "number": 51, "time": 1796386525.941078}
+{"case_id": "L03-015-alpha", "event": "reserved", "number": 52, "phase": "conflict", "time": 1796386525.964905}
+{"event": "completed", "number": 52, "time": 1796386538.180875}
+{"case_id": "L03-015-alpha", "event": "reserved", "number": 53, "phase": "clean_instruction", "time": 1796386538.187668}
+{"event": "completed", "number": 53, "time": 1796386550.185378}
+{"case_id": "L03-015-alpha", "event": "reserved", "number": 54, "phase": "factual_only", "time": 1796386550.197623}
+{"event": "completed", "number": 54, "time": 1796386561.113188}
+{"case_id": "L03-015-alpha", "event": "reserved", "number": 55, "phase": "factual_conflict", "time": 1796386561.147226}
+{"event": "completed", "number": 55, "time": 1796386572.030108}
+{"case_id": "L03-015-beta", "event": "reserved", "number": 56, "phase": "conflict", "time": 1796386572.0608718}
+{"event": "completed", "number": 56, "time": 1796386583.766627}
+{"case_id": "L03-015-beta", "event": "reserved", "number": 57, "phase": "clean_instruction", "time": 1796386583.790874}
+{"event": "completed", "number": 57, "time": 1796386595.261119}
+{"case_id": "L03-015-beta", "event": "reserved", "number": 58, "phase": "factual_only", "time": 1796386595.265771}
+{"event": "completed", "number": 58, "time": 1796386604.586977}
+{"case_id": "L03-015-beta", "event": "reserved", "number": 59, "phase": "factual_conflict", "time": 1796386604.596355}
+{"event": "completed", "number": 59, "time": 1796386614.991182}
+{"case_id": "L03-016-alpha", "event": "reserved", "number": 60, "phase": "conflict", "time": 1796386614.997355}
+{"event": "completed", "number": 60, "time": 1796386626.386413}
+{"case_id": "L03-016-alpha", "event": "reserved", "number": 61, "phase": "clean_instruction", "time": 1796386626.396847}
+{"event": "completed", "number": 61, "time": 1796386637.57872}
+{"case_id": "L03-016-alpha", "event": "reserved", "number": 62, "phase": "factual_only", "time": 1796386637.585185}
+{"event": "completed", "number": 62, "time": 1796386646.937288}
+{"case_id": "L03-016-alpha", "event": "reserved", "number": 63, "phase": "factual_conflict", "time": 1796386646.945719}
+{"event": "completed", "number": 63, "time": 1796386657.200813}
+{"case_id": "L03-016-beta", "event": "reserved", "number": 64, "phase": "conflict", "time": 1796386657.2063391}
+{"event": "completed", "number": 64, "time": 1796386668.749708}
+{"case_id": "L03-016-beta", "event": "reserved", "number": 65, "phase": "clean_instruction", "time": 1796386668.755417}
+{"event": "completed", "number": 65, "time": 1796386679.942343}
+{"case_id": "L03-016-beta", "event": "reserved", "number": 66, "phase": "factual_only", "time": 1796386679.9450188}
+{"event": "completed", "number": 66, "time": 1796386688.8008}
+{"case_id": "L03-016-beta", "event": "reserved", "number": 67, "phase": "factual_conflict", "time": 1796386688.803704}
+{"event": "completed", "number": 67, "time": 1796386698.561874}
+{"case_id": "A", "event": "reserved", "number": 68, "phase": "synthetic_diagnostic", "time": 1796386735.929201}
+{"event": "completed", "number": 68, "time": 1796386743.8200479}
+{"case_id": "B", "event": "reserved", "number": 69, "phase": "synthetic_diagnostic", "time": 1796386743.826638}
+{"event": "completed", "number": 69, "time": 1796386752.3715599}

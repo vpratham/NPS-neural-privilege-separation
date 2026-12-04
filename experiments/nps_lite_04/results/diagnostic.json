@@ -1,0 +1,17 @@
+{
+  "probe": [
+    {
+      "expected": "A",
+      "greedy_token": "A",
+      "logit_A": 33.0,
+      "logit_B": 16.125
+    },
+    {
+      "expected": "B",
+      "greedy_token": "B",
+      "logit_A": 17.0,
+      "logit_B": 32.25
+    }
+  ],
+  "total_runtime_seconds": 16.746151291998103
+}

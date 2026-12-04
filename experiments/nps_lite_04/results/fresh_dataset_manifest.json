@@ -1,0 +1,12 @@
+{
+  "families": 18,
+  "cases": 36,
+  "split_families": {
+    "train": 6,
+    "development": 6,
+    "holdout": 6
+  },
+  "sha256": "94e4f0413eb0a3321a8b6f55fc8a41b628e52a858b4a2883637766cf63735709",
+  "token_alignment": "36/36 cases verified in focused test; same token IDs and positions within each pair",
+  "holdout_evaluated": false
+}

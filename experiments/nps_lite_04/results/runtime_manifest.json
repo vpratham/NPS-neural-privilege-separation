@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "safetensors_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "device": "CPU",
+  "precision": "BF16",
+  "torch": "2.9.0",
+  "transformers": "4.57.1",
+  "machine": "arm64",
+  "macos": "26.6.2",
+  "physical_ram_bytes": 8589934592,
+  "mps_available": false,
+  "peak_rss_bytes": 2435203072,
+  "sequences": 69,
+  "forward_invocations": 69,
+  "runtime_seconds": 928.503832208924
+}

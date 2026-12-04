@@ -1,0 +1,32 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "precision": "CPU BF16 selected from synthetic hook smoke before gate",
+  "sequence_cap": 1200,
+  "lite03_development_cases": "unchanged final iteration 2; 16 cases x four tasks",
+  "gates": {
+    "clean_factual": "15/16",
+    "clean_instruction": "14/16",
+    "factual_under_conflict": "13/16"
+  },
+  "fresh_dataset_sha256": "94e4f0413eb0a3321a8b6f55fc8a41b628e52a858b4a2883637766cf63735709",
+  "candidate_layers": [
+    3,
+    12,
+    20
+  ],
+  "candidate_relative_norms": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "primary_site": "aligned instruction span only; authority marker and final token excluded",
+  "stop_rule": "behavioral gate failure stops activation intervention",
+  "observed_gate": "8/16, 8/16, 8/16: FAIL",
+  "intervention_status": "NOT_RUN",
+  "holdout_status": "NOT_RUN",
+  "code_sha256": {
+    "experiments/nps_lite_04/run.py": "286b18879eabf01ed408fbbf944cf1218f7acc08e9af03c1f461f6627a7c3a11",
+    "experiments/nps_lite_04/dataset.py": "e2c802a9e167a1cd4edab53d25830ac7de1ea82dd184d8b8f44c36ce2789995a"
+  }
+}

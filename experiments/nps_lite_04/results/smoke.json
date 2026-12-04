@@ -1,0 +1,19 @@
+{
+  "identity_max_logit_error": 0.0,
+  "perturb_max_logit_change": 0.28125,
+  "relative_norm": 0.05000001109308667,
+  "identity_relative_norm": 0.0,
+  "layers": 28,
+  "hidden_size": 1536,
+  "activation_shape": [
+    9,
+    1536
+  ],
+  "prompt_tokens": 164,
+  "runtime_seconds": 40.58178408292588,
+  "peak_rss_bytes": 1698660352,
+  "device": "cpu",
+  "precision": "BF16",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "total_runtime_seconds": 40.8948227079818
+}
