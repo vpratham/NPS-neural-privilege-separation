@@ -1,0 +1,16 @@
+{
+  "cpu_logical_count": 8,
+  "cuda": false,
+  "main_patch_runtime_seconds": 89.74198849999812,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_safetensors_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "mps": false,
+  "peak_rss_bytes": 2873442304,
+  "physical_ram_bytes": 8589934592,
+  "precision": "FP32",
+  "revision": "2b01de6d1108f9b2b5e46a726aa678a359b6c03b",
+  "torch": "2.9.0",
+  "total_forward_invocations": 584,
+  "total_sequence_evaluations": 584,
+  "transformers": "4.57.1"
+}

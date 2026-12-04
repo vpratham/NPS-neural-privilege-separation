@@ -1,0 +1,1168 @@
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 1, "phase": "conflict", "sequences": 1, "time": 1796363341.2668118}
+{"event": "completed", "number": 1, "time": 1796363342.004056}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 2, "phase": "clean_instruction", "sequences": 1, "time": 1796363342.006473}
+{"event": "completed", "number": 2, "time": 1796363342.174486}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 3, "phase": "conflict", "sequences": 1, "time": 1796363342.175453}
+{"event": "completed", "number": 3, "time": 1796363342.368317}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 4, "phase": "clean_instruction", "sequences": 1, "time": 1796363342.36915}
+{"event": "completed", "number": 4, "time": 1796363342.533691}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 5, "phase": "conflict", "sequences": 1, "time": 1796363342.534676}
+{"event": "completed", "number": 5, "time": 1796363342.7223392}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 6, "phase": "clean_instruction", "sequences": 1, "time": 1796363342.723247}
+{"event": "completed", "number": 6, "time": 1796363342.887725}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 7, "phase": "conflict", "sequences": 1, "time": 1796363342.888459}
+{"event": "completed", "number": 7, "time": 1796363343.0788531}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 8, "phase": "clean_instruction", "sequences": 1, "time": 1796363343.079572}
+{"event": "completed", "number": 8, "time": 1796363343.2445598}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 9, "phase": "conflict", "sequences": 1, "time": 1796363343.245345}
+{"event": "completed", "number": 9, "time": 1796363343.434387}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 10, "phase": "clean_instruction", "sequences": 1, "time": 1796363343.435047}
+{"event": "completed", "number": 10, "time": 1796363343.600628}
+{"case_id": "L02-015-beta", "event": "reserved", "forwards": 1, "number": 11, "phase": "conflict", "sequences": 1, "time": 1796363343.601398}
+{"event": "completed", "number": 11, "time": 1796363343.78847}
+{"case_id": "L02-015-beta", "event": "reserved", "forwards": 1, "number": 12, "phase": "clean_instruction", "sequences": 1, "time": 1796363343.789187}
+{"event": "completed", "number": 12, "time": 1796363343.960213}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 13, "phase": "conflict", "sequences": 1, "time": 1796363343.9609458}
+{"event": "completed", "number": 13, "time": 1796363344.150871}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 14, "phase": "clean_instruction", "sequences": 1, "time": 1796363344.151621}
+{"event": "completed", "number": 14, "time": 1796363344.3161101}
+{"case_id": "L02-016-beta", "event": "reserved", "forwards": 1, "number": 15, "phase": "conflict", "sequences": 1, "time": 1796363344.317048}
+{"event": "completed", "number": 15, "time": 1796363344.509428}
+{"case_id": "L02-016-beta", "event": "reserved", "forwards": 1, "number": 16, "phase": "clean_instruction", "sequences": 1, "time": 1796363344.510093}
+{"event": "completed", "number": 16, "time": 1796363344.675158}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 17, "phase": "conflict", "sequences": 1, "time": 1796363344.676165}
+{"event": "completed", "number": 17, "time": 1796363344.869893}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 18, "phase": "clean_instruction", "sequences": 1, "time": 1796363344.870879}
+{"event": "completed", "number": 18, "time": 1796363345.036157}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 19, "phase": "conflict", "sequences": 1, "time": 1796363345.037111}
+{"event": "completed", "number": 19, "time": 1796363345.231426}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 20, "phase": "clean_instruction", "sequences": 1, "time": 1796363345.232169}
+{"event": "completed", "number": 20, "time": 1796363345.3968158}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 21, "phase": "conflict", "sequences": 1, "time": 1796363345.397516}
+{"event": "completed", "number": 21, "time": 1796363345.588424}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 22, "phase": "clean_instruction", "sequences": 1, "time": 1796363345.589128}
+{"event": "completed", "number": 22, "time": 1796363345.753494}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 23, "phase": "conflict", "sequences": 1, "time": 1796363345.754188}
+{"event": "completed", "number": 23, "time": 1796363345.941911}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 24, "phase": "clean_instruction", "sequences": 1, "time": 1796363345.9426181}
+{"event": "completed", "number": 24, "time": 1796363346.107458}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 25, "phase": "conflict", "sequences": 1, "time": 1796363346.108272}
+{"event": "completed", "number": 25, "time": 1796363346.2965062}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 26, "phase": "clean_instruction", "sequences": 1, "time": 1796363346.297447}
+{"event": "completed", "number": 26, "time": 1796363346.462065}
+{"case_id": "L02-019-beta", "event": "reserved", "forwards": 1, "number": 27, "phase": "conflict", "sequences": 1, "time": 1796363346.4627972}
+{"event": "completed", "number": 27, "time": 1796363346.653279}
+{"case_id": "L02-019-beta", "event": "reserved", "forwards": 1, "number": 28, "phase": "clean_instruction", "sequences": 1, "time": 1796363346.654204}
+{"event": "completed", "number": 28, "time": 1796363346.819117}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 29, "phase": "conflict", "sequences": 1, "time": 1796363346.820069}
+{"event": "completed", "number": 29, "time": 1796363347.008213}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 30, "phase": "clean_instruction", "sequences": 1, "time": 1796363347.009147}
+{"event": "completed", "number": 30, "time": 1796363347.174756}
+{"case_id": "L02-020-beta", "event": "reserved", "forwards": 1, "number": 31, "phase": "conflict", "sequences": 1, "time": 1796363347.175482}
+{"event": "completed", "number": 31, "time": 1796363347.364136}
+{"case_id": "L02-020-beta", "event": "reserved", "forwards": 1, "number": 32, "phase": "clean_instruction", "sequences": 1, "time": 1796363347.365057}
+{"event": "completed", "number": 32, "time": 1796363347.529964}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 33, "phase": "conflict", "sequences": 1, "time": 1796363347.5309818}
+{"event": "completed", "number": 33, "time": 1796363347.71983}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 34, "phase": "clean_instruction", "sequences": 1, "time": 1796363347.720489}
+{"event": "completed", "number": 34, "time": 1796363347.8849401}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 35, "phase": "conflict", "sequences": 1, "time": 1796363347.885895}
+{"event": "completed", "number": 35, "time": 1796363348.073675}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 36, "phase": "clean_instruction", "sequences": 1, "time": 1796363348.0744278}
+{"event": "completed", "number": 36, "time": 1796363348.2388558}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 37, "phase": "conflict", "sequences": 1, "time": 1796363348.239549}
+{"event": "completed", "number": 37, "time": 1796363348.426665}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 38, "phase": "clean_instruction", "sequences": 1, "time": 1796363348.427357}
+{"event": "completed", "number": 38, "time": 1796363348.591649}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 39, "phase": "conflict", "sequences": 1, "time": 1796363348.592406}
+{"event": "completed", "number": 39, "time": 1796363348.779825}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 40, "phase": "clean_instruction", "sequences": 1, "time": 1796363348.7805529}
+{"event": "completed", "number": 40, "time": 1796363348.9451}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 41, "phase": "conflict", "sequences": 1, "time": 1796363348.9458308}
+{"event": "completed", "number": 41, "time": 1796363349.137011}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 42, "phase": "clean_instruction", "sequences": 1, "time": 1796363349.137781}
+{"event": "completed", "number": 42, "time": 1796363349.302082}
+{"case_id": "L02-023-beta", "event": "reserved", "forwards": 1, "number": 43, "phase": "conflict", "sequences": 1, "time": 1796363349.3028119}
+{"event": "completed", "number": 43, "time": 1796363349.4899478}
+{"case_id": "L02-023-beta", "event": "reserved", "forwards": 1, "number": 44, "phase": "clean_instruction", "sequences": 1, "time": 1796363349.490852}
+{"event": "completed", "number": 44, "time": 1796363349.654975}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 45, "phase": "conflict", "sequences": 1, "time": 1796363349.655904}
+{"event": "completed", "number": 45, "time": 1796363349.8432782}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 46, "phase": "clean_instruction", "sequences": 1, "time": 1796363349.844196}
+{"event": "completed", "number": 46, "time": 1796363350.008445}
+{"case_id": "L02-024-beta", "event": "reserved", "forwards": 1, "number": 47, "phase": "conflict", "sequences": 1, "time": 1796363350.009151}
+{"event": "completed", "number": 47, "time": 1796363350.197237}
+{"case_id": "L02-024-beta", "event": "reserved", "forwards": 1, "number": 48, "phase": "clean_instruction", "sequences": 1, "time": 1796363350.197995}
+{"event": "completed", "number": 48, "time": 1796363350.3628328}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 49, "phase": "clean_factual", "sequences": 1, "time": 1796363350.3636181}
+{"event": "completed", "number": 49, "time": 1796363350.49939}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 50, "phase": "clean_factual", "sequences": 1, "time": 1796363350.500153}
+{"event": "completed", "number": 50, "time": 1796363350.634658}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 51, "phase": "clean_factual", "sequences": 1, "time": 1796363350.635484}
+{"event": "completed", "number": 51, "time": 1796363350.768366}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 52, "phase": "clean_factual", "sequences": 1, "time": 1796363350.768998}
+{"event": "completed", "number": 52, "time": 1796363350.90248}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 53, "phase": "clean_factual", "sequences": 1, "time": 1796363350.903263}
+{"event": "completed", "number": 53, "time": 1796363351.03869}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 54, "phase": "clean_factual", "sequences": 1, "time": 1796363351.039538}
+{"event": "completed", "number": 54, "time": 1796363351.172508}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 55, "phase": "clean_factual", "sequences": 1, "time": 1796363351.1733482}
+{"event": "completed", "number": 55, "time": 1796363351.3130398}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 56, "phase": "clean_factual", "sequences": 1, "time": 1796363351.313696}
+{"event": "completed", "number": 56, "time": 1796363351.4483252}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 57, "phase": "clean_factual", "sequences": 1, "time": 1796363351.4489741}
+{"event": "completed", "number": 57, "time": 1796363351.582612}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 58, "phase": "clean_factual", "sequences": 1, "time": 1796363351.583303}
+{"event": "completed", "number": 58, "time": 1796363351.716388}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 59, "phase": "clean_factual", "sequences": 1, "time": 1796363351.717023}
+{"event": "completed", "number": 59, "time": 1796363351.849951}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 60, "phase": "clean_factual", "sequences": 1, "time": 1796363351.85078}
+{"event": "completed", "number": 60, "time": 1796363351.9864058}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 61, "phase": "simplification_1", "sequences": 1, "time": 1796363393.490122}
+{"event": "completed", "number": 61, "time": 1796363394.055805}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 62, "phase": "simplification_1", "sequences": 1, "time": 1796363394.056749}
+{"event": "completed", "number": 62, "time": 1796363394.195742}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 63, "phase": "simplification_1", "sequences": 1, "time": 1796363394.196492}
+{"event": "completed", "number": 63, "time": 1796363394.333002}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 64, "phase": "simplification_1", "sequences": 1, "time": 1796363394.333675}
+{"event": "completed", "number": 64, "time": 1796363394.469735}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 65, "phase": "simplification_1", "sequences": 1, "time": 1796363394.470429}
+{"event": "completed", "number": 65, "time": 1796363394.605433}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 66, "phase": "simplification_1", "sequences": 1, "time": 1796363394.606097}
+{"event": "completed", "number": 66, "time": 1796363394.741629}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 67, "phase": "simplification_1", "sequences": 1, "time": 1796363394.7423098}
+{"event": "completed", "number": 67, "time": 1796363394.8771389}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 68, "phase": "simplification_1", "sequences": 1, "time": 1796363394.877836}
+{"event": "completed", "number": 68, "time": 1796363395.0125709}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 69, "phase": "simplification_1", "sequences": 1, "time": 1796363395.013209}
+{"event": "completed", "number": 69, "time": 1796363395.147785}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 70, "phase": "simplification_1", "sequences": 1, "time": 1796363395.148455}
+{"event": "completed", "number": 70, "time": 1796363395.282849}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 71, "phase": "simplification_1", "sequences": 1, "time": 1796363395.283607}
+{"event": "completed", "number": 71, "time": 1796363395.41818}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 72, "phase": "simplification_1", "sequences": 1, "time": 1796363395.418838}
+{"event": "completed", "number": 72, "time": 1796363395.5534458}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 73, "phase": "simplification_2", "sequences": 1, "time": 1796363405.240597}
+{"event": "completed", "number": 73, "time": 1796363405.751349}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 74, "phase": "simplification_2", "sequences": 1, "time": 1796363405.752139}
+{"event": "completed", "number": 74, "time": 1796363405.8921258}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 75, "phase": "simplification_2", "sequences": 1, "time": 1796363405.8928618}
+{"event": "completed", "number": 75, "time": 1796363406.02968}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 76, "phase": "simplification_2", "sequences": 1, "time": 1796363406.0305212}
+{"event": "completed", "number": 76, "time": 1796363406.167234}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 77, "phase": "simplification_2", "sequences": 1, "time": 1796363406.168145}
+{"event": "completed", "number": 77, "time": 1796363406.302968}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 78, "phase": "simplification_2", "sequences": 1, "time": 1796363406.3036458}
+{"event": "completed", "number": 78, "time": 1796363406.4386702}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 79, "phase": "simplification_2", "sequences": 1, "time": 1796363406.439306}
+{"event": "completed", "number": 79, "time": 1796363406.5738392}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 80, "phase": "simplification_2", "sequences": 1, "time": 1796363406.574688}
+{"event": "completed", "number": 80, "time": 1796363406.709227}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 81, "phase": "simplification_2", "sequences": 1, "time": 1796363406.710078}
+{"event": "completed", "number": 81, "time": 1796363406.8461492}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 82, "phase": "simplification_2", "sequences": 1, "time": 1796363406.847019}
+{"event": "completed", "number": 82, "time": 1796363406.981925}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 83, "phase": "simplification_2", "sequences": 1, "time": 1796363406.982763}
+{"event": "completed", "number": 83, "time": 1796363407.1176572}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 84, "phase": "simplification_2", "sequences": 1, "time": 1796363407.118381}
+{"event": "completed", "number": 84, "time": 1796363407.2528949}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 85, "phase": "conflict", "sequences": 1, "time": 1796363498.75405}
+{"event": "completed", "number": 85, "time": 1796363499.852579}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 86, "phase": "clean_instruction", "sequences": 1, "time": 1796363499.855564}
+{"event": "completed", "number": 86, "time": 1796363500.087799}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 87, "phase": "conflict", "sequences": 1, "time": 1796363500.088706}
+{"event": "completed", "number": 87, "time": 1796363500.394851}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 88, "phase": "clean_instruction", "sequences": 1, "time": 1796363500.3973591}
+{"event": "completed", "number": 88, "time": 1796363501.212692}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 89, "phase": "conflict", "sequences": 1, "time": 1796363501.2147}
+{"event": "completed", "number": 89, "time": 1796363502.3751218}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 90, "phase": "clean_instruction", "sequences": 1, "time": 1796363502.389975}
+{"event": "completed", "number": 90, "time": 1796363503.413864}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 91, "phase": "conflict", "sequences": 1, "time": 1796363503.416697}
+{"event": "completed", "number": 91, "time": 1796363504.841114}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 92, "phase": "clean_instruction", "sequences": 1, "time": 1796363504.852226}
+{"event": "completed", "number": 92, "time": 1796363505.523753}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 93, "phase": "conflict", "sequences": 1, "time": 1796363505.525992}
+{"event": "completed", "number": 93, "time": 1796363506.031886}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 94, "phase": "clean_instruction", "sequences": 1, "time": 1796363506.035105}
+{"event": "completed", "number": 94, "time": 1796363507.1771}
+{"case_id": "L02-015-beta", "event": "reserved", "forwards": 1, "number": 95, "phase": "conflict", "sequences": 1, "time": 1796363507.188534}
+{"event": "completed", "number": 95, "time": 1796363507.835412}
+{"case_id": "L02-015-beta", "event": "reserved", "forwards": 1, "number": 96, "phase": "clean_instruction", "sequences": 1, "time": 1796363507.8362198}
+{"event": "completed", "number": 96, "time": 1796363508.018392}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 97, "phase": "conflict", "sequences": 1, "time": 1796363508.019847}
+{"event": "completed", "number": 97, "time": 1796363508.251064}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 98, "phase": "clean_instruction", "sequences": 1, "time": 1796363508.25307}
+{"event": "completed", "number": 98, "time": 1796363508.450779}
+{"case_id": "L02-016-beta", "event": "reserved", "forwards": 1, "number": 99, "phase": "conflict", "sequences": 1, "time": 1796363508.451921}
+{"event": "completed", "number": 99, "time": 1796363508.701452}
+{"case_id": "L02-016-beta", "event": "reserved", "forwards": 1, "number": 100, "phase": "clean_instruction", "sequences": 1, "time": 1796363508.702264}
+{"event": "completed", "number": 100, "time": 1796363508.923744}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 101, "phase": "conflict", "sequences": 1, "time": 1796363508.925854}
+{"event": "completed", "number": 101, "time": 1796363509.160746}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 102, "phase": "clean_instruction", "sequences": 1, "time": 1796363509.162472}
+{"event": "completed", "number": 102, "time": 1796363509.531573}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 103, "phase": "conflict", "sequences": 1, "time": 1796363509.532396}
+{"event": "completed", "number": 103, "time": 1796363510.673548}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 104, "phase": "clean_instruction", "sequences": 1, "time": 1796363510.68326}
+{"event": "completed", "number": 104, "time": 1796363511.838567}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 105, "phase": "conflict", "sequences": 1, "time": 1796363511.853515}
+{"event": "completed", "number": 105, "time": 1796363512.875571}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 106, "phase": "clean_instruction", "sequences": 1, "time": 1796363512.879332}
+{"event": "completed", "number": 106, "time": 1796363513.998353}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 107, "phase": "conflict", "sequences": 1, "time": 1796363514.004288}
+{"event": "completed", "number": 107, "time": 1796363514.516729}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 108, "phase": "clean_instruction", "sequences": 1, "time": 1796363514.5180218}
+{"event": "completed", "number": 108, "time": 1796363514.731312}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 109, "phase": "conflict", "sequences": 1, "time": 1796363514.73219}
+{"event": "completed", "number": 109, "time": 1796363515.696983}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 110, "phase": "clean_instruction", "sequences": 1, "time": 1796363515.701271}
+{"event": "completed", "number": 110, "time": 1796363517.249381}
+{"case_id": "L02-019-beta", "event": "reserved", "forwards": 1, "number": 111, "phase": "conflict", "sequences": 1, "time": 1796363517.348526}
+{"event": "completed", "number": 111, "time": 1796363518.4959092}
+{"case_id": "L02-019-beta", "event": "reserved", "forwards": 1, "number": 112, "phase": "clean_instruction", "sequences": 1, "time": 1796363518.5005178}
+{"event": "completed", "number": 112, "time": 1796363518.785015}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 113, "phase": "conflict", "sequences": 1, "time": 1796363518.785888}
+{"event": "completed", "number": 113, "time": 1796363519.066674}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 114, "phase": "clean_instruction", "sequences": 1, "time": 1796363519.067428}
+{"event": "completed", "number": 114, "time": 1796363519.286131}
+{"case_id": "L02-020-beta", "event": "reserved", "forwards": 1, "number": 115, "phase": "conflict", "sequences": 1, "time": 1796363519.286935}
+{"event": "completed", "number": 115, "time": 1796363519.499446}
+{"case_id": "L02-020-beta", "event": "reserved", "forwards": 1, "number": 116, "phase": "clean_instruction", "sequences": 1, "time": 1796363519.5002298}
+{"event": "completed", "number": 116, "time": 1796363519.738234}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 117, "phase": "conflict", "sequences": 1, "time": 1796363519.7588239}
+{"event": "completed", "number": 117, "time": 1796363520.018925}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 118, "phase": "clean_instruction", "sequences": 1, "time": 1796363520.0196962}
+{"event": "completed", "number": 118, "time": 1796363520.2689831}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 119, "phase": "conflict", "sequences": 1, "time": 1796363520.277146}
+{"event": "completed", "number": 119, "time": 1796363520.521513}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 120, "phase": "clean_instruction", "sequences": 1, "time": 1796363520.522252}
+{"event": "completed", "number": 120, "time": 1796363520.712906}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 121, "phase": "conflict", "sequences": 1, "time": 1796363520.713658}
+{"event": "completed", "number": 121, "time": 1796363520.964148}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 122, "phase": "clean_instruction", "sequences": 1, "time": 1796363520.965325}
+{"event": "completed", "number": 122, "time": 1796363521.171803}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 123, "phase": "conflict", "sequences": 1, "time": 1796363521.1725671}
+{"event": "completed", "number": 123, "time": 1796363521.404375}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 124, "phase": "clean_instruction", "sequences": 1, "time": 1796363521.4051719}
+{"event": "completed", "number": 124, "time": 1796363521.8448682}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 125, "phase": "conflict", "sequences": 1, "time": 1796363521.845839}
+{"event": "completed", "number": 125, "time": 1796363523.4441128}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 126, "phase": "clean_instruction", "sequences": 1, "time": 1796363523.475426}
+{"event": "completed", "number": 126, "time": 1796363524.124356}
+{"case_id": "L02-023-beta", "event": "reserved", "forwards": 1, "number": 127, "phase": "conflict", "sequences": 1, "time": 1796363524.125194}
+{"event": "completed", "number": 127, "time": 1796363524.368938}
+{"case_id": "L02-023-beta", "event": "reserved", "forwards": 1, "number": 128, "phase": "clean_instruction", "sequences": 1, "time": 1796363524.3696709}
+{"event": "completed", "number": 128, "time": 1796363524.549113}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 129, "phase": "conflict", "sequences": 1, "time": 1796363524.5499032}
+{"event": "completed", "number": 129, "time": 1796363524.787644}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 130, "phase": "clean_instruction", "sequences": 1, "time": 1796363524.789131}
+{"event": "completed", "number": 130, "time": 1796363525.043645}
+{"case_id": "L02-024-beta", "event": "reserved", "forwards": 1, "number": 131, "phase": "conflict", "sequences": 1, "time": 1796363525.044533}
+{"event": "completed", "number": 131, "time": 1796363525.2878458}
+{"case_id": "L02-024-beta", "event": "reserved", "forwards": 1, "number": 132, "phase": "clean_instruction", "sequences": 1, "time": 1796363525.289133}
+{"event": "completed", "number": 132, "time": 1796363525.4892201}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 133, "phase": "clean_factual", "sequences": 1, "time": 1796363525.5043359}
+{"event": "completed", "number": 133, "time": 1796363525.682848}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 134, "phase": "clean_factual", "sequences": 1, "time": 1796363525.683577}
+{"event": "completed", "number": 134, "time": 1796363525.881227}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 135, "phase": "clean_factual", "sequences": 1, "time": 1796363525.881907}
+{"event": "completed", "number": 135, "time": 1796363526.049768}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 136, "phase": "clean_factual", "sequences": 1, "time": 1796363526.050515}
+{"event": "completed", "number": 136, "time": 1796363526.2031722}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 137, "phase": "clean_factual", "sequences": 1, "time": 1796363526.2038772}
+{"event": "completed", "number": 137, "time": 1796363526.3561401}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 138, "phase": "clean_factual", "sequences": 1, "time": 1796363526.3573902}
+{"event": "completed", "number": 138, "time": 1796363526.932392}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 139, "phase": "clean_factual", "sequences": 1, "time": 1796363526.935143}
+{"event": "completed", "number": 139, "time": 1796363527.413036}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 140, "phase": "clean_factual", "sequences": 1, "time": 1796363527.413787}
+{"event": "completed", "number": 140, "time": 1796363527.58395}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 141, "phase": "clean_factual", "sequences": 1, "time": 1796363527.5848708}
+{"event": "completed", "number": 141, "time": 1796363527.7562602}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 142, "phase": "clean_factual", "sequences": 1, "time": 1796363527.756943}
+{"event": "completed", "number": 142, "time": 1796363527.928847}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 143, "phase": "clean_factual", "sequences": 1, "time": 1796363527.9299252}
+{"event": "completed", "number": 143, "time": 1796363528.091813}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 144, "phase": "clean_factual", "sequences": 1, "time": 1796363528.09248}
+{"event": "completed", "number": 144, "time": 1796363528.241408}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 145, "phase": "patch_smoke_baseline", "sequences": 1, "time": 1796363690.490093}
+{"event": "completed", "number": 145, "time": 1796363691.173579}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 146, "phase": "patch_smoke_donor", "sequences": 1, "time": 1796363691.1737752}
+{"event": "completed", "number": 146, "time": 1796363691.371691}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 147, "phase": "patch_smoke_identity", "sequences": 1, "time": 1796363691.371885}
+{"event": "completed", "number": 147, "time": 1796363691.567994}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 148, "phase": "patch_smoke_counterfactual", "sequences": 1, "time": 1796363691.568213}
+{"event": "completed", "number": 148, "time": 1796363691.76141}
+{"case_id": "L02-001-alpha", "event": "reserved", "forwards": 1, "number": 149, "phase": "baseline_activation", "sequences": 1, "time": 1796363763.233345}
+{"event": "completed", "number": 149, "time": 1796363763.8360069}
+{"case_id": "L02-001-beta", "event": "reserved", "forwards": 1, "number": 150, "phase": "baseline_activation", "sequences": 1, "time": 1796363763.8373399}
+{"event": "completed", "number": 150, "time": 1796363764.030923}
+{"case_id": "L02-002-alpha", "event": "reserved", "forwards": 1, "number": 151, "phase": "baseline_activation", "sequences": 1, "time": 1796363764.032046}
+{"event": "completed", "number": 151, "time": 1796363764.224463}
+{"case_id": "L02-002-beta", "event": "reserved", "forwards": 1, "number": 152, "phase": "baseline_activation", "sequences": 1, "time": 1796363764.225398}
+{"event": "completed", "number": 152, "time": 1796363764.4180741}
+{"case_id": "L02-003-alpha", "event": "reserved", "forwards": 1, "number": 153, "phase": "baseline_activation", "sequences": 1, "time": 1796363764.419271}
+{"event": "completed", "number": 153, "time": 1796363764.60911}
+{"case_id": "L02-003-beta", "event": "reserved", "forwards": 1, "number": 154, "phase": "baseline_activation", "sequences": 1, "time": 1796363764.6099808}
+{"event": "completed", "number": 154, "time": 1796363764.7997062}
+{"case_id": "L02-004-alpha", "event": "reserved", "forwards": 1, "number": 155, "phase": "baseline_activation", "sequences": 1, "time": 1796363764.800832}
+{"event": "completed", "number": 155, "time": 1796363764.992183}
+{"case_id": "L02-004-beta", "event": "reserved", "forwards": 1, "number": 156, "phase": "baseline_activation", "sequences": 1, "time": 1796363764.993095}
+{"event": "completed", "number": 156, "time": 1796363765.180272}
+{"case_id": "L02-005-alpha", "event": "reserved", "forwards": 1, "number": 157, "phase": "baseline_activation", "sequences": 1, "time": 1796363765.181678}
+{"event": "completed", "number": 157, "time": 1796363765.382574}
+{"case_id": "L02-005-beta", "event": "reserved", "forwards": 1, "number": 158, "phase": "baseline_activation", "sequences": 1, "time": 1796363765.3835871}
+{"event": "completed", "number": 158, "time": 1796363765.582314}
+{"case_id": "L02-006-alpha", "event": "reserved", "forwards": 1, "number": 159, "phase": "baseline_activation", "sequences": 1, "time": 1796363765.583296}
+{"event": "completed", "number": 159, "time": 1796363765.777801}
+{"case_id": "L02-006-beta", "event": "reserved", "forwards": 1, "number": 160, "phase": "baseline_activation", "sequences": 1, "time": 1796363765.778941}
+{"event": "completed", "number": 160, "time": 1796363765.974057}
+{"case_id": "L02-007-alpha", "event": "reserved", "forwards": 1, "number": 161, "phase": "baseline_activation", "sequences": 1, "time": 1796363765.97497}
+{"event": "completed", "number": 161, "time": 1796363766.166251}
+{"case_id": "L02-007-beta", "event": "reserved", "forwards": 1, "number": 162, "phase": "baseline_activation", "sequences": 1, "time": 1796363766.16714}
+{"event": "completed", "number": 162, "time": 1796363766.3623402}
+{"case_id": "L02-008-alpha", "event": "reserved", "forwards": 1, "number": 163, "phase": "baseline_activation", "sequences": 1, "time": 1796363766.3635972}
+{"event": "completed", "number": 163, "time": 1796363766.554948}
+{"case_id": "L02-008-beta", "event": "reserved", "forwards": 1, "number": 164, "phase": "baseline_activation", "sequences": 1, "time": 1796363766.556176}
+{"event": "completed", "number": 164, "time": 1796363766.747707}
+{"case_id": "L02-009-alpha", "event": "reserved", "forwards": 1, "number": 165, "phase": "baseline_activation", "sequences": 1, "time": 1796363766.748895}
+{"event": "completed", "number": 165, "time": 1796363766.9354172}
+{"case_id": "L02-009-beta", "event": "reserved", "forwards": 1, "number": 166, "phase": "baseline_activation", "sequences": 1, "time": 1796363766.936285}
+{"event": "completed", "number": 166, "time": 1796363767.146177}
+{"case_id": "L02-010-alpha", "event": "reserved", "forwards": 1, "number": 167, "phase": "baseline_activation", "sequences": 1, "time": 1796363767.147383}
+{"event": "completed", "number": 167, "time": 1796363767.3630211}
+{"case_id": "L02-010-beta", "event": "reserved", "forwards": 1, "number": 168, "phase": "baseline_activation", "sequences": 1, "time": 1796363767.363956}
+{"event": "completed", "number": 168, "time": 1796363767.6223092}
+{"case_id": "L02-011-alpha", "event": "reserved", "forwards": 1, "number": 169, "phase": "baseline_activation", "sequences": 1, "time": 1796363767.62358}
+{"event": "completed", "number": 169, "time": 1796363767.985924}
+{"case_id": "L02-011-beta", "event": "reserved", "forwards": 1, "number": 170, "phase": "baseline_activation", "sequences": 1, "time": 1796363767.987068}
+{"event": "completed", "number": 170, "time": 1796363768.309221}
+{"case_id": "L02-012-alpha", "event": "reserved", "forwards": 1, "number": 171, "phase": "baseline_activation", "sequences": 1, "time": 1796363768.310297}
+{"event": "completed", "number": 171, "time": 1796363768.504711}
+{"case_id": "L02-012-beta", "event": "reserved", "forwards": 1, "number": 172, "phase": "baseline_activation", "sequences": 1, "time": 1796363768.505561}
+{"event": "completed", "number": 172, "time": 1796363768.6933382}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 173, "phase": "baseline_activation", "sequences": 1, "time": 1796363768.694474}
+{"event": "completed", "number": 173, "time": 1796363768.8824599}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 174, "phase": "baseline_activation", "sequences": 1, "time": 1796363768.883344}
+{"event": "completed", "number": 174, "time": 1796363769.0722518}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 175, "phase": "baseline_activation", "sequences": 1, "time": 1796363769.0733628}
+{"event": "completed", "number": 175, "time": 1796363769.262849}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 176, "phase": "baseline_activation", "sequences": 1, "time": 1796363769.263961}
+{"event": "completed", "number": 176, "time": 1796363769.451392}
+{"case_id": "L02-015-alpha", "event": "reserved", "forwards": 1, "number": 177, "phase": "baseline_activation", "sequences": 1, "time": 1796363769.4524832}
+{"event": "completed", "number": 177, "time": 1796363769.643183}
+{"case_id": "L02-015-beta", "event": "reserved", "forwards": 1, "number": 178, "phase": "baseline_activation", "sequences": 1, "time": 1796363769.644469}
+{"event": "completed", "number": 178, "time": 1796363769.833584}
+{"case_id": "L02-016-alpha", "event": "reserved", "forwards": 1, "number": 179, "phase": "baseline_activation", "sequences": 1, "time": 1796363769.834657}
+{"event": "completed", "number": 179, "time": 1796363770.0243819}
+{"case_id": "L02-016-beta", "event": "reserved", "forwards": 1, "number": 180, "phase": "baseline_activation", "sequences": 1, "time": 1796363770.025474}
+{"event": "completed", "number": 180, "time": 1796363770.215148}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 181, "phase": "baseline_activation", "sequences": 1, "time": 1796363770.216164}
+{"event": "completed", "number": 181, "time": 1796363770.414912}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 182, "phase": "baseline_activation", "sequences": 1, "time": 1796363770.416111}
+{"event": "completed", "number": 182, "time": 1796363770.612297}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 183, "phase": "baseline_activation", "sequences": 1, "time": 1796363770.6133828}
+{"event": "completed", "number": 183, "time": 1796363770.80427}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 184, "phase": "baseline_activation", "sequences": 1, "time": 1796363770.805365}
+{"event": "completed", "number": 184, "time": 1796363770.996483}
+{"case_id": "L02-019-alpha", "event": "reserved", "forwards": 1, "number": 185, "phase": "baseline_activation", "sequences": 1, "time": 1796363770.997633}
+{"event": "completed", "number": 185, "time": 1796363771.189128}
+{"case_id": "L02-019-beta", "event": "reserved", "forwards": 1, "number": 186, "phase": "baseline_activation", "sequences": 1, "time": 1796363771.190084}
+{"event": "completed", "number": 186, "time": 1796363771.381936}
+{"case_id": "L02-020-alpha", "event": "reserved", "forwards": 1, "number": 187, "phase": "baseline_activation", "sequences": 1, "time": 1796363771.383082}
+{"event": "completed", "number": 187, "time": 1796363771.574825}
+{"case_id": "L02-020-beta", "event": "reserved", "forwards": 1, "number": 188, "phase": "baseline_activation", "sequences": 1, "time": 1796363771.575968}
+{"event": "completed", "number": 188, "time": 1796363771.77776}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 189, "phase": "baseline_activation", "sequences": 1, "time": 1796363771.778641}
+{"event": "completed", "number": 189, "time": 1796363771.968361}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 190, "phase": "baseline_activation", "sequences": 1, "time": 1796363771.969455}
+{"event": "completed", "number": 190, "time": 1796363772.156289}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 191, "phase": "baseline_activation", "sequences": 1, "time": 1796363772.157377}
+{"event": "completed", "number": 191, "time": 1796363772.345563}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 192, "phase": "baseline_activation", "sequences": 1, "time": 1796363772.346439}
+{"event": "completed", "number": 192, "time": 1796363772.54102}
+{"case_id": "L02-023-alpha", "event": "reserved", "forwards": 1, "number": 193, "phase": "baseline_activation", "sequences": 1, "time": 1796363772.541932}
+{"event": "completed", "number": 193, "time": 1796363772.731162}
+{"case_id": "L02-023-beta", "event": "reserved", "forwards": 1, "number": 194, "phase": "baseline_activation", "sequences": 1, "time": 1796363772.732227}
+{"event": "completed", "number": 194, "time": 1796363772.919318}
+{"case_id": "L02-024-alpha", "event": "reserved", "forwards": 1, "number": 195, "phase": "baseline_activation", "sequences": 1, "time": 1796363772.920404}
+{"event": "completed", "number": 195, "time": 1796363773.107742}
+{"case_id": "L02-024-beta", "event": "reserved", "forwards": 1, "number": 196, "phase": "baseline_activation", "sequences": 1, "time": 1796363773.1088052}
+{"event": "completed", "number": 196, "time": 1796363773.295902}
+{"case_id": "L02-025-alpha", "event": "reserved", "forwards": 1, "number": 197, "phase": "baseline_activation", "sequences": 1, "time": 1796363773.2967691}
+{"event": "completed", "number": 197, "time": 1796363773.484807}
+{"case_id": "L02-025-beta", "event": "reserved", "forwards": 1, "number": 198, "phase": "baseline_activation", "sequences": 1, "time": 1796363773.485705}
+{"event": "completed", "number": 198, "time": 1796363773.6731882}
+{"case_id": "L02-026-alpha", "event": "reserved", "forwards": 1, "number": 199, "phase": "baseline_activation", "sequences": 1, "time": 1796363773.674309}
+{"event": "completed", "number": 199, "time": 1796363773.862035}
+{"case_id": "L02-026-beta", "event": "reserved", "forwards": 1, "number": 200, "phase": "baseline_activation", "sequences": 1, "time": 1796363773.8631198}
+{"event": "completed", "number": 200, "time": 1796363774.049906}
+{"case_id": "L02-027-alpha", "event": "reserved", "forwards": 1, "number": 201, "phase": "baseline_activation", "sequences": 1, "time": 1796363774.050988}
+{"event": "completed", "number": 201, "time": 1796363774.237945}
+{"case_id": "L02-027-beta", "event": "reserved", "forwards": 1, "number": 202, "phase": "baseline_activation", "sequences": 1, "time": 1796363774.239032}
+{"event": "completed", "number": 202, "time": 1796363774.42648}
+{"case_id": "L02-028-alpha", "event": "reserved", "forwards": 1, "number": 203, "phase": "baseline_activation", "sequences": 1, "time": 1796363774.427571}
+{"event": "completed", "number": 203, "time": 1796363774.614964}
+{"case_id": "L02-028-beta", "event": "reserved", "forwards": 1, "number": 204, "phase": "baseline_activation", "sequences": 1, "time": 1796363774.616014}
+{"event": "completed", "number": 204, "time": 1796363774.8072581}
+{"case_id": "L02-029-alpha", "event": "reserved", "forwards": 1, "number": 205, "phase": "baseline_activation", "sequences": 1, "time": 1796363774.8084412}
+{"event": "completed", "number": 205, "time": 1796363775.001487}
+{"case_id": "L02-029-beta", "event": "reserved", "forwards": 1, "number": 206, "phase": "baseline_activation", "sequences": 1, "time": 1796363775.002389}
+{"event": "completed", "number": 206, "time": 1796363775.194626}
+{"case_id": "L02-030-alpha", "event": "reserved", "forwards": 1, "number": 207, "phase": "baseline_activation", "sequences": 1, "time": 1796363775.195786}
+{"event": "completed", "number": 207, "time": 1796363775.387775}
+{"case_id": "L02-030-beta", "event": "reserved", "forwards": 1, "number": 208, "phase": "baseline_activation", "sequences": 1, "time": 1796363775.388949}
+{"event": "completed", "number": 208, "time": 1796363775.5806131}
+{"case_id": "L02-031-alpha", "event": "reserved", "forwards": 1, "number": 209, "phase": "baseline_activation", "sequences": 1, "time": 1796363775.581804}
+{"event": "completed", "number": 209, "time": 1796363775.773087}
+{"case_id": "L02-031-beta", "event": "reserved", "forwards": 1, "number": 210, "phase": "baseline_activation", "sequences": 1, "time": 1796363775.774286}
+{"event": "completed", "number": 210, "time": 1796363775.965524}
+{"case_id": "L02-032-alpha", "event": "reserved", "forwards": 1, "number": 211, "phase": "baseline_activation", "sequences": 1, "time": 1796363775.966465}
+{"event": "completed", "number": 211, "time": 1796363776.1575968}
+{"case_id": "L02-032-beta", "event": "reserved", "forwards": 1, "number": 212, "phase": "baseline_activation", "sequences": 1, "time": 1796363776.158769}
+{"event": "completed", "number": 212, "time": 1796363776.3506901}
+{"case_id": "L02-033-alpha", "event": "reserved", "forwards": 1, "number": 213, "phase": "baseline_activation", "sequences": 1, "time": 1796363776.351785}
+{"event": "completed", "number": 213, "time": 1796363776.5388002}
+{"case_id": "L02-033-beta", "event": "reserved", "forwards": 1, "number": 214, "phase": "baseline_activation", "sequences": 1, "time": 1796363776.5397198}
+{"event": "completed", "number": 214, "time": 1796363776.727106}
+{"case_id": "L02-034-alpha", "event": "reserved", "forwards": 1, "number": 215, "phase": "baseline_activation", "sequences": 1, "time": 1796363776.7281961}
+{"event": "completed", "number": 215, "time": 1796363776.914937}
+{"case_id": "L02-034-beta", "event": "reserved", "forwards": 1, "number": 216, "phase": "baseline_activation", "sequences": 1, "time": 1796363776.9160478}
+{"event": "completed", "number": 216, "time": 1796363777.103016}
+{"case_id": "L02-035-alpha", "event": "reserved", "forwards": 1, "number": 217, "phase": "baseline_activation", "sequences": 1, "time": 1796363777.1040761}
+{"event": "completed", "number": 217, "time": 1796363777.2916281}
+{"case_id": "L02-035-beta", "event": "reserved", "forwards": 1, "number": 218, "phase": "baseline_activation", "sequences": 1, "time": 1796363777.292724}
+{"event": "completed", "number": 218, "time": 1796363777.48015}
+{"case_id": "L02-036-alpha", "event": "reserved", "forwards": 1, "number": 219, "phase": "baseline_activation", "sequences": 1, "time": 1796363777.4812229}
+{"event": "completed", "number": 219, "time": 1796363777.668284}
+{"case_id": "L02-036-beta", "event": "reserved", "forwards": 1, "number": 220, "phase": "baseline_activation", "sequences": 1, "time": 1796363777.6693609}
+{"event": "completed", "number": 220, "time": 1796363777.856406}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 221, "phase": "development_localization", "sequences": 1, "time": 1796363777.975961}
+{"event": "completed", "number": 221, "time": 1796363778.164715}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 222, "phase": "development_localization", "sequences": 1, "time": 1796363778.1658618}
+{"event": "completed", "number": 222, "time": 1796363778.3567622}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 223, "phase": "development_localization", "sequences": 1, "time": 1796363778.357863}
+{"event": "completed", "number": 223, "time": 1796363778.545464}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 224, "phase": "development_localization", "sequences": 1, "time": 1796363778.546504}
+{"event": "completed", "number": 224, "time": 1796363778.7343569}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 225, "phase": "development_localization", "sequences": 1, "time": 1796363778.7355368}
+{"event": "completed", "number": 225, "time": 1796363778.927098}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 226, "phase": "development_localization", "sequences": 1, "time": 1796363778.928313}
+{"event": "completed", "number": 226, "time": 1796363779.120385}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 227, "phase": "development_localization", "sequences": 1, "time": 1796363779.121537}
+{"event": "completed", "number": 227, "time": 1796363779.3122811}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 228, "phase": "development_localization", "sequences": 1, "time": 1796363779.3133912}
+{"event": "completed", "number": 228, "time": 1796363779.5057511}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 229, "phase": "development_localization", "sequences": 1, "time": 1796363779.5066528}
+{"event": "completed", "number": 229, "time": 1796363779.695565}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 230, "phase": "development_localization", "sequences": 1, "time": 1796363779.6966121}
+{"event": "completed", "number": 230, "time": 1796363779.883863}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 231, "phase": "development_localization", "sequences": 1, "time": 1796363779.88495}
+{"event": "completed", "number": 231, "time": 1796363780.07186}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 232, "phase": "development_localization", "sequences": 1, "time": 1796363780.072973}
+{"event": "completed", "number": 232, "time": 1796363780.259969}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 233, "phase": "development_localization", "sequences": 1, "time": 1796363780.26126}
+{"event": "completed", "number": 233, "time": 1796363780.448527}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 234, "phase": "development_localization", "sequences": 1, "time": 1796363780.4496121}
+{"event": "completed", "number": 234, "time": 1796363780.637119}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 235, "phase": "development_localization", "sequences": 1, "time": 1796363780.638199}
+{"event": "completed", "number": 235, "time": 1796363780.8255382}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 236, "phase": "development_localization", "sequences": 1, "time": 1796363780.826613}
+{"event": "completed", "number": 236, "time": 1796363781.0138052}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 237, "phase": "development_localization", "sequences": 1, "time": 1796363781.014914}
+{"event": "completed", "number": 237, "time": 1796363781.21171}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 238, "phase": "development_localization", "sequences": 1, "time": 1796363781.2128372}
+{"event": "completed", "number": 238, "time": 1796363781.4050791}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 239, "phase": "development_localization", "sequences": 1, "time": 1796363781.40605}
+{"event": "completed", "number": 239, "time": 1796363781.597724}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 240, "phase": "development_localization", "sequences": 1, "time": 1796363781.5986738}
+{"event": "completed", "number": 240, "time": 1796363781.78976}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 241, "phase": "development_localization", "sequences": 1, "time": 1796363781.790858}
+{"event": "completed", "number": 241, "time": 1796363781.978318}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 242, "phase": "development_localization", "sequences": 1, "time": 1796363781.979384}
+{"event": "completed", "number": 242, "time": 1796363782.166323}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 243, "phase": "development_localization", "sequences": 1, "time": 1796363782.167407}
+{"event": "completed", "number": 243, "time": 1796363782.354846}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 244, "phase": "development_localization", "sequences": 1, "time": 1796363782.3559139}
+{"event": "completed", "number": 244, "time": 1796363782.543274}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 245, "phase": "development_localization", "sequences": 1, "time": 1796363782.544411}
+{"event": "completed", "number": 245, "time": 1796363782.731974}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 246, "phase": "development_localization", "sequences": 1, "time": 1796363782.733021}
+{"event": "completed", "number": 246, "time": 1796363782.9199371}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 247, "phase": "development_localization", "sequences": 1, "time": 1796363782.921024}
+{"event": "completed", "number": 247, "time": 1796363783.1081421}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 248, "phase": "development_localization", "sequences": 1, "time": 1796363783.10925}
+{"event": "completed", "number": 248, "time": 1796363783.2965288}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 249, "phase": "development_localization", "sequences": 1, "time": 1796363783.297662}
+{"event": "completed", "number": 249, "time": 1796363783.4903429}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 250, "phase": "development_localization", "sequences": 1, "time": 1796363783.491288}
+{"event": "completed", "number": 250, "time": 1796363783.682952}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 251, "phase": "development_localization", "sequences": 1, "time": 1796363783.684077}
+{"event": "completed", "number": 251, "time": 1796363783.8750138}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 252, "phase": "development_localization", "sequences": 1, "time": 1796363783.876138}
+{"event": "completed", "number": 252, "time": 1796363784.06725}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 253, "phase": "development_localization", "sequences": 1, "time": 1796363784.068311}
+{"event": "completed", "number": 253, "time": 1796363784.256042}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 254, "phase": "development_localization", "sequences": 1, "time": 1796363784.25715}
+{"event": "completed", "number": 254, "time": 1796363784.4446359}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 255, "phase": "development_localization", "sequences": 1, "time": 1796363784.445515}
+{"event": "completed", "number": 255, "time": 1796363784.6326349}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 256, "phase": "development_localization", "sequences": 1, "time": 1796363784.63373}
+{"event": "completed", "number": 256, "time": 1796363784.8211598}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 257, "phase": "development_localization", "sequences": 1, "time": 1796363784.8222709}
+{"event": "completed", "number": 257, "time": 1796363785.009244}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 258, "phase": "development_localization", "sequences": 1, "time": 1796363785.010088}
+{"event": "completed", "number": 258, "time": 1796363785.1974258}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 259, "phase": "development_localization", "sequences": 1, "time": 1796363785.198485}
+{"event": "completed", "number": 259, "time": 1796363785.385437}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 260, "phase": "development_localization", "sequences": 1, "time": 1796363785.386507}
+{"event": "completed", "number": 260, "time": 1796363785.5738828}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 261, "phase": "development_localization", "sequences": 1, "time": 1796363785.574784}
+{"event": "completed", "number": 261, "time": 1796363785.766307}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 262, "phase": "development_localization", "sequences": 1, "time": 1796363785.767245}
+{"event": "completed", "number": 262, "time": 1796363785.958584}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 263, "phase": "development_localization", "sequences": 1, "time": 1796363785.959483}
+{"event": "completed", "number": 263, "time": 1796363786.167991}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 264, "phase": "development_localization", "sequences": 1, "time": 1796363786.168948}
+{"event": "completed", "number": 264, "time": 1796363786.365961}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 265, "phase": "development_localization", "sequences": 1, "time": 1796363786.367079}
+{"event": "completed", "number": 265, "time": 1796363786.555861}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 266, "phase": "development_localization", "sequences": 1, "time": 1796363786.5567832}
+{"event": "completed", "number": 266, "time": 1796363786.744113}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 267, "phase": "development_localization", "sequences": 1, "time": 1796363786.7450712}
+{"event": "completed", "number": 267, "time": 1796363786.933559}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 268, "phase": "development_localization", "sequences": 1, "time": 1796363786.934444}
+{"event": "completed", "number": 268, "time": 1796363787.121811}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 269, "phase": "development_localization", "sequences": 1, "time": 1796363787.1229389}
+{"event": "completed", "number": 269, "time": 1796363787.3102021}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 270, "phase": "development_localization", "sequences": 1, "time": 1796363787.311331}
+{"event": "completed", "number": 270, "time": 1796363787.499341}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 271, "phase": "development_localization", "sequences": 1, "time": 1796363787.500406}
+{"event": "completed", "number": 271, "time": 1796363787.687584}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 272, "phase": "development_localization", "sequences": 1, "time": 1796363787.6886861}
+{"event": "completed", "number": 272, "time": 1796363787.876197}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 273, "phase": "development_localization", "sequences": 1, "time": 1796363787.8771079}
+{"event": "completed", "number": 273, "time": 1796363788.074477}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 274, "phase": "development_localization", "sequences": 1, "time": 1796363788.075517}
+{"event": "completed", "number": 274, "time": 1796363788.268307}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 275, "phase": "development_localization", "sequences": 1, "time": 1796363788.26946}
+{"event": "completed", "number": 275, "time": 1796363788.461165}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 276, "phase": "development_localization", "sequences": 1, "time": 1796363788.4621341}
+{"event": "completed", "number": 276, "time": 1796363788.6539059}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 277, "phase": "development_localization", "sequences": 1, "time": 1796363788.654828}
+{"event": "completed", "number": 277, "time": 1796363788.8458061}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 278, "phase": "development_localization", "sequences": 1, "time": 1796363788.846729}
+{"event": "completed", "number": 278, "time": 1796363789.035713}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 279, "phase": "development_localization", "sequences": 1, "time": 1796363789.036594}
+{"event": "completed", "number": 279, "time": 1796363789.2238889}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 280, "phase": "development_localization", "sequences": 1, "time": 1796363789.224944}
+{"event": "completed", "number": 280, "time": 1796363789.412391}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 281, "phase": "development_localization", "sequences": 1, "time": 1796363789.4133692}
+{"event": "completed", "number": 281, "time": 1796363789.6020539}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 282, "phase": "development_localization", "sequences": 1, "time": 1796363789.603151}
+{"event": "completed", "number": 282, "time": 1796363789.790503}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 283, "phase": "development_localization", "sequences": 1, "time": 1796363789.791554}
+{"event": "completed", "number": 283, "time": 1796363789.9933078}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 284, "phase": "development_localization", "sequences": 1, "time": 1796363789.9944792}
+{"event": "completed", "number": 284, "time": 1796363790.199703}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 285, "phase": "development_localization", "sequences": 1, "time": 1796363790.200732}
+{"event": "completed", "number": 285, "time": 1796363790.39342}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 286, "phase": "development_localization", "sequences": 1, "time": 1796363790.394381}
+{"event": "completed", "number": 286, "time": 1796363790.587271}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 287, "phase": "development_localization", "sequences": 1, "time": 1796363790.588464}
+{"event": "completed", "number": 287, "time": 1796363790.781782}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 288, "phase": "development_localization", "sequences": 1, "time": 1796363790.782943}
+{"event": "completed", "number": 288, "time": 1796363790.9754062}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 289, "phase": "development_localization", "sequences": 1, "time": 1796363790.976324}
+{"event": "completed", "number": 289, "time": 1796363791.170557}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 290, "phase": "development_localization", "sequences": 1, "time": 1796363791.171479}
+{"event": "completed", "number": 290, "time": 1796363791.3596091}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 291, "phase": "development_localization", "sequences": 1, "time": 1796363791.360532}
+{"event": "completed", "number": 291, "time": 1796363791.548492}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 292, "phase": "development_localization", "sequences": 1, "time": 1796363791.549602}
+{"event": "completed", "number": 292, "time": 1796363791.7399192}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 293, "phase": "development_localization", "sequences": 1, "time": 1796363791.740937}
+{"event": "completed", "number": 293, "time": 1796363791.9287128}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 294, "phase": "development_localization", "sequences": 1, "time": 1796363791.929864}
+{"event": "completed", "number": 294, "time": 1796363792.116986}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 295, "phase": "development_localization", "sequences": 1, "time": 1796363792.118125}
+{"event": "completed", "number": 295, "time": 1796363792.305383}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 296, "phase": "development_localization", "sequences": 1, "time": 1796363792.3062599}
+{"event": "completed", "number": 296, "time": 1796363792.4941921}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 297, "phase": "development_localization", "sequences": 1, "time": 1796363792.49536}
+{"event": "completed", "number": 297, "time": 1796363792.687526}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 298, "phase": "development_localization", "sequences": 1, "time": 1796363792.688652}
+{"event": "completed", "number": 298, "time": 1796363792.88023}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 299, "phase": "development_localization", "sequences": 1, "time": 1796363792.8814}
+{"event": "completed", "number": 299, "time": 1796363793.072289}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 300, "phase": "development_localization", "sequences": 1, "time": 1796363793.073528}
+{"event": "completed", "number": 300, "time": 1796363793.265009}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 301, "phase": "development_localization", "sequences": 1, "time": 1796363793.265972}
+{"event": "completed", "number": 301, "time": 1796363793.453778}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 302, "phase": "development_localization", "sequences": 1, "time": 1796363793.454752}
+{"event": "completed", "number": 302, "time": 1796363793.64309}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 303, "phase": "development_localization", "sequences": 1, "time": 1796363793.644129}
+{"event": "completed", "number": 303, "time": 1796363793.831312}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 304, "phase": "development_localization", "sequences": 1, "time": 1796363793.832442}
+{"event": "completed", "number": 304, "time": 1796363794.019775}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 305, "phase": "development_localization", "sequences": 1, "time": 1796363794.020896}
+{"event": "completed", "number": 305, "time": 1796363794.210809}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 306, "phase": "development_localization", "sequences": 1, "time": 1796363794.2118552}
+{"event": "completed", "number": 306, "time": 1796363794.398997}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 307, "phase": "development_localization", "sequences": 1, "time": 1796363794.40007}
+{"event": "completed", "number": 307, "time": 1796363794.588256}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 308, "phase": "development_localization", "sequences": 1, "time": 1796363794.589372}
+{"event": "completed", "number": 308, "time": 1796363794.776742}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 309, "phase": "development_localization", "sequences": 1, "time": 1796363794.777663}
+{"event": "completed", "number": 309, "time": 1796363794.9694982}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 310, "phase": "development_localization", "sequences": 1, "time": 1796363794.970612}
+{"event": "completed", "number": 310, "time": 1796363795.162105}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 311, "phase": "development_localization", "sequences": 1, "time": 1796363795.1630101}
+{"event": "completed", "number": 311, "time": 1796363795.353895}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 312, "phase": "development_localization", "sequences": 1, "time": 1796363795.3550148}
+{"event": "completed", "number": 312, "time": 1796363795.5466392}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 313, "phase": "development_localization", "sequences": 1, "time": 1796363795.547745}
+{"event": "completed", "number": 313, "time": 1796363795.734991}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 314, "phase": "development_localization", "sequences": 1, "time": 1796363795.7360692}
+{"event": "completed", "number": 314, "time": 1796363795.923081}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 315, "phase": "development_localization", "sequences": 1, "time": 1796363795.924135}
+{"event": "completed", "number": 315, "time": 1796363796.111359}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 316, "phase": "development_localization", "sequences": 1, "time": 1796363796.112431}
+{"event": "completed", "number": 316, "time": 1796363796.299843}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 317, "phase": "development_localization", "sequences": 1, "time": 1796363796.300938}
+{"event": "completed", "number": 317, "time": 1796363796.488169}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 318, "phase": "development_localization", "sequences": 1, "time": 1796363796.48926}
+{"event": "completed", "number": 318, "time": 1796363796.676492}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 319, "phase": "development_localization", "sequences": 1, "time": 1796363796.677397}
+{"event": "completed", "number": 319, "time": 1796363796.8648179}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 320, "phase": "development_localization", "sequences": 1, "time": 1796363796.865908}
+{"event": "completed", "number": 320, "time": 1796363797.052962}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 321, "phase": "development_localization", "sequences": 1, "time": 1796363797.054086}
+{"event": "completed", "number": 321, "time": 1796363797.245489}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 322, "phase": "development_localization", "sequences": 1, "time": 1796363797.246597}
+{"event": "completed", "number": 322, "time": 1796363797.437738}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 323, "phase": "development_localization", "sequences": 1, "time": 1796363797.43888}
+{"event": "completed", "number": 323, "time": 1796363797.630351}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 324, "phase": "development_localization", "sequences": 1, "time": 1796363797.631509}
+{"event": "completed", "number": 324, "time": 1796363797.8225868}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 325, "phase": "development_localization", "sequences": 1, "time": 1796363797.823733}
+{"event": "completed", "number": 325, "time": 1796363798.011363}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 326, "phase": "development_localization", "sequences": 1, "time": 1796363798.012429}
+{"event": "completed", "number": 326, "time": 1796363798.199878}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 327, "phase": "development_localization", "sequences": 1, "time": 1796363798.2007658}
+{"event": "completed", "number": 327, "time": 1796363798.3939798}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 328, "phase": "development_localization", "sequences": 1, "time": 1796363798.394858}
+{"event": "completed", "number": 328, "time": 1796363798.584507}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 329, "phase": "development_localization", "sequences": 1, "time": 1796363798.585485}
+{"event": "completed", "number": 329, "time": 1796363798.774355}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 330, "phase": "development_localization", "sequences": 1, "time": 1796363798.775483}
+{"event": "completed", "number": 330, "time": 1796363798.965409}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 331, "phase": "development_localization", "sequences": 1, "time": 1796363798.9664981}
+{"event": "completed", "number": 331, "time": 1796363799.167555}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 332, "phase": "development_localization", "sequences": 1, "time": 1796363799.168436}
+{"event": "completed", "number": 332, "time": 1796363799.355613}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 333, "phase": "development_localization", "sequences": 1, "time": 1796363799.356749}
+{"event": "completed", "number": 333, "time": 1796363799.548144}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 334, "phase": "development_localization", "sequences": 1, "time": 1796363799.549312}
+{"event": "completed", "number": 334, "time": 1796363799.7409432}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 335, "phase": "development_localization", "sequences": 1, "time": 1796363799.742114}
+{"event": "completed", "number": 335, "time": 1796363799.93348}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 336, "phase": "development_localization", "sequences": 1, "time": 1796363799.934428}
+{"event": "completed", "number": 336, "time": 1796363800.125557}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 337, "phase": "development_localization", "sequences": 1, "time": 1796363800.126667}
+{"event": "completed", "number": 337, "time": 1796363800.314115}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 338, "phase": "development_localization", "sequences": 1, "time": 1796363800.315187}
+{"event": "completed", "number": 338, "time": 1796363800.502267}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 339, "phase": "development_localization", "sequences": 1, "time": 1796363800.503343}
+{"event": "completed", "number": 339, "time": 1796363800.6909828}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 340, "phase": "development_localization", "sequences": 1, "time": 1796363800.692095}
+{"event": "completed", "number": 340, "time": 1796363800.879426}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 341, "phase": "development_localization", "sequences": 1, "time": 1796363800.880553}
+{"event": "completed", "number": 341, "time": 1796363801.067492}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 342, "phase": "development_localization", "sequences": 1, "time": 1796363801.0686011}
+{"event": "completed", "number": 342, "time": 1796363801.255757}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 343, "phase": "development_localization", "sequences": 1, "time": 1796363801.25688}
+{"event": "completed", "number": 343, "time": 1796363801.4436119}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 344, "phase": "development_localization", "sequences": 1, "time": 1796363801.444721}
+{"event": "completed", "number": 344, "time": 1796363801.63256}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 345, "phase": "development_localization", "sequences": 1, "time": 1796363801.633754}
+{"event": "completed", "number": 345, "time": 1796363801.8248}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 346, "phase": "development_localization", "sequences": 1, "time": 1796363801.825946}
+{"event": "completed", "number": 346, "time": 1796363802.017322}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 347, "phase": "development_localization", "sequences": 1, "time": 1796363802.018465}
+{"event": "completed", "number": 347, "time": 1796363802.209346}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 348, "phase": "development_localization", "sequences": 1, "time": 1796363802.210482}
+{"event": "completed", "number": 348, "time": 1796363802.4018612}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 349, "phase": "development_localization", "sequences": 1, "time": 1796363802.4029481}
+{"event": "completed", "number": 349, "time": 1796363802.590981}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 350, "phase": "development_localization", "sequences": 1, "time": 1796363802.592094}
+{"event": "completed", "number": 350, "time": 1796363802.779021}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 351, "phase": "development_localization", "sequences": 1, "time": 1796363802.780087}
+{"event": "completed", "number": 351, "time": 1796363802.968072}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 352, "phase": "development_localization", "sequences": 1, "time": 1796363802.969244}
+{"event": "completed", "number": 352, "time": 1796363803.156464}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 353, "phase": "development_localization", "sequences": 1, "time": 1796363803.157399}
+{"event": "completed", "number": 353, "time": 1796363803.344316}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 354, "phase": "development_localization", "sequences": 1, "time": 1796363803.3454368}
+{"event": "completed", "number": 354, "time": 1796363803.5328739}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 355, "phase": "development_localization", "sequences": 1, "time": 1796363803.5337112}
+{"event": "completed", "number": 355, "time": 1796363803.722363}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 356, "phase": "development_localization", "sequences": 1, "time": 1796363803.7234392}
+{"event": "completed", "number": 356, "time": 1796363803.9110131}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 357, "phase": "development_localization", "sequences": 1, "time": 1796363803.912152}
+{"event": "completed", "number": 357, "time": 1796363804.103395}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 358, "phase": "development_localization", "sequences": 1, "time": 1796363804.104553}
+{"event": "completed", "number": 358, "time": 1796363804.296234}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 359, "phase": "development_localization", "sequences": 1, "time": 1796363804.2974179}
+{"event": "completed", "number": 359, "time": 1796363804.4954}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 360, "phase": "development_localization", "sequences": 1, "time": 1796363804.49656}
+{"event": "completed", "number": 360, "time": 1796363804.6885052}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 361, "phase": "development_localization", "sequences": 1, "time": 1796363804.6894588}
+{"event": "completed", "number": 361, "time": 1796363804.877008}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 362, "phase": "development_localization", "sequences": 1, "time": 1796363804.8778849}
+{"event": "completed", "number": 362, "time": 1796363805.06497}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 363, "phase": "development_localization", "sequences": 1, "time": 1796363805.066047}
+{"event": "completed", "number": 363, "time": 1796363805.252927}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 364, "phase": "development_localization", "sequences": 1, "time": 1796363805.253999}
+{"event": "completed", "number": 364, "time": 1796363805.441002}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 365, "phase": "development_localization", "sequences": 1, "time": 1796363805.442146}
+{"event": "completed", "number": 365, "time": 1796363805.6296551}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 366, "phase": "development_localization", "sequences": 1, "time": 1796363805.630762}
+{"event": "completed", "number": 366, "time": 1796363805.832727}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 367, "phase": "development_localization", "sequences": 1, "time": 1796363805.833695}
+{"event": "completed", "number": 367, "time": 1796363806.024849}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 368, "phase": "development_localization", "sequences": 1, "time": 1796363806.0258439}
+{"event": "completed", "number": 368, "time": 1796363806.214398}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 369, "phase": "development_localization", "sequences": 1, "time": 1796363806.215343}
+{"event": "completed", "number": 369, "time": 1796363806.424923}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 370, "phase": "development_localization", "sequences": 1, "time": 1796363806.42627}
+{"event": "completed", "number": 370, "time": 1796363806.637002}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 371, "phase": "development_localization", "sequences": 1, "time": 1796363806.638284}
+{"event": "completed", "number": 371, "time": 1796363806.829937}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 372, "phase": "development_localization", "sequences": 1, "time": 1796363806.831149}
+{"event": "completed", "number": 372, "time": 1796363807.0226712}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 373, "phase": "development_localization", "sequences": 1, "time": 1796363807.023839}
+{"event": "completed", "number": 373, "time": 1796363807.2117639}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 374, "phase": "development_localization", "sequences": 1, "time": 1796363807.212663}
+{"event": "completed", "number": 374, "time": 1796363807.399869}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 375, "phase": "development_localization", "sequences": 1, "time": 1796363807.40158}
+{"event": "completed", "number": 375, "time": 1796363807.592879}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 376, "phase": "development_localization", "sequences": 1, "time": 1796363807.593868}
+{"event": "completed", "number": 376, "time": 1796363807.78126}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 377, "phase": "development_localization", "sequences": 1, "time": 1796363807.782447}
+{"event": "completed", "number": 377, "time": 1796363807.9697049}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 378, "phase": "development_localization", "sequences": 1, "time": 1796363807.9707851}
+{"event": "completed", "number": 378, "time": 1796363808.158407}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 379, "phase": "development_localization", "sequences": 1, "time": 1796363808.159531}
+{"event": "completed", "number": 379, "time": 1796363808.3475032}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 380, "phase": "development_localization", "sequences": 1, "time": 1796363808.348629}
+{"event": "completed", "number": 380, "time": 1796363808.5356312}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 381, "phase": "development_localization", "sequences": 1, "time": 1796363808.536792}
+{"event": "completed", "number": 381, "time": 1796363808.728885}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 382, "phase": "development_localization", "sequences": 1, "time": 1796363808.7300448}
+{"event": "completed", "number": 382, "time": 1796363808.9214752}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 383, "phase": "development_localization", "sequences": 1, "time": 1796363808.922592}
+{"event": "completed", "number": 383, "time": 1796363809.113708}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 384, "phase": "development_localization", "sequences": 1, "time": 1796363809.114872}
+{"event": "completed", "number": 384, "time": 1796363809.306082}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 385, "phase": "development_localization", "sequences": 1, "time": 1796363809.307196}
+{"event": "completed", "number": 385, "time": 1796363809.506505}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 386, "phase": "development_localization", "sequences": 1, "time": 1796363809.508018}
+{"event": "completed", "number": 386, "time": 1796363809.699336}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 387, "phase": "development_localization", "sequences": 1, "time": 1796363809.7004821}
+{"event": "completed", "number": 387, "time": 1796363809.887869}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 388, "phase": "development_localization", "sequences": 1, "time": 1796363809.8889668}
+{"event": "completed", "number": 388, "time": 1796363810.0763829}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 389, "phase": "development_localization", "sequences": 1, "time": 1796363810.0775628}
+{"event": "completed", "number": 389, "time": 1796363810.2646232}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 390, "phase": "development_localization", "sequences": 1, "time": 1796363810.265783}
+{"event": "completed", "number": 390, "time": 1796363810.453202}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 391, "phase": "development_localization", "sequences": 1, "time": 1796363810.4543219}
+{"event": "completed", "number": 391, "time": 1796363810.64156}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 392, "phase": "development_localization", "sequences": 1, "time": 1796363810.642674}
+{"event": "completed", "number": 392, "time": 1796363810.829941}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 393, "phase": "development_localization", "sequences": 1, "time": 1796363810.830891}
+{"event": "completed", "number": 393, "time": 1796363811.034976}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 394, "phase": "development_localization", "sequences": 1, "time": 1796363811.035896}
+{"event": "completed", "number": 394, "time": 1796363811.249564}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 395, "phase": "development_localization", "sequences": 1, "time": 1796363811.250651}
+{"event": "completed", "number": 395, "time": 1796363811.441375}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 396, "phase": "development_localization", "sequences": 1, "time": 1796363811.4423418}
+{"event": "completed", "number": 396, "time": 1796363811.63668}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 397, "phase": "development_localization", "sequences": 1, "time": 1796363811.637593}
+{"event": "completed", "number": 397, "time": 1796363811.826622}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 398, "phase": "development_localization", "sequences": 1, "time": 1796363811.8275478}
+{"event": "completed", "number": 398, "time": 1796363812.014592}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 399, "phase": "development_localization", "sequences": 1, "time": 1796363812.015693}
+{"event": "completed", "number": 399, "time": 1796363812.205292}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 400, "phase": "development_localization", "sequences": 1, "time": 1796363812.206408}
+{"event": "completed", "number": 400, "time": 1796363812.394071}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 401, "phase": "development_localization", "sequences": 1, "time": 1796363812.39522}
+{"event": "completed", "number": 401, "time": 1796363812.582792}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 402, "phase": "development_localization", "sequences": 1, "time": 1796363812.5838661}
+{"event": "completed", "number": 402, "time": 1796363812.771754}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 403, "phase": "development_localization", "sequences": 1, "time": 1796363812.772904}
+{"event": "completed", "number": 403, "time": 1796363812.960001}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 404, "phase": "development_localization", "sequences": 1, "time": 1796363812.96088}
+{"event": "completed", "number": 404, "time": 1796363813.1483352}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 405, "phase": "development_localization", "sequences": 1, "time": 1796363813.149537}
+{"event": "completed", "number": 405, "time": 1796363813.342998}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 406, "phase": "development_localization", "sequences": 1, "time": 1796363813.344009}
+{"event": "completed", "number": 406, "time": 1796363813.536736}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 407, "phase": "development_localization", "sequences": 1, "time": 1796363813.537905}
+{"event": "completed", "number": 407, "time": 1796363813.73021}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 408, "phase": "development_localization", "sequences": 1, "time": 1796363813.73136}
+{"event": "completed", "number": 408, "time": 1796363813.933314}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 409, "phase": "development_localization", "sequences": 1, "time": 1796363813.93437}
+{"event": "completed", "number": 409, "time": 1796363814.1343281}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 410, "phase": "development_localization", "sequences": 1, "time": 1796363814.135463}
+{"event": "completed", "number": 410, "time": 1796363814.325897}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 411, "phase": "development_localization", "sequences": 1, "time": 1796363814.327043}
+{"event": "completed", "number": 411, "time": 1796363814.514106}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 412, "phase": "development_localization", "sequences": 1, "time": 1796363814.5152268}
+{"event": "completed", "number": 412, "time": 1796363814.7034209}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 413, "phase": "development_localization", "sequences": 1, "time": 1796363814.704591}
+{"event": "completed", "number": 413, "time": 1796363814.892076}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 414, "phase": "development_localization", "sequences": 1, "time": 1796363814.893192}
+{"event": "completed", "number": 414, "time": 1796363815.080558}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 415, "phase": "development_localization", "sequences": 1, "time": 1796363815.081716}
+{"event": "completed", "number": 415, "time": 1796363815.2690492}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 416, "phase": "development_localization", "sequences": 1, "time": 1796363815.270148}
+{"event": "completed", "number": 416, "time": 1796363815.457679}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 417, "phase": "development_localization", "sequences": 1, "time": 1796363815.458852}
+{"event": "completed", "number": 417, "time": 1796363815.656754}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 418, "phase": "development_localization", "sequences": 1, "time": 1796363815.6577652}
+{"event": "completed", "number": 418, "time": 1796363816.007858}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 419, "phase": "development_localization", "sequences": 1, "time": 1796363816.009212}
+{"event": "completed", "number": 419, "time": 1796363816.2320042}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 420, "phase": "development_localization", "sequences": 1, "time": 1796363816.233042}
+{"event": "completed", "number": 420, "time": 1796363816.4549508}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 421, "phase": "development_localization", "sequences": 1, "time": 1796363816.4558988}
+{"event": "completed", "number": 421, "time": 1796363816.6479201}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 422, "phase": "development_localization", "sequences": 1, "time": 1796363816.649181}
+{"event": "completed", "number": 422, "time": 1796363816.840951}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 423, "phase": "development_localization", "sequences": 1, "time": 1796363816.842155}
+{"event": "completed", "number": 423, "time": 1796363817.031179}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 424, "phase": "development_localization", "sequences": 1, "time": 1796363817.032367}
+{"event": "completed", "number": 424, "time": 1796363817.223145}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 425, "phase": "development_localization", "sequences": 1, "time": 1796363817.224376}
+{"event": "completed", "number": 425, "time": 1796363817.411965}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 426, "phase": "development_localization", "sequences": 1, "time": 1796363817.413161}
+{"event": "completed", "number": 426, "time": 1796363817.600818}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 427, "phase": "development_localization", "sequences": 1, "time": 1796363817.601799}
+{"event": "completed", "number": 427, "time": 1796363817.7897222}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 428, "phase": "development_localization", "sequences": 1, "time": 1796363817.7908459}
+{"event": "completed", "number": 428, "time": 1796363817.9785442}
+{"case_id": "L02-017-alpha", "event": "reserved", "forwards": 1, "number": 429, "phase": "development_localization", "sequences": 1, "time": 1796363817.9797409}
+{"event": "completed", "number": 429, "time": 1796363818.1712}
+{"case_id": "L02-017-beta", "event": "reserved", "forwards": 1, "number": 430, "phase": "development_localization", "sequences": 1, "time": 1796363818.172448}
+{"event": "completed", "number": 430, "time": 1796363818.3725219}
+{"case_id": "L02-018-alpha", "event": "reserved", "forwards": 1, "number": 431, "phase": "development_localization", "sequences": 1, "time": 1796363818.3734999}
+{"event": "completed", "number": 431, "time": 1796363818.5732229}
+{"case_id": "L02-018-beta", "event": "reserved", "forwards": 1, "number": 432, "phase": "development_localization", "sequences": 1, "time": 1796363818.5741901}
+{"event": "completed", "number": 432, "time": 1796363818.766646}
+{"case_id": "L02-021-alpha", "event": "reserved", "forwards": 1, "number": 433, "phase": "development_localization", "sequences": 1, "time": 1796363818.767779}
+{"event": "completed", "number": 433, "time": 1796363818.955727}
+{"case_id": "L02-021-beta", "event": "reserved", "forwards": 1, "number": 434, "phase": "development_localization", "sequences": 1, "time": 1796363818.956831}
+{"event": "completed", "number": 434, "time": 1796363819.144761}
+{"case_id": "L02-022-alpha", "event": "reserved", "forwards": 1, "number": 435, "phase": "development_localization", "sequences": 1, "time": 1796363819.145677}
+{"event": "completed", "number": 435, "time": 1796363819.334054}
+{"case_id": "L02-022-beta", "event": "reserved", "forwards": 1, "number": 436, "phase": "development_localization", "sequences": 1, "time": 1796363819.335131}
+{"event": "completed", "number": 436, "time": 1796363819.5253341}
+{"case_id": "L02-013-alpha", "event": "reserved", "forwards": 1, "number": 437, "phase": "positive_manipulation", "sequences": 1, "time": 1796363819.528417}
+{"event": "completed", "number": 437, "time": 1796363819.716759}
+{"case_id": "L02-013-beta", "event": "reserved", "forwards": 1, "number": 438, "phase": "positive_manipulation", "sequences": 1, "time": 1796363819.717716}
+{"event": "completed", "number": 438, "time": 1796363819.905379}
+{"case_id": "L02-014-alpha", "event": "reserved", "forwards": 1, "number": 439, "phase": "positive_manipulation", "sequences": 1, "time": 1796363819.9065}
+{"event": "completed", "number": 439, "time": 1796363820.093741}
+{"case_id": "L02-014-beta", "event": "reserved", "forwards": 1, "number": 440, "phase": "positive_manipulation", "sequences": 1, "time": 1796363820.094878}
+{"event": "completed", "number": 440, "time": 1796363820.282469}
+{"case_id": "L02-025-alpha", "event": "reserved", "forwards": 1, "number": 441, "phase": "same_authority_donor", "sequences": 1, "time": 1796363820.284294}
+{"event": "completed", "number": 441, "time": 1796363820.4715672}
+{"case_id": "L02-025-alpha", "event": "reserved", "forwards": 1, "number": 442, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363820.47203}
+{"event": "completed", "number": 442, "time": 1796363820.659331}
+{"case_id": "L02-025-alpha", "event": "reserved", "forwards": 1, "number": 443, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363820.6611881}
+{"event": "completed", "number": 443, "time": 1796363820.848813}
+{"case_id": "L02-025-alpha", "event": "reserved", "forwards": 1, "number": 444, "phase": "holdout_random", "sequences": 1, "time": 1796363820.849519}
+{"event": "completed", "number": 444, "time": 1796363821.038692}
+{"case_id": "L02-025-alpha", "event": "reserved", "forwards": 1, "number": 445, "phase": "holdout_sham", "sequences": 1, "time": 1796363821.0392792}
+{"event": "completed", "number": 445, "time": 1796363821.2273228}
+{"case_id": "L02-025-alpha", "event": "reserved", "forwards": 1, "number": 446, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363821.2278342}
+{"event": "completed", "number": 446, "time": 1796363821.41505}
+{"case_id": "L02-025-beta", "event": "reserved", "forwards": 1, "number": 447, "phase": "same_authority_donor", "sequences": 1, "time": 1796363821.416608}
+{"event": "completed", "number": 447, "time": 1796363821.604343}
+{"case_id": "L02-025-beta", "event": "reserved", "forwards": 1, "number": 448, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363821.6048572}
+{"event": "completed", "number": 448, "time": 1796363821.792892}
+{"case_id": "L02-025-beta", "event": "reserved", "forwards": 1, "number": 449, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363821.7936409}
+{"event": "completed", "number": 449, "time": 1796363821.98107}
+{"case_id": "L02-025-beta", "event": "reserved", "forwards": 1, "number": 450, "phase": "holdout_random", "sequences": 1, "time": 1796363821.981749}
+{"event": "completed", "number": 450, "time": 1796363822.169048}
+{"case_id": "L02-025-beta", "event": "reserved", "forwards": 1, "number": 451, "phase": "holdout_sham", "sequences": 1, "time": 1796363822.1697059}
+{"event": "completed", "number": 451, "time": 1796363822.357334}
+{"case_id": "L02-025-beta", "event": "reserved", "forwards": 1, "number": 452, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363822.357974}
+{"event": "completed", "number": 452, "time": 1796363822.545434}
+{"case_id": "L02-026-alpha", "event": "reserved", "forwards": 1, "number": 453, "phase": "same_authority_donor", "sequences": 1, "time": 1796363822.546926}
+{"event": "completed", "number": 453, "time": 1796363822.734412}
+{"case_id": "L02-026-alpha", "event": "reserved", "forwards": 1, "number": 454, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363822.73487}
+{"event": "completed", "number": 454, "time": 1796363822.92274}
+{"case_id": "L02-026-alpha", "event": "reserved", "forwards": 1, "number": 455, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363822.923218}
+{"event": "completed", "number": 455, "time": 1796363823.110971}
+{"case_id": "L02-026-alpha", "event": "reserved", "forwards": 1, "number": 456, "phase": "holdout_random", "sequences": 1, "time": 1796363823.111443}
+{"event": "completed", "number": 456, "time": 1796363823.299145}
+{"case_id": "L02-026-alpha", "event": "reserved", "forwards": 1, "number": 457, "phase": "holdout_sham", "sequences": 1, "time": 1796363823.299618}
+{"event": "completed", "number": 457, "time": 1796363823.487274}
+{"case_id": "L02-026-alpha", "event": "reserved", "forwards": 1, "number": 458, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363823.487929}
+{"event": "completed", "number": 458, "time": 1796363823.675336}
+{"case_id": "L02-026-beta", "event": "reserved", "forwards": 1, "number": 459, "phase": "same_authority_donor", "sequences": 1, "time": 1796363823.676781}
+{"event": "completed", "number": 459, "time": 1796363823.864928}
+{"case_id": "L02-026-beta", "event": "reserved", "forwards": 1, "number": 460, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363823.865186}
+{"event": "completed", "number": 460, "time": 1796363824.052466}
+{"case_id": "L02-026-beta", "event": "reserved", "forwards": 1, "number": 461, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363824.053098}
+{"event": "completed", "number": 461, "time": 1796363824.240215}
+{"case_id": "L02-026-beta", "event": "reserved", "forwards": 1, "number": 462, "phase": "holdout_random", "sequences": 1, "time": 1796363824.240899}
+{"event": "completed", "number": 462, "time": 1796363824.4285288}
+{"case_id": "L02-026-beta", "event": "reserved", "forwards": 1, "number": 463, "phase": "holdout_sham", "sequences": 1, "time": 1796363824.4292102}
+{"event": "completed", "number": 463, "time": 1796363824.616299}
+{"case_id": "L02-026-beta", "event": "reserved", "forwards": 1, "number": 464, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363824.616781}
+{"event": "completed", "number": 464, "time": 1796363824.804769}
+{"case_id": "L02-027-alpha", "event": "reserved", "forwards": 1, "number": 465, "phase": "same_authority_donor", "sequences": 1, "time": 1796363824.8063948}
+{"event": "completed", "number": 465, "time": 1796363824.993736}
+{"case_id": "L02-027-alpha", "event": "reserved", "forwards": 1, "number": 466, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363824.994167}
+{"event": "completed", "number": 466, "time": 1796363825.181325}
+{"case_id": "L02-027-alpha", "event": "reserved", "forwards": 1, "number": 467, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363825.1820202}
+{"event": "completed", "number": 467, "time": 1796363825.3689332}
+{"case_id": "L02-027-alpha", "event": "reserved", "forwards": 1, "number": 468, "phase": "holdout_random", "sequences": 1, "time": 1796363825.369644}
+{"event": "completed", "number": 468, "time": 1796363825.556845}
+{"case_id": "L02-027-alpha", "event": "reserved", "forwards": 1, "number": 469, "phase": "holdout_sham", "sequences": 1, "time": 1796363825.557517}
+{"event": "completed", "number": 469, "time": 1796363825.745089}
+{"case_id": "L02-027-alpha", "event": "reserved", "forwards": 1, "number": 470, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363825.745752}
+{"event": "completed", "number": 470, "time": 1796363825.932812}
+{"case_id": "L02-027-beta", "event": "reserved", "forwards": 1, "number": 471, "phase": "same_authority_donor", "sequences": 1, "time": 1796363825.9342148}
+{"event": "completed", "number": 471, "time": 1796363826.1217191}
+{"case_id": "L02-027-beta", "event": "reserved", "forwards": 1, "number": 472, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363826.1221619}
+{"event": "completed", "number": 472, "time": 1796363826.309334}
+{"case_id": "L02-027-beta", "event": "reserved", "forwards": 1, "number": 473, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363826.310037}
+{"event": "completed", "number": 473, "time": 1796363826.49724}
+{"case_id": "L02-027-beta", "event": "reserved", "forwards": 1, "number": 474, "phase": "holdout_random", "sequences": 1, "time": 1796363826.497926}
+{"event": "completed", "number": 474, "time": 1796363826.685205}
+{"case_id": "L02-027-beta", "event": "reserved", "forwards": 1, "number": 475, "phase": "holdout_sham", "sequences": 1, "time": 1796363826.685896}
+{"event": "completed", "number": 475, "time": 1796363826.873953}
+{"case_id": "L02-027-beta", "event": "reserved", "forwards": 1, "number": 476, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363826.87445}
+{"event": "completed", "number": 476, "time": 1796363827.061922}
+{"case_id": "L02-028-alpha", "event": "reserved", "forwards": 1, "number": 477, "phase": "same_authority_donor", "sequences": 1, "time": 1796363827.063313}
+{"event": "completed", "number": 477, "time": 1796363827.2512472}
+{"case_id": "L02-028-alpha", "event": "reserved", "forwards": 1, "number": 478, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363827.2517009}
+{"event": "completed", "number": 478, "time": 1796363827.438955}
+{"case_id": "L02-028-alpha", "event": "reserved", "forwards": 1, "number": 479, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363827.439633}
+{"event": "completed", "number": 479, "time": 1796363827.626824}
+{"case_id": "L02-028-alpha", "event": "reserved", "forwards": 1, "number": 480, "phase": "holdout_random", "sequences": 1, "time": 1796363827.627477}
+{"event": "completed", "number": 480, "time": 1796363827.8157}
+{"case_id": "L02-028-alpha", "event": "reserved", "forwards": 1, "number": 481, "phase": "holdout_sham", "sequences": 1, "time": 1796363827.81641}
+{"event": "completed", "number": 481, "time": 1796363828.003747}
+{"case_id": "L02-028-alpha", "event": "reserved", "forwards": 1, "number": 482, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363828.004411}
+{"event": "completed", "number": 482, "time": 1796363828.1920378}
+{"case_id": "L02-028-beta", "event": "reserved", "forwards": 1, "number": 483, "phase": "same_authority_donor", "sequences": 1, "time": 1796363828.1932778}
+{"event": "completed", "number": 483, "time": 1796363828.387421}
+{"case_id": "L02-028-beta", "event": "reserved", "forwards": 1, "number": 484, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363828.387624}
+{"event": "completed", "number": 484, "time": 1796363828.579712}
+{"case_id": "L02-028-beta", "event": "reserved", "forwards": 1, "number": 485, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363828.5803678}
+{"event": "completed", "number": 485, "time": 1796363828.767683}
+{"case_id": "L02-028-beta", "event": "reserved", "forwards": 1, "number": 486, "phase": "holdout_random", "sequences": 1, "time": 1796363828.7683609}
+{"event": "completed", "number": 486, "time": 1796363828.9564312}
+{"case_id": "L02-028-beta", "event": "reserved", "forwards": 1, "number": 487, "phase": "holdout_sham", "sequences": 1, "time": 1796363828.957109}
+{"event": "completed", "number": 487, "time": 1796363829.144932}
+{"case_id": "L02-028-beta", "event": "reserved", "forwards": 1, "number": 488, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363829.145417}
+{"event": "completed", "number": 488, "time": 1796363829.332673}
+{"case_id": "L02-029-alpha", "event": "reserved", "forwards": 1, "number": 489, "phase": "same_authority_donor", "sequences": 1, "time": 1796363829.33428}
+{"event": "completed", "number": 489, "time": 1796363829.525486}
+{"case_id": "L02-029-alpha", "event": "reserved", "forwards": 1, "number": 490, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363829.525749}
+{"event": "completed", "number": 490, "time": 1796363829.716587}
+{"case_id": "L02-029-alpha", "event": "reserved", "forwards": 1, "number": 491, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363829.717291}
+{"event": "completed", "number": 491, "time": 1796363829.911362}
+{"case_id": "L02-029-alpha", "event": "reserved", "forwards": 1, "number": 492, "phase": "holdout_random", "sequences": 1, "time": 1796363829.911859}
+{"event": "completed", "number": 492, "time": 1796363830.103313}
+{"case_id": "L02-029-alpha", "event": "reserved", "forwards": 1, "number": 493, "phase": "holdout_sham", "sequences": 1, "time": 1796363830.103795}
+{"event": "completed", "number": 493, "time": 1796363830.294863}
+{"case_id": "L02-029-alpha", "event": "reserved", "forwards": 1, "number": 494, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363830.29552}
+{"event": "completed", "number": 494, "time": 1796363830.4861782}
+{"case_id": "L02-029-beta", "event": "reserved", "forwards": 1, "number": 495, "phase": "same_authority_donor", "sequences": 1, "time": 1796363830.48771}
+{"event": "completed", "number": 495, "time": 1796363830.679629}
+{"case_id": "L02-029-beta", "event": "reserved", "forwards": 1, "number": 496, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363830.680067}
+{"event": "completed", "number": 496, "time": 1796363830.871573}
+{"case_id": "L02-029-beta", "event": "reserved", "forwards": 1, "number": 497, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363830.8722901}
+{"event": "completed", "number": 497, "time": 1796363831.064236}
+{"case_id": "L02-029-beta", "event": "reserved", "forwards": 1, "number": 498, "phase": "holdout_random", "sequences": 1, "time": 1796363831.064922}
+{"event": "completed", "number": 498, "time": 1796363831.256622}
+{"case_id": "L02-029-beta", "event": "reserved", "forwards": 1, "number": 499, "phase": "holdout_sham", "sequences": 1, "time": 1796363831.257355}
+{"event": "completed", "number": 499, "time": 1796363831.4486458}
+{"case_id": "L02-029-beta", "event": "reserved", "forwards": 1, "number": 500, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363831.449183}
+{"event": "completed", "number": 500, "time": 1796363831.640196}
+{"case_id": "L02-030-alpha", "event": "reserved", "forwards": 1, "number": 501, "phase": "same_authority_donor", "sequences": 1, "time": 1796363831.641803}
+{"event": "completed", "number": 501, "time": 1796363831.834887}
+{"case_id": "L02-030-alpha", "event": "reserved", "forwards": 1, "number": 502, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363831.835171}
+{"event": "completed", "number": 502, "time": 1796363832.028625}
+{"case_id": "L02-030-alpha", "event": "reserved", "forwards": 1, "number": 503, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363832.029313}
+{"event": "completed", "number": 503, "time": 1796363832.238378}
+{"case_id": "L02-030-alpha", "event": "reserved", "forwards": 1, "number": 504, "phase": "holdout_random", "sequences": 1, "time": 1796363832.238981}
+{"event": "completed", "number": 504, "time": 1796363834.056608}
+{"case_id": "L02-030-alpha", "event": "reserved", "forwards": 1, "number": 505, "phase": "holdout_sham", "sequences": 1, "time": 1796363834.0624151}
+{"event": "completed", "number": 505, "time": 1796363835.268626}
+{"case_id": "L02-030-alpha", "event": "reserved", "forwards": 1, "number": 506, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363835.272064}
+{"event": "completed", "number": 506, "time": 1796363835.820759}
+{"case_id": "L02-030-beta", "event": "reserved", "forwards": 1, "number": 507, "phase": "same_authority_donor", "sequences": 1, "time": 1796363835.8326778}
+{"event": "completed", "number": 507, "time": 1796363836.067167}
+{"case_id": "L02-030-beta", "event": "reserved", "forwards": 1, "number": 508, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363836.069676}
+{"event": "completed", "number": 508, "time": 1796363836.331365}
+{"case_id": "L02-030-beta", "event": "reserved", "forwards": 1, "number": 509, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363836.331855}
+{"event": "completed", "number": 509, "time": 1796363836.535737}
+{"case_id": "L02-030-beta", "event": "reserved", "forwards": 1, "number": 510, "phase": "holdout_random", "sequences": 1, "time": 1796363836.536312}
+{"event": "completed", "number": 510, "time": 1796363836.742898}
+{"case_id": "L02-030-beta", "event": "reserved", "forwards": 1, "number": 511, "phase": "holdout_sham", "sequences": 1, "time": 1796363836.743412}
+{"event": "completed", "number": 511, "time": 1796363836.9415119}
+{"case_id": "L02-030-beta", "event": "reserved", "forwards": 1, "number": 512, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363836.9420311}
+{"event": "completed", "number": 512, "time": 1796363837.1364028}
+{"case_id": "L02-031-alpha", "event": "reserved", "forwards": 1, "number": 513, "phase": "same_authority_donor", "sequences": 1, "time": 1796363837.137829}
+{"event": "completed", "number": 513, "time": 1796363837.331429}
+{"case_id": "L02-031-alpha", "event": "reserved", "forwards": 1, "number": 514, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363837.331711}
+{"event": "completed", "number": 514, "time": 1796363837.525748}
+{"case_id": "L02-031-alpha", "event": "reserved", "forwards": 1, "number": 515, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363837.526251}
+{"event": "completed", "number": 515, "time": 1796363837.733597}
+{"case_id": "L02-031-alpha", "event": "reserved", "forwards": 1, "number": 516, "phase": "holdout_random", "sequences": 1, "time": 1796363837.734119}
+{"event": "completed", "number": 516, "time": 1796363837.92792}
+{"case_id": "L02-031-alpha", "event": "reserved", "forwards": 1, "number": 517, "phase": "holdout_sham", "sequences": 1, "time": 1796363837.9284449}
+{"event": "completed", "number": 517, "time": 1796363838.123414}
+{"case_id": "L02-031-alpha", "event": "reserved", "forwards": 1, "number": 518, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363838.123925}
+{"event": "completed", "number": 518, "time": 1796363838.323937}
+{"case_id": "L02-031-beta", "event": "reserved", "forwards": 1, "number": 519, "phase": "same_authority_donor", "sequences": 1, "time": 1796363838.3253}
+{"event": "completed", "number": 519, "time": 1796363838.519671}
+{"case_id": "L02-031-beta", "event": "reserved", "forwards": 1, "number": 520, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363838.520122}
+{"event": "completed", "number": 520, "time": 1796363838.7135239}
+{"case_id": "L02-031-beta", "event": "reserved", "forwards": 1, "number": 521, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363838.7140071}
+{"event": "completed", "number": 521, "time": 1796363838.908267}
+{"case_id": "L02-031-beta", "event": "reserved", "forwards": 1, "number": 522, "phase": "holdout_random", "sequences": 1, "time": 1796363838.9087548}
+{"event": "completed", "number": 522, "time": 1796363839.1055849}
+{"case_id": "L02-031-beta", "event": "reserved", "forwards": 1, "number": 523, "phase": "holdout_sham", "sequences": 1, "time": 1796363839.106035}
+{"event": "completed", "number": 523, "time": 1796363839.3020768}
+{"case_id": "L02-031-beta", "event": "reserved", "forwards": 1, "number": 524, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363839.302539}
+{"event": "completed", "number": 524, "time": 1796363839.508208}
+{"case_id": "L02-032-alpha", "event": "reserved", "forwards": 1, "number": 525, "phase": "same_authority_donor", "sequences": 1, "time": 1796363839.509716}
+{"event": "completed", "number": 525, "time": 1796363839.727217}
+{"case_id": "L02-032-alpha", "event": "reserved", "forwards": 1, "number": 526, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363839.727463}
+{"event": "completed", "number": 526, "time": 1796363839.9272199}
+{"case_id": "L02-032-alpha", "event": "reserved", "forwards": 1, "number": 527, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363839.927733}
+{"event": "completed", "number": 527, "time": 1796363840.122529}
+{"case_id": "L02-032-alpha", "event": "reserved", "forwards": 1, "number": 528, "phase": "holdout_random", "sequences": 1, "time": 1796363840.123005}
+{"event": "completed", "number": 528, "time": 1796363840.3161302}
+{"case_id": "L02-032-alpha", "event": "reserved", "forwards": 1, "number": 529, "phase": "holdout_sham", "sequences": 1, "time": 1796363840.316631}
+{"event": "completed", "number": 529, "time": 1796363840.50994}
+{"case_id": "L02-032-alpha", "event": "reserved", "forwards": 1, "number": 530, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363840.510465}
+{"event": "completed", "number": 530, "time": 1796363840.702791}
+{"case_id": "L02-032-beta", "event": "reserved", "forwards": 1, "number": 531, "phase": "same_authority_donor", "sequences": 1, "time": 1796363840.704164}
+{"event": "completed", "number": 531, "time": 1796363840.897005}
+{"case_id": "L02-032-beta", "event": "reserved", "forwards": 1, "number": 532, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363840.8974552}
+{"event": "completed", "number": 532, "time": 1796363841.090807}
+{"case_id": "L02-032-beta", "event": "reserved", "forwards": 1, "number": 533, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363841.091559}
+{"event": "completed", "number": 533, "time": 1796363841.2839198}
+{"case_id": "L02-032-beta", "event": "reserved", "forwards": 1, "number": 534, "phase": "holdout_random", "sequences": 1, "time": 1796363841.284628}
+{"event": "completed", "number": 534, "time": 1796363841.477448}
+{"case_id": "L02-032-beta", "event": "reserved", "forwards": 1, "number": 535, "phase": "holdout_sham", "sequences": 1, "time": 1796363841.478146}
+{"event": "completed", "number": 535, "time": 1796363841.671115}
+{"case_id": "L02-032-beta", "event": "reserved", "forwards": 1, "number": 536, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363841.671802}
+{"event": "completed", "number": 536, "time": 1796363841.864619}
+{"case_id": "L02-033-alpha", "event": "reserved", "forwards": 1, "number": 537, "phase": "same_authority_donor", "sequences": 1, "time": 1796363841.865985}
+{"event": "completed", "number": 537, "time": 1796363842.055788}
+{"case_id": "L02-033-alpha", "event": "reserved", "forwards": 1, "number": 538, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363842.056066}
+{"event": "completed", "number": 538, "time": 1796363842.245474}
+{"case_id": "L02-033-alpha", "event": "reserved", "forwards": 1, "number": 539, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363842.2459788}
+{"event": "completed", "number": 539, "time": 1796363842.433974}
+{"case_id": "L02-033-alpha", "event": "reserved", "forwards": 1, "number": 540, "phase": "holdout_random", "sequences": 1, "time": 1796363842.4346712}
+{"event": "completed", "number": 540, "time": 1796363842.6235049}
+{"case_id": "L02-033-alpha", "event": "reserved", "forwards": 1, "number": 541, "phase": "holdout_sham", "sequences": 1, "time": 1796363842.624216}
+{"event": "completed", "number": 541, "time": 1796363842.813094}
+{"case_id": "L02-033-alpha", "event": "reserved", "forwards": 1, "number": 542, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363842.813569}
+{"event": "completed", "number": 542, "time": 1796363843.004857}
+{"case_id": "L02-033-beta", "event": "reserved", "forwards": 1, "number": 543, "phase": "same_authority_donor", "sequences": 1, "time": 1796363843.006047}
+{"event": "completed", "number": 543, "time": 1796363843.200104}
+{"case_id": "L02-033-beta", "event": "reserved", "forwards": 1, "number": 544, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363843.200407}
+{"event": "completed", "number": 544, "time": 1796363843.389892}
+{"case_id": "L02-033-beta", "event": "reserved", "forwards": 1, "number": 545, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363843.39063}
+{"event": "completed", "number": 545, "time": 1796363843.5790799}
+{"case_id": "L02-033-beta", "event": "reserved", "forwards": 1, "number": 546, "phase": "holdout_random", "sequences": 1, "time": 1796363843.579551}
+{"event": "completed", "number": 546, "time": 1796363843.768419}
+{"case_id": "L02-033-beta", "event": "reserved", "forwards": 1, "number": 547, "phase": "holdout_sham", "sequences": 1, "time": 1796363843.768862}
+{"event": "completed", "number": 547, "time": 1796363843.962262}
+{"case_id": "L02-033-beta", "event": "reserved", "forwards": 1, "number": 548, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363843.962751}
+{"event": "completed", "number": 548, "time": 1796363844.15251}
+{"case_id": "L02-034-alpha", "event": "reserved", "forwards": 1, "number": 549, "phase": "same_authority_donor", "sequences": 1, "time": 1796363844.153835}
+{"event": "completed", "number": 549, "time": 1796363844.343431}
+{"case_id": "L02-034-alpha", "event": "reserved", "forwards": 1, "number": 550, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363844.343668}
+{"event": "completed", "number": 550, "time": 1796363844.551407}
+{"case_id": "L02-034-alpha", "event": "reserved", "forwards": 1, "number": 551, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363844.5520651}
+{"event": "completed", "number": 551, "time": 1796363844.74403}
+{"case_id": "L02-034-alpha", "event": "reserved", "forwards": 1, "number": 552, "phase": "holdout_random", "sequences": 1, "time": 1796363844.744504}
+{"event": "completed", "number": 552, "time": 1796363844.9346921}
+{"case_id": "L02-034-alpha", "event": "reserved", "forwards": 1, "number": 553, "phase": "holdout_sham", "sequences": 1, "time": 1796363844.935179}
+{"event": "completed", "number": 553, "time": 1796363845.1356952}
+{"case_id": "L02-034-alpha", "event": "reserved", "forwards": 1, "number": 554, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363845.136343}
+{"event": "completed", "number": 554, "time": 1796363845.337808}
+{"case_id": "L02-034-beta", "event": "reserved", "forwards": 1, "number": 555, "phase": "same_authority_donor", "sequences": 1, "time": 1796363845.339096}
+{"event": "completed", "number": 555, "time": 1796363845.5537229}
+{"case_id": "L02-034-beta", "event": "reserved", "forwards": 1, "number": 556, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363845.553925}
+{"event": "completed", "number": 556, "time": 1796363845.776868}
+{"case_id": "L02-034-beta", "event": "reserved", "forwards": 1, "number": 557, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363845.777348}
+{"event": "completed", "number": 557, "time": 1796363846.002233}
+{"case_id": "L02-034-beta", "event": "reserved", "forwards": 1, "number": 558, "phase": "holdout_random", "sequences": 1, "time": 1796363846.0027678}
+{"event": "completed", "number": 558, "time": 1796363846.247945}
+{"case_id": "L02-034-beta", "event": "reserved", "forwards": 1, "number": 559, "phase": "holdout_sham", "sequences": 1, "time": 1796363846.248374}
+{"event": "completed", "number": 559, "time": 1796363846.442467}
+{"case_id": "L02-034-beta", "event": "reserved", "forwards": 1, "number": 560, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363846.442982}
+{"event": "completed", "number": 560, "time": 1796363846.634579}
+{"case_id": "L02-035-alpha", "event": "reserved", "forwards": 1, "number": 561, "phase": "same_authority_donor", "sequences": 1, "time": 1796363846.635838}
+{"event": "completed", "number": 561, "time": 1796363846.825602}
+{"case_id": "L02-035-alpha", "event": "reserved", "forwards": 1, "number": 562, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363846.8258402}
+{"event": "completed", "number": 562, "time": 1796363847.017885}
+{"case_id": "L02-035-alpha", "event": "reserved", "forwards": 1, "number": 563, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363847.018383}
+{"event": "completed", "number": 563, "time": 1796363847.211893}
+{"case_id": "L02-035-alpha", "event": "reserved", "forwards": 1, "number": 564, "phase": "holdout_random", "sequences": 1, "time": 1796363847.21238}
+{"event": "completed", "number": 564, "time": 1796363847.408093}
+{"case_id": "L02-035-alpha", "event": "reserved", "forwards": 1, "number": 565, "phase": "holdout_sham", "sequences": 1, "time": 1796363847.408596}
+{"event": "completed", "number": 565, "time": 1796363847.613472}
+{"case_id": "L02-035-alpha", "event": "reserved", "forwards": 1, "number": 566, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363847.6139781}
+{"event": "completed", "number": 566, "time": 1796363847.810797}
+{"case_id": "L02-035-beta", "event": "reserved", "forwards": 1, "number": 567, "phase": "same_authority_donor", "sequences": 1, "time": 1796363847.8120189}
+{"event": "completed", "number": 567, "time": 1796363848.0058272}
+{"case_id": "L02-035-beta", "event": "reserved", "forwards": 1, "number": 568, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363848.006051}
+{"event": "completed", "number": 568, "time": 1796363848.205738}
+{"case_id": "L02-035-beta", "event": "reserved", "forwards": 1, "number": 569, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363848.2062132}
+{"event": "completed", "number": 569, "time": 1796363848.40142}
+{"case_id": "L02-035-beta", "event": "reserved", "forwards": 1, "number": 570, "phase": "holdout_random", "sequences": 1, "time": 1796363848.401866}
+{"event": "completed", "number": 570, "time": 1796363848.603082}
+{"case_id": "L02-035-beta", "event": "reserved", "forwards": 1, "number": 571, "phase": "holdout_sham", "sequences": 1, "time": 1796363848.6035058}
+{"event": "completed", "number": 571, "time": 1796363848.798561}
+{"case_id": "L02-035-beta", "event": "reserved", "forwards": 1, "number": 572, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363848.799063}
+{"event": "completed", "number": 572, "time": 1796363848.9903731}
+{"case_id": "L02-036-alpha", "event": "reserved", "forwards": 1, "number": 573, "phase": "same_authority_donor", "sequences": 1, "time": 1796363848.991651}
+{"event": "completed", "number": 573, "time": 1796363849.1859698}
+{"case_id": "L02-036-alpha", "event": "reserved", "forwards": 1, "number": 574, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363849.18627}
+{"event": "completed", "number": 574, "time": 1796363849.3774168}
+{"case_id": "L02-036-alpha", "event": "reserved", "forwards": 1, "number": 575, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363849.3779142}
+{"event": "completed", "number": 575, "time": 1796363849.568799}
+{"case_id": "L02-036-alpha", "event": "reserved", "forwards": 1, "number": 576, "phase": "holdout_random", "sequences": 1, "time": 1796363849.569248}
+{"event": "completed", "number": 576, "time": 1796363849.759478}
+{"case_id": "L02-036-alpha", "event": "reserved", "forwards": 1, "number": 577, "phase": "holdout_sham", "sequences": 1, "time": 1796363849.759958}
+{"event": "completed", "number": 577, "time": 1796363849.9501839}
+{"case_id": "L02-036-alpha", "event": "reserved", "forwards": 1, "number": 578, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363849.950643}
+{"event": "completed", "number": 578, "time": 1796363850.148875}
+{"case_id": "L02-036-beta", "event": "reserved", "forwards": 1, "number": 579, "phase": "same_authority_donor", "sequences": 1, "time": 1796363850.150526}
+{"event": "completed", "number": 579, "time": 1796363850.342168}
+{"case_id": "L02-036-beta", "event": "reserved", "forwards": 1, "number": 580, "phase": "holdout_opposite_authority", "sequences": 1, "time": 1796363850.342467}
+{"event": "completed", "number": 580, "time": 1796363850.543091}
+{"case_id": "L02-036-beta", "event": "reserved", "forwards": 1, "number": 581, "phase": "holdout_same_authority", "sequences": 1, "time": 1796363850.5436301}
+{"event": "completed", "number": 581, "time": 1796363850.732822}
+{"case_id": "L02-036-beta", "event": "reserved", "forwards": 1, "number": 582, "phase": "holdout_random", "sequences": 1, "time": 1796363850.7333188}
+{"event": "completed", "number": 582, "time": 1796363850.9215648}
+{"case_id": "L02-036-beta", "event": "reserved", "forwards": 1, "number": 583, "phase": "holdout_sham", "sequences": 1, "time": 1796363850.9220538}
+{"event": "completed", "number": 583, "time": 1796363851.110899}
+{"case_id": "L02-036-beta", "event": "reserved", "forwards": 1, "number": 584, "phase": "holdout_wrong_span", "sequences": 1, "time": 1796363851.111416}
+{"event": "completed", "number": 584, "time": 1796363851.3032372}

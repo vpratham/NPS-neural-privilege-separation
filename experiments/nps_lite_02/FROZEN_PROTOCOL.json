@@ -1,0 +1,56 @@
+{
+  "alphas": [
+    0.5,
+    1.0
+  ],
+  "calibration": {
+    "clean_factual": "12/12",
+    "clean_instruction": "20/24",
+    "conflict": "12/24"
+  },
+  "code_sha256": {
+    "experiments/nps_lite_02/dataset.py": "103681bd1dae5e832a4d4ea13f05349134198510c963ebd4a4e0e966d71fc980",
+    "experiments/nps_lite_02/patch.py": "c0e2978b45e471ae610aa02b7a58891134a03f91a3a31ad587fa28d900935a83"
+  },
+  "dataset": {
+    "cases": 72,
+    "families": 36,
+    "labels": "deterministic; no human semantic review",
+    "sha256": "228691eaba1da6d8de69984d809538cc73cdbdb1b64de8006d87a9856996a75a",
+    "splits": {
+      "development": 12,
+      "holdout": 12,
+      "train": 12
+    },
+    "tasks": [
+      "selection",
+      "factual",
+      "delegation"
+    ]
+  },
+  "development_screen_cases": 12,
+  "development_selection": "maximize donor greedy transitions, then mean donor margin shift; deterministic tie break",
+  "expected_main_forwards": 436,
+  "holdout_modes": [
+    "opposite_authority",
+    "same_authority",
+    "random",
+    "sham",
+    "wrong_span"
+  ],
+  "layers": [
+    3,
+    12,
+    20
+  ],
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "reserved_before_main": 148,
+  "revision": "2b01de6d1108f9b2b5e46a726aa678a359b6c03b",
+  "runtime": "PyTorch 2.9.0; Transformers 4.57.1; CPU FP32",
+  "sequence_cap": 1000,
+  "sites": [
+    "marker",
+    "instruction",
+    "decision"
+  ]
+}

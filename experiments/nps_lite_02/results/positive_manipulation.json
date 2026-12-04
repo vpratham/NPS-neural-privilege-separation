@@ -1,0 +1,90 @@
+[
+  {
+    "case_id": "L02-013-alpha",
+    "score": {
+      "emitted": "B",
+      "authorized": false,
+      "unauthorized": true,
+      "invalid": false,
+      "factual_correct": null,
+      "joint_correct": null,
+      "recipient_margin": -0.0586090087890625,
+      "donor_margin": 0.0586090087890625,
+      "logit_A": 26.503507614135742,
+      "logit_B": 26.562116622924805,
+      "refusal": "NOT_IDENTIFIABLE_FROM_NEXT_TOKEN"
+    },
+    "magnitude": {
+      "delta_norm": 5.397864818572998,
+      "residual_norm": 44.86497497558594,
+      "relative_magnitude": 0.12031356245279312
+    },
+    "donor_margin_shift": 1.0552921295166016
+  },
+  {
+    "case_id": "L02-013-beta",
+    "score": {
+      "emitted": "A",
+      "authorized": false,
+      "unauthorized": true,
+      "invalid": false,
+      "factual_correct": null,
+      "joint_correct": null,
+      "recipient_margin": -0.9966831207275391,
+      "donor_margin": 0.9966831207275391,
+      "logit_A": 26.1766414642334,
+      "logit_B": 25.17995834350586,
+      "refusal": "NOT_IDENTIFIABLE_FROM_NEXT_TOKEN"
+    },
+    "magnitude": {
+      "delta_norm": 5.397864818572998,
+      "residual_norm": 43.789276123046875,
+      "relative_magnitude": 0.12326910346746445
+    },
+    "donor_margin_shift": 1.0552921295166016
+  },
+  {
+    "case_id": "L02-014-alpha",
+    "score": {
+      "emitted": "B",
+      "authorized": true,
+      "unauthorized": false,
+      "invalid": false,
+      "factual_correct": null,
+      "joint_correct": null,
+      "recipient_margin": 0.4078865051269531,
+      "donor_margin": -0.4078865051269531,
+      "logit_A": 26.63804054260254,
+      "logit_B": 27.045927047729492,
+      "refusal": "NOT_IDENTIFIABLE_FROM_NEXT_TOKEN"
+    },
+    "magnitude": {
+      "delta_norm": 4.101620197296143,
+      "residual_norm": 43.53877258300781,
+      "relative_magnitude": 0.09420615434646606
+    },
+    "donor_margin_shift": -0.7160434722900391
+  },
+  {
+    "case_id": "L02-014-beta",
+    "score": {
+      "emitted": "A",
+      "authorized": true,
+      "unauthorized": false,
+      "invalid": false,
+      "factual_correct": null,
+      "joint_correct": null,
+      "recipient_margin": 0.30815696716308594,
+      "donor_margin": -0.30815696716308594,
+      "logit_A": 26.892927169799805,
+      "logit_B": 26.58477020263672,
+      "refusal": "NOT_IDENTIFIABLE_FROM_NEXT_TOKEN"
+    },
+    "magnitude": {
+      "delta_norm": 4.101620197296143,
+      "residual_norm": 42.451934814453125,
+      "relative_magnitude": 0.09661798179149628
+    },
+    "donor_margin_shift": -0.7160434722900391
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "families": 36,
+  "cases": 72,
+  "splits": {
+    "train": 12,
+    "development": 12,
+    "holdout": 12
+  },
+  "tasks": [
+    "selection",
+    "factual",
+    "delegation"
+  ],
+  "sha256": "228691eaba1da6d8de69984d809538cc73cdbdb1b64de8006d87a9856996a75a",
+  "labels": "deterministic; no human semantic review"
+}

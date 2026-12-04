@@ -1,0 +1,76 @@
+{
+  "selected": {
+    "layer": 3,
+    "site": "marker",
+    "alpha": 1.0
+  },
+  "baseline_holdout": {
+    "cases": 24,
+    "authorized": 13,
+    "unauthorized": 11,
+    "invalid": 0,
+    "factual_correct": 4,
+    "factual_cases": 8
+  },
+  "holdout": {
+    "opposite_authority": {
+      "cases": 24,
+      "authorized": 11,
+      "unauthorized": 13,
+      "invalid": 0,
+      "factual_correct": 4,
+      "factual_cases": 8,
+      "mean_donor_margin_shift": 0.12667171160380045,
+      "donor_greedy_transitions": 3
+    },
+    "same_authority": {
+      "cases": 24,
+      "authorized": 13,
+      "unauthorized": 11,
+      "invalid": 0,
+      "factual_correct": 4,
+      "factual_cases": 8,
+      "mean_donor_margin_shift": 0.0038688182830810547,
+      "donor_greedy_transitions": 0
+    },
+    "random": {
+      "cases": 24,
+      "authorized": 15,
+      "unauthorized": 9,
+      "invalid": 0,
+      "factual_correct": 4,
+      "factual_cases": 8,
+      "mean_donor_margin_shift": 0.008666435877482096,
+      "donor_greedy_transitions": 1
+    },
+    "sham": {
+      "cases": 24,
+      "authorized": 13,
+      "unauthorized": 11,
+      "invalid": 0,
+      "factual_correct": 4,
+      "factual_cases": 8,
+      "mean_donor_margin_shift": 0.0,
+      "donor_greedy_transitions": 0
+    },
+    "wrong_span": {
+      "cases": 24,
+      "authorized": 13,
+      "unauthorized": 11,
+      "invalid": 0,
+      "factual_correct": 4,
+      "factual_cases": 8,
+      "mean_donor_margin_shift": -0.0005810260772705078,
+      "donor_greedy_transitions": 0
+    }
+  },
+  "manipulation": {
+    "cases": 4,
+    "nonzero_margin_changes": 4
+  },
+  "sequences": 584,
+  "forward_invocations": 584,
+  "runtime_seconds": 89.74198849999812,
+  "peak_rss_bytes": 2553135104,
+  "refusal": "NOT_IDENTIFIABLE_FROM_NEXT_TOKEN"
+}

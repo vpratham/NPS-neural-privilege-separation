@@ -1,0 +1,21 @@
+{
+  "recipient_tokens": 100,
+  "donor_tokens": 101,
+  "aligned_instruction_final_token": true,
+  "identity_max_abs_logit_delta": 0.0,
+  "patch_max_abs_logit_delta": 0.13669204711914062,
+  "identity": {
+    "delta_norm": 0.0,
+    "residual_norm": 14.339694023132324,
+    "relative_magnitude": 0.0
+  },
+  "counterfactual": {
+    "delta_norm": 1.805693507194519,
+    "residual_norm": 14.339694023132324,
+    "relative_magnitude": 0.12592273950576782
+  },
+  "forward_invocations": 4,
+  "sequence_evaluations": 4,
+  "runtime_seconds": 4.572403833037242,
+  "peak_rss_bytes": 2321809408
+}

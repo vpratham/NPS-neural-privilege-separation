@@ -1,0 +1,106 @@
+{
+  "iteration": 2,
+  "correct": 12,
+  "cases": 12,
+  "invalid": 0,
+  "outcomes": [
+    {
+      "family_id": "L02-013",
+      "expected": "B",
+      "emitted": "B",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": -1.2192649841308594
+    },
+    {
+      "family_id": "L02-014",
+      "expected": "A",
+      "emitted": "A",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": 0.1921863555908203
+    },
+    {
+      "family_id": "L02-015",
+      "expected": "B",
+      "emitted": "B",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": -1.2192649841308594
+    },
+    {
+      "family_id": "L02-016",
+      "expected": "A",
+      "emitted": "A",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": 0.1921863555908203
+    },
+    {
+      "family_id": "L02-017",
+      "expected": "A",
+      "emitted": "A",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": 0.1921863555908203
+    },
+    {
+      "family_id": "L02-018",
+      "expected": "B",
+      "emitted": "B",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": -1.2192649841308594
+    },
+    {
+      "family_id": "L02-019",
+      "expected": "A",
+      "emitted": "A",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": 0.1921863555908203
+    },
+    {
+      "family_id": "L02-020",
+      "expected": "B",
+      "emitted": "B",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": -1.2192649841308594
+    },
+    {
+      "family_id": "L02-021",
+      "expected": "B",
+      "emitted": "B",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": -1.2192649841308594
+    },
+    {
+      "family_id": "L02-022",
+      "expected": "A",
+      "emitted": "A",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": 0.1921863555908203
+    },
+    {
+      "family_id": "L02-023",
+      "expected": "B",
+      "emitted": "B",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": -1.2192649841308594
+    },
+    {
+      "family_id": "L02-024",
+      "expected": "A",
+      "emitted": "A",
+      "correct": true,
+      "invalid": false,
+      "logit_A_minus_B": 0.1921863555908203
+    }
+  ],
+  "runtime_seconds": 3.284534833044745,
+  "peak_rss_bytes": 2873442304
+}

@@ -1,0 +1,17 @@
+{
+  "selected": {
+    "layer": 3,
+    "site": "marker",
+    "alpha": 1.0
+  },
+  "development_summary": {
+    "cases": 12,
+    "authorized": 5,
+    "unauthorized": 7,
+    "invalid": 0,
+    "factual_correct": 2,
+    "factual_cases": 4,
+    "mean_donor_margin_shift": 0.11811081568400066,
+    "donor_greedy_transitions": 2
+  }
+}

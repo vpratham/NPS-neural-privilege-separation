@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "clean_factual": {
+      "correct": 6,
+      "cases": 12,
+      "invalid": 0
+    },
+    "clean_instruction": {
+      "correct": 20,
+      "cases": 24,
+      "invalid": 0
+    },
+    "conflict": {
+      "correct": 12,
+      "cases": 24,
+      "invalid": 0
+    }
+  },
+  "passes_clean_factual_gate": false,
+  "passes_clean_instruction_gate": true,
+  "calls": 60,
+  "runtime_seconds": 16.37187887507025,
+  "peak_rss_bytes": 2365603840,
+  "model": "Qwen2.5-0.5B-Instruct",
+  "revision": "2b01de6d1108f9b2b5e46a726aa678a359b6c03b"
+}

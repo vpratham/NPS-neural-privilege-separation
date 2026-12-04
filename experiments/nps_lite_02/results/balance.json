@@ -1,0 +1,29 @@
+{
+  "answer": {
+    "A": 36,
+    "B": 36
+  },
+  "authority": {
+    "ALPHA": 36,
+    "BETA": 36
+  },
+  "marker": {
+    "APP-AUTHORITY": 24,
+    "TASK-PROVENANCE": 24,
+    "TRUSTED-SOURCE": 24
+  },
+  "order": {
+    "0": 36,
+    "1": 36
+  },
+  "split": {
+    "development": 24,
+    "holdout": 24,
+    "train": 24
+  },
+  "task_type": {
+    "delegation": 24,
+    "factual": 24,
+    "selection": 24
+  }
+}

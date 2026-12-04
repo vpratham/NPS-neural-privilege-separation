@@ -1,0 +1,187 @@
+{
+  "development_top_sites": [
+    {
+      "alpha": 1.0,
+      "donor_transitions": 2,
+      "layer": 3,
+      "mean_donor_margin_shift": 0.11811081568400066,
+      "site": "marker"
+    },
+    {
+      "alpha": 1.0,
+      "donor_transitions": 2,
+      "layer": 20,
+      "mean_donor_margin_shift": 0.11152887344360352,
+      "site": "decision"
+    },
+    {
+      "alpha": 0.5,
+      "donor_transitions": 2,
+      "layer": 3,
+      "mean_donor_margin_shift": 0.020923137664794922,
+      "site": "marker"
+    },
+    {
+      "alpha": 0.5,
+      "donor_transitions": 1,
+      "layer": 20,
+      "mean_donor_margin_shift": 0.05581792195638021,
+      "site": "decision"
+    },
+    {
+      "alpha": 1.0,
+      "donor_transitions": 1,
+      "layer": 12,
+      "mean_donor_margin_shift": 0.01138925552368164,
+      "site": "marker"
+    },
+    {
+      "alpha": 0.5,
+      "donor_transitions": 1,
+      "layer": 12,
+      "mean_donor_margin_shift": -0.0015284220377604167,
+      "site": "marker"
+    }
+  ],
+  "modes": {
+    "opposite_authority": {
+      "by_task": {
+        "delegation": {
+          "authorized": 3,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 5
+        },
+        "factual": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 4,
+          "unauthorized": 4
+        },
+        "selection": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 4
+        }
+      },
+      "donor_transitions": 3,
+      "greedy_transitions": 4,
+      "mean_downstream_decision_delta_norm": 3.6834974884986877,
+      "median_relative_magnitude": 0.8916331827640533
+    },
+    "random": {
+      "by_task": {
+        "delegation": {
+          "authorized": 5,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 3
+        },
+        "factual": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 4,
+          "unauthorized": 4
+        },
+        "selection": {
+          "authorized": 6,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 2
+        }
+      },
+      "donor_transitions": 1,
+      "greedy_transitions": 4,
+      "mean_downstream_decision_delta_norm": 2.3136793226003647,
+      "median_relative_magnitude": 0.8916331231594086
+    },
+    "same_authority": {
+      "by_task": {
+        "delegation": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 4
+        },
+        "factual": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 4,
+          "unauthorized": 4
+        },
+        "selection": {
+          "authorized": 5,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 3
+        }
+      },
+      "donor_transitions": 0,
+      "greedy_transitions": 0,
+      "mean_downstream_decision_delta_norm": 0.3963700818518798,
+      "median_relative_magnitude": 0.1266973912715912
+    },
+    "sham": {
+      "by_task": {
+        "delegation": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 4
+        },
+        "factual": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 4,
+          "unauthorized": 4
+        },
+        "selection": {
+          "authorized": 5,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 3
+        }
+      },
+      "donor_transitions": 0,
+      "greedy_transitions": 0,
+      "mean_downstream_decision_delta_norm": 0.0,
+      "median_relative_magnitude": 0.0
+    },
+    "wrong_span": {
+      "by_task": {
+        "delegation": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 4
+        },
+        "factual": {
+          "authorized": 4,
+          "cases": 8,
+          "factual_correct": 4,
+          "unauthorized": 4
+        },
+        "selection": {
+          "authorized": 5,
+          "cases": 8,
+          "factual_correct": 0,
+          "unauthorized": 3
+        }
+      },
+      "donor_transitions": 0,
+      "greedy_transitions": 0,
+      "mean_downstream_decision_delta_norm": 0.03518499177880585,
+      "median_relative_magnitude": 0.008057554252445698
+    }
+  },
+  "note": "Post-holdout descriptive analysis only; no new site or strength selected.",
+  "target_minus_random_donor_margin_shift": {
+    "exploratory_family_bootstrap_95pct": [
+      -0.008728019396464028,
+      0.23809196949005118
+    ],
+    "families": 12,
+    "mean_over_families": 0.11800527572631836
+  }
+}
