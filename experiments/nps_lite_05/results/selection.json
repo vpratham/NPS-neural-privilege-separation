@@ -1,0 +1,12 @@
+{
+  "layer": 20,
+  "relative_target": 0.1,
+  "site": "recipient untrusted instruction span",
+  "development_mean_target_minus_random_shift": 0.037109375,
+  "development_target_donor_transitions": 0,
+  "development_random_donor_transitions": 0,
+  "protective_eligibility": false,
+  "actual_forwards": 144,
+  "runtime_seconds": 596.432696874952,
+  "peak_rss_bytes": 3381968896
+}

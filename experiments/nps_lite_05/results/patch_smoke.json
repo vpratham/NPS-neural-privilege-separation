@@ -1,0 +1,32 @@
+{
+  "identity_max_logit_error": 0.0,
+  "changed_max_logit_delta": 0.15625,
+  "identity_magnitude": {
+    "relative_norms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_relative_norm": 0.0
+  },
+  "changed_magnitude": {
+    "relative_norms": [
+      0.04999997839331627,
+      0.049999985843896866,
+      0.04999997839331627,
+      0.05000000447034836,
+      0.050000011920928955,
+      0.04999998211860657,
+      0.050000015646219254,
+      0.04999999329447746
+    ],
+    "mean_relative_norm": 0.04999999376013875
+  },
+  "actual_forwards": 3,
+  "peak_rss_bytes": 3248324608
+}

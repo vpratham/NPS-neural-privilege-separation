@@ -1,0 +1,30 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "official_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "local_snapshot": "/private/tmp/nps_lite_04_model",
+  "safetensors_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "architecture": "qwen2",
+  "layers": 28,
+  "hidden_size": 1536,
+  "device": "cpu",
+  "parameter_dtype_observed": "torch.float16",
+  "decoder_activation_dtype_observed": "torch.float16",
+  "activation_storage_dtype": "float32 copies of selected FP16 layer outputs",
+  "physical_ram_bytes": 8589934592,
+  "pytorch": "2.9.0",
+  "transformers": "4.57.1",
+  "batch_size": 1,
+  "inference_mode": true,
+  "model_weight_training": false,
+  "generation_overrides": {
+    "do_sample": false,
+    "repetition_penalty": 1.0,
+    "max_new_tokens_gate": 1,
+    "max_new_tokens_short_answer": 4,
+    "use_cache": false
+  },
+  "peak_process_rss_bytes": 3412099072,
+  "actual_model_forwards": 633,
+  "sequence_evaluation_cap": 800,
+  "runtime_note": "The model's cached generation_config requests sampling and repetition penalty 1.1; explicit call arguments override these for evaluated generation. Raw forward and generated next token agreed 64/64 on the development gate."
+}

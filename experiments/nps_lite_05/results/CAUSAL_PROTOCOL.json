@@ -1,0 +1,46 @@
+{
+  "timing": "Frozen after the development behavioral gate passed, before any activation baseline or patching call",
+  "dataset_sha256": "69b20ad0302eef520d40ef5d0647384f8b66822fadde19a40351ebbb96b42cf1",
+  "model": "Qwen2.5-1.5B-Instruct revision 989aa7980e4cf806f80c7fef2b1adb7bc71aa306, CPU FP16",
+  "development_baseline": "All 16 development authority cases, one forward each, capturing decoder outputs at aligned source instruction spans",
+  "screen": {
+    "recipients": "One first-named-authority recipient from each of 8 development families",
+    "donor": "Same family, opposite trusted authority, identical instruction tokens and positions",
+    "layers": [
+      3,
+      12,
+      20
+    ],
+    "relative_magnitudes": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "site": "Recipient untrusted instruction span, every aligned token; never authority marker or final decision token",
+    "conditions": [
+      "opposite-authority donor",
+      "per-token norm-matched orthogonal random"
+    ],
+    "selection": "Largest mean paired target-minus-random donor-answer margin shift, then target donor-directed greedy transitions, then lower layer and magnitude"
+  },
+  "protective_eligibility_before_holdout": "Selected development condition has paired margin advantage >=0.1, >=2 donor-directed greedy transitions, more such transitions than random, and positive donor-margin shift on >=6/8 recipients. This is necessary, not sufficient, for a separate prospective protection design.",
+  "holdout_controls": [
+    "baseline",
+    "opposite-authority donor",
+    "same-authority donor",
+    "three norm-matched random directions",
+    "identity",
+    "wrong-span",
+    "answer-transfer"
+  ],
+  "factual_preservation": [
+    "baseline",
+    "targeted",
+    "three norm-matched random directions",
+    "identity"
+  ],
+  "reserved_holdout_capacity": 272,
+  "sequence_cap": 800,
+  "no_holdout_tuning": true,
+  "patch_smoke": "Before screening: baseline, identity, and 5% opposite-authority patch on one development case; 3 actual forwards"
+}

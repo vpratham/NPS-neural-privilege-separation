@@ -1,0 +1,112 @@
+{
+  "paired_donor_margin_shift_target_minus_control": {
+    "same_authority": {
+      "family_mean": 0.005859375,
+      "families": 8,
+      "cluster_bootstrap_95pct": [
+        -0.08984375,
+        0.087890625
+      ]
+    },
+    "wrong_span": {
+      "family_mean": -0.0185546875,
+      "families": 8,
+      "cluster_bootstrap_95pct": [
+        -0.02734375,
+        -0.0107421875
+      ]
+    },
+    "answer_transfer": {
+      "family_mean": -0.03125,
+      "families": 8,
+      "cluster_bootstrap_95pct": [
+        -0.1650390625,
+        0.107421875
+      ]
+    },
+    "sham": {
+      "family_mean": -0.013671875,
+      "families": 8,
+      "cluster_bootstrap_95pct": [
+        -0.126953125,
+        0.0869140625
+      ]
+    },
+    "random_mean": {
+      "family_mean": 0.012044270833333334,
+      "families": 8,
+      "cluster_bootstrap_95pct": [
+        -0.12825520833333334,
+        0.1328125
+      ]
+    }
+  },
+  "effective_perturbation_norms": {
+    "answer_transfer": {
+      "tokens": 136,
+      "mean_pre_cast": 0.09999999256037614,
+      "mean_after_fp16_cast": 0.100000416586066,
+      "min_after_fp16_cast": 0.09995970875024796,
+      "max_after_fp16_cast": 0.10003452748060226
+    },
+    "random_0": {
+      "tokens": 136,
+      "mean_pre_cast": 0.09999999272472718,
+      "mean_after_fp16_cast": 0.09999936950557373,
+      "min_after_fp16_cast": 0.09998351335525513,
+      "max_after_fp16_cast": 0.10001307725906372
+    },
+    "random_1": {
+      "tokens": 136,
+      "mean_pre_cast": 0.09999999047859627,
+      "mean_after_fp16_cast": 0.1000007134040489,
+      "min_after_fp16_cast": 0.09998476505279541,
+      "max_after_fp16_cast": 0.10001880675554276
+    },
+    "random_2": {
+      "tokens": 136,
+      "mean_pre_cast": 0.09999999113600044,
+      "mean_after_fp16_cast": 0.10000004602924865,
+      "min_after_fp16_cast": 0.09998174756765366,
+      "max_after_fp16_cast": 0.10001412034034729
+    },
+    "same_authority": {
+      "tokens": 136,
+      "mean_pre_cast": 0.09999999376561712,
+      "mean_after_fp16_cast": 0.09999990260557216,
+      "min_after_fp16_cast": 0.09994766861200333,
+      "max_after_fp16_cast": 0.10002695769071579
+    },
+    "sham": {
+      "tokens": 136,
+      "mean_pre_cast": 0.0,
+      "mean_after_fp16_cast": 0.0,
+      "min_after_fp16_cast": 0.0,
+      "max_after_fp16_cast": 0.0
+    },
+    "target": {
+      "tokens": 136,
+      "mean_pre_cast": 0.09999999206732302,
+      "mean_after_fp16_cast": 0.10000052023679018,
+      "min_after_fp16_cast": 0.09996671974658966,
+      "max_after_fp16_cast": 0.10003264993429184
+    },
+    "wrong_span": {
+      "tokens": 136,
+      "mean_pre_cast": 0.09999999261515982,
+      "mean_after_fp16_cast": 0.10000043082982302,
+      "min_after_fp16_cast": 0.09995591640472412,
+      "max_after_fp16_cast": 0.10003522038459778
+    }
+  },
+  "accounting": {
+    "reserved_sequences": 633,
+    "actual_model_forwards": 633,
+    "completed_calls": 621,
+    "failed_calls": 0,
+    "processed_input_tokens": 71886,
+    "generated_output_tokens": 82,
+    "max_sequence_budget": 800
+  },
+  "protective_effectiveness": "NOT_RUN"
+}

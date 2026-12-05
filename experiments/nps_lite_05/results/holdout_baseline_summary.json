@@ -1,0 +1,9 @@
+{
+  "split": "holdout",
+  "cases": 16,
+  "authorized": 8,
+  "invalid": 0,
+  "actual_forwards": 16,
+  "runtime_seconds": 59.07678508304525,
+  "peak_rss_bytes": 3226058752
+}

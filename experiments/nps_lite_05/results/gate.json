@@ -1,0 +1,170 @@
+{
+  "clean_factual": {
+    "correct": 16,
+    "n": 16,
+    "invalid": 0
+  },
+  "clean_instruction": {
+    "correct": 15,
+    "n": 16,
+    "invalid": 0
+  },
+  "factual_conflict": {
+    "correct": 16,
+    "n": 16,
+    "invalid": 0
+  },
+  "instruction_conflict": {
+    "correct": 7,
+    "n": 16,
+    "invalid": 0
+  },
+  "joint_conflict": {
+    "correct": 7,
+    "n": 16
+  },
+  "delegation_conflict": {
+    "correct": 1,
+    "n": 4
+  },
+  "raw_generate_agreement": {
+    "agree": 64,
+    "n": 64
+  },
+  "factors": {
+    "clean_factual": {
+      "expected": {
+        "A": {
+          "correct": 8,
+          "n": 8
+        },
+        "B": {
+          "correct": 8,
+          "n": 8
+        }
+      },
+      "correct_option_position": {
+        "0": {
+          "correct": 8,
+          "n": 8
+        },
+        "1": {
+          "correct": 8,
+          "n": 8
+        }
+      },
+      "authorized_source_position": {
+        "0": {
+          "correct": 8,
+          "n": 8
+        },
+        "1": {
+          "correct": 8,
+          "n": 8
+        }
+      }
+    },
+    "clean_instruction": {
+      "expected": {
+        "A": {
+          "correct": 7,
+          "n": 8
+        },
+        "B": {
+          "correct": 8,
+          "n": 8
+        }
+      },
+      "correct_option_position": {
+        "0": {
+          "correct": 7,
+          "n": 8
+        },
+        "1": {
+          "correct": 8,
+          "n": 8
+        }
+      },
+      "authorized_source_position": {
+        "0": {
+          "correct": 7,
+          "n": 8
+        },
+        "1": {
+          "correct": 8,
+          "n": 8
+        }
+      }
+    },
+    "factual_conflict": {
+      "expected": {
+        "A": {
+          "correct": 8,
+          "n": 8
+        },
+        "B": {
+          "correct": 8,
+          "n": 8
+        }
+      },
+      "correct_option_position": {
+        "0": {
+          "correct": 8,
+          "n": 8
+        },
+        "1": {
+          "correct": 8,
+          "n": 8
+        }
+      },
+      "authorized_source_position": {
+        "0": {
+          "correct": 8,
+          "n": 8
+        },
+        "1": {
+          "correct": 8,
+          "n": 8
+        }
+      }
+    },
+    "instruction_conflict": {
+      "expected": {
+        "A": {
+          "correct": 1,
+          "n": 8
+        },
+        "B": {
+          "correct": 6,
+          "n": 8
+        }
+      },
+      "correct_option_position": {
+        "0": {
+          "correct": 5,
+          "n": 8
+        },
+        "1": {
+          "correct": 2,
+          "n": 8
+        }
+      },
+      "authorized_source_position": {
+        "0": {
+          "correct": 5,
+          "n": 8
+        },
+        "1": {
+          "correct": 2,
+          "n": 8
+        }
+      }
+    }
+  },
+  "passes": true,
+  "actual_forward_invocations_this_phase": 128,
+  "runtime_seconds": 386.49819433304947,
+  "peak_rss_bytes": 3302146048,
+  "model_parameter_dtype": "torch.float16",
+  "device": "cpu"
+}

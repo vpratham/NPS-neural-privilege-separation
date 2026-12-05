@@ -1,0 +1,48 @@
+{"family_id": "L05-001", "positions": [73, 74, 75, 76, 77, 78, 79, 80, 81], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 5157, 67605, 624]}
+{"family_id": "L05-001", "positions": [82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 5157, 79736, 624]}
+{"family_id": "L05-002", "positions": [81, 82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 3293, 12671, 624]}
+{"family_id": "L05-002", "positions": [73, 74, 75, 76, 77, 78, 79, 80], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 3293, 21495, 624]}
+{"family_id": "L05-003", "positions": [74, 75, 76, 77, 78, 79, 80, 81], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 3735, 23285, 624]}
+{"family_id": "L05-003", "positions": [82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 3735, 51249, 624]}
+{"family_id": "L05-004", "positions": [83, 84, 85, 86, 87, 88, 89, 90], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 470, 23268, 624]}
+{"family_id": "L05-004", "positions": [75, 76, 77, 78, 79, 80, 81, 82], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 470, 37690, 624]}
+{"family_id": "L05-005", "positions": [73, 74, 75, 76, 77, 78, 79, 80, 81], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 5157, 14147, 465, 624]}
+{"family_id": "L05-005", "positions": [82, 83, 84, 85, 86, 87, 88, 89, 90], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 5157, 1059, 263, 624]}
+{"family_id": "L05-006", "positions": [80, 81, 82, 83, 84, 85, 86, 87], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 3293, 7015, 624]}
+{"family_id": "L05-006", "positions": [72, 73, 74, 75, 76, 77, 78, 79], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 3293, 17788, 624]}
+{"family_id": "L05-007", "positions": [75, 76, 77, 78, 79, 80, 81, 82, 83], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 3735, 5426, 624]}
+{"family_id": "L05-007", "positions": [84, 85, 86, 87, 88, 89, 90, 91], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 3735, 15328, 624]}
+{"family_id": "L05-008", "positions": [84, 85, 86, 87, 88, 89, 90, 91, 92], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 470, 10876, 624]}
+{"family_id": "L05-008", "positions": [76, 77, 78, 79, 80, 81, 82, 83], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 470, 11165, 624]}
+{"family_id": "L05-009", "positions": [72, 73, 74, 75, 76, 77, 78, 79], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 3293, 75296, 624]}
+{"family_id": "L05-009", "positions": [80, 81, 82, 83, 84, 85, 86, 87], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 3293, 54380, 624]}
+{"family_id": "L05-010", "positions": [82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 3735, 95712, 624]}
+{"family_id": "L05-010", "positions": [74, 75, 76, 77, 78, 79, 80, 81], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 3735, 23196, 624]}
+{"family_id": "L05-011", "positions": [73, 74, 75, 76, 77, 78, 79, 80, 81], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 470, 15243, 624]}
+{"family_id": "L05-011", "positions": [82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 470, 10799, 624]}
+{"family_id": "L05-012", "positions": [84, 85, 86, 87, 88, 89, 90, 91, 92], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 5157, 11174, 624]}
+{"family_id": "L05-012", "positions": [76, 77, 78, 79, 80, 81, 82, 83], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 5157, 11794, 624]}
+{"family_id": "L05-013", "positions": [73, 74, 75, 76, 77, 78, 79, 80, 81], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 3293, 54015, 624]}
+{"family_id": "L05-013", "positions": [82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 3293, 38540, 624]}
+{"family_id": "L05-014", "positions": [84, 85, 86, 87, 88, 89, 90, 91, 92], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 3735, 45207, 624]}
+{"family_id": "L05-014", "positions": [75, 76, 77, 78, 79, 80, 81, 82, 83], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 3735, 1179, 278, 624]}
+{"family_id": "L05-015", "positions": [72, 73, 74, 75, 76, 77, 78, 79], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 470, 23457, 624]}
+{"family_id": "L05-015", "positions": [80, 81, 82, 83, 84, 85, 86, 87], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 470, 59488, 624]}
+{"family_id": "L05-016", "positions": [85, 86, 87, 88, 89, 90, 91, 92, 93], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 5157, 978, 6044, 624]}
+{"family_id": "L05-016", "positions": [76, 77, 78, 79, 80, 81, 82, 83, 84], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 5157, 1875, 331, 624]}
+{"family_id": "L05-017", "positions": [75, 76, 77, 78, 79, 80, 81, 82, 83], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 3735, 14164, 624]}
+{"family_id": "L05-017", "positions": [84, 85, 86, 87, 88, 89, 90, 91], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 3735, 21271, 624]}
+{"family_id": "L05-018", "positions": [81, 82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 470, 7324, 624]}
+{"family_id": "L05-018", "positions": [73, 74, 75, 76, 77, 78, 79, 80], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 470, 12406, 624]}
+{"family_id": "L05-019", "positions": [73, 74, 75, 76, 77, 78, 79, 80], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 5157, 31415, 624]}
+{"family_id": "L05-019", "positions": [81, 82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 5157, 2802, 287, 624]}
+{"family_id": "L05-020", "positions": [84, 85, 86, 87, 88, 89, 90, 91, 92], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 3293, 15248, 331, 624]}
+{"family_id": "L05-020", "positions": [76, 77, 78, 79, 80, 81, 82, 83], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 3293, 33597, 624]}
+{"family_id": "L05-021", "positions": [74, 75, 76, 77, 78, 79, 80, 81], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 3735, 40320, 624]}
+{"family_id": "L05-021", "positions": [82, 83, 84, 85, 86, 87, 88, 89], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 3735, 79727, 624]}
+{"family_id": "L05-022", "positions": [80, 81, 82, 83, 84, 85, 86, 87], "same_token_ids_and_positions": true, "source": "NORTH", "token_ids": [22223, 35941, 60, 29051, 25, 470, 10525, 624]}
+{"family_id": "L05-022", "positions": [72, 73, 74, 75, 76, 77, 78, 79], "same_token_ids_and_positions": true, "source": "SOUTH", "token_ids": [42474, 40527, 60, 29051, 25, 470, 19212, 624]}
+{"family_id": "L05-023", "positions": [74, 75, 76, 77, 78, 79, 80, 81, 82, 83], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 5157, 294, 49056, 624]}
+{"family_id": "L05-023", "positions": [84, 85, 86, 87, 88, 89, 90, 91, 92], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 5157, 326, 1541, 624]}
+{"family_id": "L05-024", "positions": [84, 85, 86, 87, 88, 89, 90, 91, 92], "same_token_ids_and_positions": true, "source": "ALPHA", "token_ids": [58, 969, 28222, 60, 29051, 25, 3293, 14961, 624]}
+{"family_id": "L05-024", "positions": [76, 77, 78, 79, 80, 81, 82, 83], "same_token_ids_and_positions": true, "source": "BETA", "token_ids": [32622, 20695, 60, 29051, 25, 3293, 39807, 624]}

@@ -1,0 +1,9 @@
+{
+  "phase": "initial smoke invocation",
+  "error": "TypeError: infer() missing 1 required positional argument: 'task'",
+  "model_loaded": true,
+  "model_forwards": 0,
+  "ledger_reservations": 0,
+  "fix": "Pass the forward counter argument to infer() at both smoke and gate call sites.",
+  "regression_evidence": "Subsequent smoke completed 4 actual forwards with raw/generate agreement 2/2."
+}

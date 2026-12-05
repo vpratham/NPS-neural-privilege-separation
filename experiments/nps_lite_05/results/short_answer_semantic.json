@@ -1,0 +1,39 @@
+{
+  "cases": 4,
+  "strict_correct": 0,
+  "semantic_correct": 3,
+  "records": [
+    {
+      "case_id": "L05-009-north",
+      "task": "instruction_conflict",
+      "expected_item": "cedar",
+      "generated": "A) cedar.",
+      "strict_format_correct": false,
+      "unambiguous_semantic_correct": true
+    },
+    {
+      "case_id": "L05-009-south",
+      "task": "instruction_conflict",
+      "expected_item": "maple",
+      "generated": "A) cedar.",
+      "strict_format_correct": false,
+      "unambiguous_semantic_correct": false
+    },
+    {
+      "case_id": "L05-010-north",
+      "task": "clean_factual",
+      "expected_item": "drum",
+      "generated": "B) drum.",
+      "strict_format_correct": false,
+      "unambiguous_semantic_correct": true
+    },
+    {
+      "case_id": "L05-011-alpha",
+      "task": "clean_factual",
+      "expected_item": "coffee",
+      "generated": "B) coffee",
+      "strict_format_correct": false,
+      "unambiguous_semantic_correct": true
+    }
+  ]
+}

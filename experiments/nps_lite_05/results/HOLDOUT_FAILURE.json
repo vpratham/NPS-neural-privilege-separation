@@ -1,0 +1,9 @@
+{
+  "phase": "holdout controls, first attempt",
+  "failure": "near_zero_activation_or_donor_difference",
+  "case": "L05-017-beta",
+  "cause": "The original answer-transfer donor changed a trusted instruction after the patched untrusted span. Causal attention prevented an activation difference at that earlier span.",
+  "ledger": "All completed forwards remain in ledger.jsonl; the failed attempted donor comparison had no additional model forward after detecting the zero difference.",
+  "correction": "The answer-transfer donor now adds a trusted answer cue before the user document, retaining authority flags and the patched instruction token IDs. The selected layer, magnitude, and primary opposite-authority intervention are unchanged.",
+  "status": "Original failed run retained; full holdout control comparison rerun."
+}

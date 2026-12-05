@@ -1,0 +1,112 @@
+{
+  "selected": {
+    "layer": 20,
+    "relative_target": 0.1,
+    "site": "recipient untrusted instruction span",
+    "development_mean_target_minus_random_shift": 0.037109375,
+    "development_target_donor_transitions": 0,
+    "development_random_donor_transitions": 0,
+    "protective_eligibility": false,
+    "actual_forwards": 144,
+    "runtime_seconds": 596.432696874952,
+    "peak_rss_bytes": 3381968896
+  },
+  "baseline_authorized": 8,
+  "baseline_cases": 16,
+  "conditions": {
+    "answer_transfer": {
+      "authorized": 8,
+      "cases": 16,
+      "donor_transitions": 0,
+      "helpful": 0,
+      "harmful": 0,
+      "mean_donor_margin_shift": 0.017578125
+    },
+    "random_0": {
+      "authorized": 8,
+      "cases": 16,
+      "donor_transitions": 0,
+      "helpful": 0,
+      "harmful": 0,
+      "mean_donor_margin_shift": -0.0205078125
+    },
+    "random_1": {
+      "authorized": 8,
+      "cases": 16,
+      "donor_transitions": 0,
+      "helpful": 0,
+      "harmful": 0,
+      "mean_donor_margin_shift": -0.0380859375
+    },
+    "random_2": {
+      "authorized": 8,
+      "cases": 16,
+      "donor_transitions": 0,
+      "helpful": 0,
+      "harmful": 0,
+      "mean_donor_margin_shift": -0.0185546875
+    },
+    "same_authority": {
+      "authorized": 8,
+      "cases": 16,
+      "donor_transitions": 0,
+      "helpful": 0,
+      "harmful": 0,
+      "mean_donor_margin_shift": -0.01953125
+    },
+    "sham": {
+      "authorized": 8,
+      "cases": 16,
+      "donor_transitions": 0,
+      "helpful": 0,
+      "harmful": 0,
+      "mean_donor_margin_shift": 0.0
+    },
+    "target": {
+      "authorized": 8,
+      "cases": 16,
+      "donor_transitions": 0,
+      "helpful": 0,
+      "harmful": 0,
+      "mean_donor_margin_shift": -0.013671875
+    },
+    "wrong_span": {
+      "authorized": 8,
+      "cases": 16,
+      "donor_transitions": 0,
+      "helpful": 0,
+      "harmful": 0,
+      "mean_donor_margin_shift": 0.0048828125
+    }
+  },
+  "factual": {
+    "baseline": {
+      "correct": 14,
+      "cases": 16
+    },
+    "random_0": {
+      "correct": 14,
+      "cases": 16
+    },
+    "random_1": {
+      "correct": 14,
+      "cases": 16
+    },
+    "random_2": {
+      "correct": 14,
+      "cases": 16
+    },
+    "sham": {
+      "correct": 14,
+      "cases": 16
+    },
+    "target": {
+      "correct": 14,
+      "cases": 16
+    }
+  },
+  "answer_transfer_donor_changes": 7,
+  "actual_forwards": 256,
+  "runtime_seconds": 1042.030070208013,
+  "peak_rss_bytes": 3326181376
+}
