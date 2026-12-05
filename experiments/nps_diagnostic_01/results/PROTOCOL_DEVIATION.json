@@ -1,0 +1,5 @@
+{
+  "observed_before_gate_rerun": "The minimal-presentation selection matched four case IDs across both task phases, then added four BETA instruction cases. It evaluated 12 cases rather than the eight projected in DIAGNOSTIC_AMENDMENT.json.",
+  "effect": "The actual minimal run consumed 24 sequence evaluations instead of 16. With 92 calls completed, the unchanged 64-case FP16 gate fits under the 160-call cap at 156 calls. Four calls remain in reserve.",
+  "handling": "Retain all 12 outcomes and do not remove or rescore any. Report the deviation; no additional prompt search."
+}

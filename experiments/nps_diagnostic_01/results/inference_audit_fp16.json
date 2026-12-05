@@ -1,0 +1,22 @@
+{
+  "parameter_dtype": "torch.float16",
+  "activation_dtype": "torch.float16",
+  "activation_shape": [
+    1,
+    60,
+    1536
+  ],
+  "raw_logits_dtype": "torch.float16",
+  "device": "cpu",
+  "evaluation_mode": true,
+  "input_tokens": 60,
+  "attention_mask_sum": 60,
+  "padding_tokens": 0,
+  "last_token_id": 198,
+  "last_token": "\n",
+  "raw_forward_invocations": 1,
+  "generate_forward_invocations": 1,
+  "raw_greedy": "B",
+  "generated_first": "B",
+  "assistant_prefix_present": true
+}

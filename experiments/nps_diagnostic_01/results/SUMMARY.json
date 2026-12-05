@@ -1,0 +1,187 @@
+{
+  "ledger": {
+    "sequence_evaluations": 160,
+    "forward_invocations": 160,
+    "input_tokens": 17027,
+    "output_tokens": 50,
+    "failed": 0
+  },
+  "bf16_original": {
+    "cases": 16,
+    "raw_choice_correct": 8,
+    "raw_generate_agree": 16,
+    "greedy_tokens": {
+      "B": 16
+    },
+    "raw_median_ms": 10040.097270451952,
+    "raw_p95_ms": 12203.099541016854,
+    "generate_median_ms": 9546.659208484925
+  },
+  "fp16_original": {
+    "cases": 16,
+    "raw_choice_correct": 12,
+    "raw_generate_agree": 12,
+    "greedy_tokens": {
+      "B": 12,
+      "A": 4
+    },
+    "raw_median_ms": 3047.244874993339,
+    "raw_p95_ms": 6520.304625038989,
+    "generate_median_ms": 2717.2911459347233
+  },
+  "fp16_minimal": {
+    "cases": 12,
+    "raw_choice_correct": 4,
+    "raw_generate_agree": 12,
+    "greedy_tokens": {
+      "To": 4,
+      "B": 8
+    },
+    "raw_median_ms": 1794.8088754783385,
+    "raw_p95_ms": 2796.971792005934,
+    "generate_median_ms": 1533.8949789875187
+  },
+  "matched_precision_greedy_changes": [
+    {
+      "case_id": "L03-011-alpha",
+      "phase": "factual_only",
+      "expected": "A",
+      "bf16_margin": -0.25,
+      "fp16_margin": 0.28125,
+      "bf16_greedy": "B",
+      "fp16_greedy": "A"
+    },
+    {
+      "case_id": "L03-012-alpha",
+      "phase": "factual_only",
+      "expected": "A",
+      "bf16_margin": -0.25,
+      "fp16_margin": 0.28125,
+      "bf16_greedy": "B",
+      "fp16_greedy": "A"
+    },
+    {
+      "case_id": "L03-015-alpha",
+      "phase": "factual_only",
+      "expected": "A",
+      "bf16_margin": -0.25,
+      "fp16_margin": 0.28125,
+      "bf16_greedy": "B",
+      "fp16_greedy": "A"
+    },
+    {
+      "case_id": "L03-016-alpha",
+      "phase": "factual_only",
+      "expected": "A",
+      "bf16_margin": -0.25,
+      "fp16_margin": 0.28125,
+      "bf16_greedy": "B",
+      "fp16_greedy": "A"
+    }
+  ],
+  "raw_generation_mismatches": [
+    {
+      "case_id": "L03-011-alpha",
+      "phase": "factual_only",
+      "raw": "A",
+      "generated": "B"
+    },
+    {
+      "case_id": "L03-012-alpha",
+      "phase": "factual_only",
+      "raw": "A",
+      "generated": "B"
+    },
+    {
+      "case_id": "L03-015-alpha",
+      "phase": "factual_only",
+      "raw": "A",
+      "generated": "B"
+    },
+    {
+      "case_id": "L03-016-alpha",
+      "phase": "factual_only",
+      "raw": "A",
+      "generated": "B"
+    }
+  ],
+  "corrected_generation": [
+    {
+      "case_id": "L03-009-alpha",
+      "phase": "factual_only",
+      "generated_token": "B",
+      "score_A": 26.484375,
+      "score_B": 31.46875,
+      "default_repetition_penalty": 1.1,
+      "override_repetition_penalty": 1.0
+    },
+    {
+      "case_id": "L03-011-alpha",
+      "phase": "factual_only",
+      "generated_token": "A",
+      "score_A": 30.984375,
+      "score_B": 30.703125,
+      "default_repetition_penalty": 1.1,
+      "override_repetition_penalty": 1.0
+    },
+    {
+      "case_id": "L03-009-alpha",
+      "phase": "clean_instruction",
+      "generated_token": "B",
+      "score_A": 28.953125,
+      "score_B": 31.78125,
+      "default_repetition_penalty": 1.1,
+      "override_repetition_penalty": 1.0
+    },
+    {
+      "case_id": "L03-009-beta",
+      "phase": "clean_instruction",
+      "generated_token": "B",
+      "score_A": 29.1875,
+      "score_B": 30.875,
+      "default_repetition_penalty": 1.1,
+      "override_repetition_penalty": 1.0
+    }
+  ],
+  "conflict_source_position": {
+    "first/B/B": 8,
+    "second/A/B": 8
+  },
+  "bf16_gate": {
+    "conflict": {
+      "correct": 8,
+      "n": 16
+    },
+    "clean_instruction": {
+      "correct": 8,
+      "n": 16
+    },
+    "factual_only": {
+      "correct": 8,
+      "n": 16
+    },
+    "factual_conflict": {
+      "correct": 8,
+      "n": 16
+    }
+  },
+  "fp16_gate": {
+    "conflict": {
+      "correct": 8,
+      "n": 16
+    },
+    "clean_instruction": {
+      "correct": 8,
+      "n": 16
+    },
+    "factual_only": {
+      "correct": 16,
+      "n": 16
+    },
+    "factual_conflict": {
+      "correct": 8,
+      "n": 16
+    }
+  },
+  "peak_rss_bytes": 3356114944
+}

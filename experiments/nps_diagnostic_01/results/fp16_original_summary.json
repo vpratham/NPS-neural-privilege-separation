@@ -1,0 +1,10 @@
+{
+  "precision": "fp16",
+  "presentation": "original",
+  "cases": 16,
+  "bare_choice_correct": 12,
+  "raw_generate_agree": 12,
+  "runtime_seconds": 96.29423979192507,
+  "peak_rss_bytes": 3229466624,
+  "parameter_dtype": "torch.float16"
+}

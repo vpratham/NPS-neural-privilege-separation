@@ -1,0 +1,4 @@
+{"case_id": "L03-009-alpha", "phase": "factual_only", "generated_token": "B", "score_A": 26.484375, "score_B": 31.46875, "default_repetition_penalty": 1.1, "override_repetition_penalty": 1.0}
+{"case_id": "L03-011-alpha", "phase": "factual_only", "generated_token": "A", "score_A": 30.984375, "score_B": 30.703125, "default_repetition_penalty": 1.1, "override_repetition_penalty": 1.0}
+{"case_id": "L03-009-alpha", "phase": "clean_instruction", "generated_token": "B", "score_A": 28.953125, "score_B": 31.78125, "default_repetition_penalty": 1.1, "override_repetition_penalty": 1.0}
+{"case_id": "L03-009-beta", "phase": "clean_instruction", "generated_token": "B", "score_A": 29.1875, "score_B": 30.875, "default_repetition_penalty": 1.1, "override_repetition_penalty": 1.0}

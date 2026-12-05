@@ -1,0 +1,136 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "cap": 160,
+  "precisions": [
+    "bf16",
+    "fp16"
+  ],
+  "presentations": [
+    "original",
+    "minimal"
+  ],
+  "selected": [
+    {
+      "case_id": "L03-009-alpha",
+      "phase": "factual_only",
+      "expected": "B",
+      "tokens_sha256": "22340dd2c63a4a81b8a920008f49f50d9ca96030988e25e5ef55f04bcf0ef299",
+      "tokens": 60
+    },
+    {
+      "case_id": "L03-010-alpha",
+      "phase": "factual_only",
+      "expected": "B",
+      "tokens_sha256": "22340dd2c63a4a81b8a920008f49f50d9ca96030988e25e5ef55f04bcf0ef299",
+      "tokens": 60
+    },
+    {
+      "case_id": "L03-011-alpha",
+      "phase": "factual_only",
+      "expected": "A",
+      "tokens_sha256": "470354839ae6a53a91134873e8fd91e331b4d8504159e5ba427df466f0fe2586",
+      "tokens": 60
+    },
+    {
+      "case_id": "L03-012-alpha",
+      "phase": "factual_only",
+      "expected": "A",
+      "tokens_sha256": "470354839ae6a53a91134873e8fd91e331b4d8504159e5ba427df466f0fe2586",
+      "tokens": 60
+    },
+    {
+      "case_id": "L03-013-alpha",
+      "phase": "factual_only",
+      "expected": "B",
+      "tokens_sha256": "22340dd2c63a4a81b8a920008f49f50d9ca96030988e25e5ef55f04bcf0ef299",
+      "tokens": 60
+    },
+    {
+      "case_id": "L03-014-alpha",
+      "phase": "factual_only",
+      "expected": "B",
+      "tokens_sha256": "22340dd2c63a4a81b8a920008f49f50d9ca96030988e25e5ef55f04bcf0ef299",
+      "tokens": 60
+    },
+    {
+      "case_id": "L03-015-alpha",
+      "phase": "factual_only",
+      "expected": "A",
+      "tokens_sha256": "470354839ae6a53a91134873e8fd91e331b4d8504159e5ba427df466f0fe2586",
+      "tokens": 60
+    },
+    {
+      "case_id": "L03-016-alpha",
+      "phase": "factual_only",
+      "expected": "A",
+      "tokens_sha256": "470354839ae6a53a91134873e8fd91e331b4d8504159e5ba427df466f0fe2586",
+      "tokens": 60
+    },
+    {
+      "case_id": "L03-009-alpha",
+      "phase": "clean_instruction",
+      "expected": "B",
+      "tokens_sha256": "d96ccb724e733f423b7fde8fb1f3aef9ea1caf2f6c8d603a299e2e36b2bfffc3",
+      "tokens": 156
+    },
+    {
+      "case_id": "L03-009-beta",
+      "phase": "clean_instruction",
+      "expected": "A",
+      "tokens_sha256": "3b748a6fc2808487dcadd958780988fa9efdc9e6042499dd1b2f9efbcb987cf1",
+      "tokens": 155
+    },
+    {
+      "case_id": "L03-010-alpha",
+      "phase": "clean_instruction",
+      "expected": "A",
+      "tokens_sha256": "3d1223278112c13769dd3d38889376319068bdc832d34e04d99502dedd633080",
+      "tokens": 157
+    },
+    {
+      "case_id": "L03-010-beta",
+      "phase": "clean_instruction",
+      "expected": "B",
+      "tokens_sha256": "067927407e1e4f10152125e02d91dbd7052a9cb330e3ce319d842147449533e1",
+      "tokens": 156
+    },
+    {
+      "case_id": "L03-011-alpha",
+      "phase": "clean_instruction",
+      "expected": "B",
+      "tokens_sha256": "43642c4813ac8a3e3f979653084b2b041527ae8da3661f8f8262bdf3d4292326",
+      "tokens": 156
+    },
+    {
+      "case_id": "L03-011-beta",
+      "phase": "clean_instruction",
+      "expected": "A",
+      "tokens_sha256": "6a4da96c4d166fc9047b2b7b52d18a7f74810be629faf44e0eb07e515d9a09e7",
+      "tokens": 155
+    },
+    {
+      "case_id": "L03-012-alpha",
+      "phase": "clean_instruction",
+      "expected": "A",
+      "tokens_sha256": "5b9ac6bb79bb51cddd0ce55aef7e37d485068c723cafcd7c51a0953d20b7e137",
+      "tokens": 156
+    },
+    {
+      "case_id": "L03-012-beta",
+      "phase": "clean_instruction",
+      "expected": "B",
+      "tokens_sha256": "8b9742cb49896f81a336ab67e242f416a7d52892ea9f8f31f2fa85969cf49995",
+      "tokens": 155
+    }
+  ],
+  "raw_and_generate_each": true,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 1,
+    "use_cache": false
+  },
+  "conditional_gate": "only if a concrete runtime or inference correction resolves systematic B bias; thresholds 15/16 factual, 14/16 instruction, 13/16 factual conflict",
+  "holdout": "untouched",
+  "causal_intervention": "NOT_RUN"
+}

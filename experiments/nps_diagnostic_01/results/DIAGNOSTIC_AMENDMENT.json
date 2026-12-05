@@ -1,0 +1,12 @@
+{
+  "timing": "After the frozen BF16/FP16 original-presentation comparisons, before further model calls",
+  "observation": "FP16 raw forward selected A on four factual cases, but one-token generate selected B. The snapshot generation_config.json sets repetition_penalty=1.1.",
+  "next_checks": [
+    "Four fixed previously inspected cases: repeat one-token generation with repetition_penalty=1.0 and output_scores=True",
+    "Eight fixed minimal-presentation cases at FP16 with repetition_penalty=1.0",
+    "Rerun the unchanged 64-case development gate at FP16 using raw forward logits"
+  ],
+  "budget_projection": "64 completed + 4 corrected-generation + 16 minimal-presentation + 64 gate = 148 sequence evaluations, leaving 12 reserve",
+  "holdout": "NOT_RUN",
+  "causal_intervention": "NOT_RUN"
+}
