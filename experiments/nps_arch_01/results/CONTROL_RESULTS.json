@@ -1,0 +1,4 @@
+{
+  "status": "NOT_RUN",
+  "reason": "The behavioral gate failed before uniform, static, dynamic, random-head, and provenance-shuffled comparative evaluation."
+}

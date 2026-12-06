@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE",
+  "source": "exact development gate replay",
+  "original_gate": {
+    "clean_factual": 6,
+    "clean_instruction": 6,
+    "factual": 5
+  },
+  "summary": {
+    "clean_factual": {
+      "correct": 6,
+      "n": 8,
+      "invalid": 0
+    },
+    "clean_instruction": {
+      "correct": 6,
+      "n": 8,
+      "invalid": 0
+    },
+    "factual": {
+      "correct": 5,
+      "n": 8,
+      "invalid": 0
+    }
+  },
+  "actual_forwards": 24,
+  "runtime_seconds": 52.19029308401514,
+  "peak_rss_bytes": 3409117184
+}

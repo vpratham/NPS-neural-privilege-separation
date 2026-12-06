@@ -1,0 +1,9 @@
+{
+  "status": "FAILED",
+  "gate": {
+    "clean_factual": 6,
+    "clean_instruction": 6,
+    "factual": 5
+  },
+  "actual_forwards": 24
+}

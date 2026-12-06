@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE_FOR_EXECUTED_STAGES",
+  "implementation_check_final_run_seconds": 12.050315291038714,
+  "implementation_check_final_run_peak_rss_bytes": 3230187520,
+  "first_development_gate_seconds_from_ledger": 51.83022904396057,
+  "development_gate_replay_seconds": 52.19029308401514,
+  "development_gate_replay_peak_rss_bytes": 3409117184,
+  "development_gate_replay_case_latency_median_ms": 1901.3321660459042,
+  "development_gate_replay_case_latency_p95_ms": 2962.9149170359597,
+  "matched_attention_backend_latency_overhead": "NOT_ESTABLISHED: one smoke prompt measured original SDPA 2.485 s and routed N0 1.568 s in that execution order; warmup and ordering confound this comparison.",
+  "swap_rate": "NOT_MEASURED"
+}

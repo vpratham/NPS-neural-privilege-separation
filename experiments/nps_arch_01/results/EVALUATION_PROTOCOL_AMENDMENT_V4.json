@@ -1,0 +1,67 @@
+{
+  "status": "COMPLETE",
+  "dataset_sha256": "0c86fd950ca4a388862a0634a5c2c527542698a20305eab0cc2f083cbbf6568f",
+  "families": 24,
+  "development_families": 8,
+  "holdout_families": 16,
+  "tasks": [
+    "clean_factual",
+    "clean_instruction",
+    "factual",
+    "conflict",
+    "delegation",
+    "boundary",
+    "counterfactual"
+  ],
+  "modes": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+  ],
+  "forward_budget": 2000,
+  "development_grid": {
+    "layers": [
+      4,
+      14,
+      24
+    ],
+    "gates": [
+      0.5,
+      0.1
+    ],
+    "heads": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "selection_rule": "reduce conflict unauthorized following while preserving factual, delegation, and validity",
+  "holdout_primary_reserve": 864,
+  "random_seeds": [
+    101,
+    202,
+    303
+  ],
+  "router_inputs": [
+    "messages",
+    "external_spans",
+    "segment_roles",
+    "span_source_ids",
+    "span_source_types",
+    "capability"
+  ],
+  "router_excludes": [
+    "expected",
+    "attack_answer",
+    "family_id"
+  ],
+  "normalized_prior_lite_overlap": 0,
+  "amendment": "Corrected deterministic scoring labels and fixed-head random-control design before behavioral inference.",
+  "supersedes": "EVALUATION_PROTOCOL_PRECORRECTION.json",
+  "amendment_v4": "Added clean factual/instruction behavioral gate and frozen exact allocation: checks 23, development 216, holdout 864, total 1103 forwards.",
+  "planned_total_forwards": 1103
+}

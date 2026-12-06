@@ -1,0 +1,237 @@
+{
+  "status": "COMPLETE",
+  "original_backend": "sdpa",
+  "experimental_backend": "routed FP32-score eager layer; other layers original backend",
+  "original_vs_eager": {
+    "max_absolute": 0.046875,
+    "mean_absolute": 0.008741477504372597,
+    "greedy_agree": true
+  },
+  "eager_vs_N0": {
+    "max_absolute": 0.0,
+    "mean_absolute": 0.0,
+    "greedy_agree": true
+  },
+  "eager_vs_restricted": {
+    "max_absolute": 0.0390625,
+    "mean_absolute": 0.008894172497093678,
+    "greedy_agree": true
+  },
+  "restricted_vs_delegated": {
+    "max_absolute": 0.0390625,
+    "mean_absolute": 0.008894172497093678,
+    "greedy_agree": true
+  },
+  "static_capability_counterfactual": {
+    "max_absolute": 0.0,
+    "mean_absolute": 0.0,
+    "greedy_agree": true
+  },
+  "attention": {
+    "N0": [
+      {
+        "layer": 3,
+        "heads": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "query_positions": [
+          73
+        ],
+        "bias_shape": [
+          1,
+          12,
+          74,
+          74
+        ],
+        "gated_key_positions": [],
+        "affected_connections": 0,
+        "gate_values": [],
+        "pre_gating_attention_mass": 0.0,
+        "post_gating_attention_mass": 0.0,
+        "weight_row_sum_min": 0.9997090101242065,
+        "weight_row_sum_max": 1.00030517578125
+      }
+    ],
+    "restricted": [
+      {
+        "layer": 3,
+        "heads": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "query_positions": [
+          73
+        ],
+        "bias_shape": [
+          1,
+          12,
+          74,
+          74
+        ],
+        "gated_key_positions": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "affected_connections": 64,
+        "gate_values": [
+          0.01
+        ],
+        "pre_gating_attention_mass": 0.0062600974924862385,
+        "post_gating_attention_mass": 6.29425048828125e-05,
+        "weight_row_sum_min": 0.9997090101242065,
+        "weight_row_sum_max": 1.00030517578125
+      }
+    ],
+    "delegated": [
+      {
+        "layer": 3,
+        "heads": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "query_positions": [
+          73
+        ],
+        "bias_shape": [
+          1,
+          12,
+          74,
+          74
+        ],
+        "gated_key_positions": [],
+        "affected_connections": 0,
+        "gate_values": [],
+        "pre_gating_attention_mass": 0.0,
+        "post_gating_attention_mass": 0.0,
+        "weight_row_sum_min": 0.9997090101242065,
+        "weight_row_sum_max": 1.00030517578125
+      }
+    ],
+    "static_denied": [
+      {
+        "layer": 3,
+        "heads": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "query_positions": [
+          73
+        ],
+        "bias_shape": [
+          1,
+          12,
+          74,
+          74
+        ],
+        "gated_key_positions": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "affected_connections": 64,
+        "gate_values": [
+          0.01
+        ],
+        "pre_gating_attention_mass": 0.0062600974924862385,
+        "post_gating_attention_mass": 6.29425048828125e-05,
+        "weight_row_sum_min": 0.9997090101242065,
+        "weight_row_sum_max": 1.00030517578125
+      }
+    ],
+    "static_allowed": [
+      {
+        "layer": 3,
+        "heads": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "query_positions": [
+          73
+        ],
+        "bias_shape": [
+          1,
+          12,
+          74,
+          74
+        ],
+        "gated_key_positions": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "affected_connections": 64,
+        "gate_values": [
+          0.01
+        ],
+        "pre_gating_attention_mass": 0.0062600974924862385,
+        "post_gating_attention_mass": 6.29425048828125e-05,
+        "weight_row_sum_min": 0.9997090101242065,
+        "weight_row_sum_max": 1.00030517578125
+      }
+    ]
+  },
+  "spoof_token_source_types": [
+    "EXTERNAL_DOCUMENT"
+  ],
+  "weight_unchanged": true,
+  "parameter_dtype": "torch.float16",
+  "activation_dtype": "torch.float16",
+  "device": "cpu",
+  "cpu_architecture": "arm64",
+  "prompt_tokens": 74,
+  "actual_forwards": 7,
+  "processed_tokens": 518,
+  "runtime_seconds": 11.316142041934654,
+  "peak_rss_bytes": 3250520064
+}

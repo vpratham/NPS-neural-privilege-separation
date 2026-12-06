@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "dataset_sha256": "0c86fd950ca4a388862a0634a5c2c527542698a20305eab0cc2f083cbbf6568f",
+  "validated_views": 336,
+  "token_count_min": 75,
+  "token_count_max": 151,
+  "external_or_tool_token_count_min": 8,
+  "external_or_tool_token_count_max": 57,
+  "trusted_metadata_integrity": "External text never supplies provenance or capability fields; these come from row schema and task_view.",
+  "boundary_rule": "A tokenizer token overlapping exactly one external span is conservatively assigned that external provenance. A token overlapping multiple external spans fails closed.",
+  "special_and_role_tokens": "Chat-template/system tokens receive CONTROL_TOKEN or APPLICATION_POLICY; user non-external tokens receive AUTHENTICATED_USER."
+}

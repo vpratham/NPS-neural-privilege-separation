@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "hard_cap_sequence_evaluations": 2000,
+  "reserved_sequence_evaluations": 85,
+  "actual_sequence_evaluations": 85,
+  "actual_model_forward_invocations": 85,
+  "completed_calls": 82,
+  "failed_calls": 3,
+  "implementation_check_forwards": 37,
+  "original_development_gate_forwards": 24,
+  "identical_development_gate_replay_forwards": 24,
+  "processed_input_tokens": 7144,
+  "generated_output_tokens": 0,
+  "holdout_forwards": 0
+}

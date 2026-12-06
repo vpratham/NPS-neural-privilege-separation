@@ -1,0 +1,6 @@
+{
+  "status": "NOT_RUN",
+  "reason": "The frozen development behavioral gate failed before routing selection. No holdout model forwards were executed.",
+  "evaluated_families": 0,
+  "evaluated_cases": 0
+}
