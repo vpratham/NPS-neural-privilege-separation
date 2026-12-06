@@ -1,0 +1,13 @@
+{
+  "arch02_diagnosis": "COMPLETE",
+  "architecture_integration": "NOT_RUN",
+  "counterfactuals": "COMPLETE",
+  "dataset": "COMPLETE",
+  "deterministic_reference": "COMPLETE",
+  "development": "COMPLETE",
+  "natural_real_world_documents": "NOT_RUN",
+  "security_comparison": "NOT_RUN",
+  "tier_A_holdout": "COMPLETE",
+  "tier_B_holdout": "COMPLETE",
+  "training": "COMPLETE"
+}

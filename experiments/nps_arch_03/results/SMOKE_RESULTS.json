@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETE",
+  "mode": "E4",
+  "updates": 2,
+  "losses": [
+    7.421835899353027,
+    7.930047988891602
+  ],
+  "gradient_and_checkpoint": "train_one completed and saved E4_SMOKE.pt",
+  "peak_rss_bytes": 454819840
+}

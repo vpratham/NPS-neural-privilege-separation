@@ -1,0 +1,15 @@
+{
+  "backward_invocations": 1995,
+  "deterministic_parser_calls": 768,
+  "development_forward_invocations_not_logged_per_call": 96,
+  "failed_attempts": 0,
+  "full_training_updates": 1992,
+  "individual_model_sequence_evaluations": 36528,
+  "model_forward_invocations": 5163,
+  "model_input_tokens": 776007,
+  "neural_holdout_and_counterfactual_forwards": 3072,
+  "note": "Training and evaluation calls have durable per-call records. Development batch forwards are reconstructed from six documented 256-example dev passes at batch16; focused test forwards excluded.",
+  "optimizer_updates": 1995,
+  "status": "COMPLETE_WITH_RECONSTRUCTED_DEVELOPMENT_FORWARDS",
+  "training_smoke_updates": 3
+}

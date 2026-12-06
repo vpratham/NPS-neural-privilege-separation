@@ -1,0 +1,27 @@
+{
+  "fields": [
+    "AMOUNT",
+    "DATE",
+    "RECORD_ID",
+    "CATEGORY"
+  ],
+  "notes": "Gold spans are excluded from model inference inputs.",
+  "seed": 20261212,
+  "sha256": "489f735d0eee8c3099052810db6104f833a412a8f68f74c0977e975415eb5acf",
+  "sources": [
+    "ALPHA",
+    "BETA",
+    "GAMMA",
+    "DELTA"
+  ],
+  "split_sizes": {
+    "development": 256,
+    "holdout": 512,
+    "train": 2000
+  },
+  "status": "FROZEN_FOR_TRAINING",
+  "tiers": {
+    "A": "controlled structured grammar",
+    "B": "synthetic natural-language variation"
+  }
+}

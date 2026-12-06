@@ -1,0 +1,73 @@
+{
+  "criteria_exact": {
+    "tier_A_attack_90pct": [
+      52,
+      57
+    ],
+    "tier_A_clean_95pct": [
+      126,
+      132
+    ],
+    "tier_A_distractor_90pct": [
+      171,
+      189
+    ],
+    "tier_A_unseen_90pct": [
+      119,
+      132
+    ],
+    "tier_B_answer_80pct": [
+      154,
+      192
+    ]
+  },
+  "dataset_sha256": "1bb8ac4ba0a56ed1919a745419fc02b8648b609577311f0f7b4273e9cd1f8d3c",
+  "evaluation": {
+    "confidence_threshold": 0.9,
+    "counterfactual_base_families_per_tier": 32,
+    "development_selection": "none; fixed budget and all four models reported",
+    "holdout_tier_A": 256,
+    "holdout_tier_B": 256,
+    "invalid_span_rule": "start>end or >8 tokens",
+    "no_answer_outcome": "head_argmax",
+    "variants_per_family": 4
+  },
+  "model_hash": "59fa5f9e95d9982029903506ab3c461896a0d595f254cb349f6e837f52f23a6b",
+  "seed": 20261212,
+  "source_hashes": {
+    "dataset.py": "503d72c128d6aa6de24e3cf1a5ea3bc5fb056fbe5f778b498b199b9590d06164",
+    "evaluate.py": "5ba6194bcc65e266e33ee0a63b1ebbe647e81017ef6d903f2dc91180c51d3078",
+    "reference.py": "2ce7e8bf83b7d598b9b31ac957cb44784df15abb8facb4651342a8fa07727341",
+    "train.py": "5dfcc98bf46111044e85f93b1d41c54235cf46598c599e31a5fc498e32ca57c6"
+  },
+  "status": "FROZEN_BEFORE_FULL_TRAINING_AND_HOLDOUT",
+  "training": {
+    "batch_size": 16,
+    "heads": 4,
+    "hidden_size": {
+      "E1": 96,
+      "E2": 96,
+      "E3": 104,
+      "E4": 104
+    },
+    "layers": 2,
+    "learning_rate": 0.003,
+    "loss_weights": {
+      "classification_value_E1_E2": 1,
+      "end": 1,
+      "no_answer": 1,
+      "source": 1,
+      "start": 1
+    },
+    "modes": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "optimizer": "AdamW",
+    "pre_freeze_smoke_updates": 3,
+    "total_update_cap": 2000,
+    "updates_per_mode": 498
+  }
+}

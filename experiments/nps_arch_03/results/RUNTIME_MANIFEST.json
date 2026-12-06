@@ -1,0 +1,19 @@
+{
+  "batch_size": 16,
+  "device": "cpu",
+  "evaluation_elapsed_s": 1.8295876250012952,
+  "model_parameters": {
+    "E1": 229310,
+    "E2": 238526,
+    "E3": 225897,
+    "E4": 236713
+  },
+  "peak_evaluation_rss_bytes": 465289216,
+  "peak_training_rss_bytes": 458031104,
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.6",
+  "status": "COMPLETE",
+  "torch": "2.9.0",
+  "training_elapsed_s": 11.179767456998889,
+  "weight_dtype": "float32"
+}
