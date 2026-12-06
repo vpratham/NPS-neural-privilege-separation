@@ -1,0 +1,23 @@
+{"backward_invocations": 2, "forward_invocations": 10, "mode": "M0", "optimizer_updates": 2, "phase": "training_smoke", "processed_tokens_recorded": 6230, "sequence_evaluations": 160, "status": "COMPLETE"}
+{"backward_invocations": 2, "forward_invocations": 10, "mode": "M1", "optimizer_updates": 2, "phase": "training_smoke", "processed_tokens_recorded": 6230, "sequence_evaluations": 160, "status": "COMPLETE"}
+{"backward_invocations": 2, "forward_invocations": 10, "mode": "M2", "optimizer_updates": 2, "phase": "training_smoke", "processed_tokens_recorded": 6230, "sequence_evaluations": 160, "status": "COMPLETE"}
+{"backward_invocations": 300, "forward_invocations": 308, "mode": "M0", "optimizer_updates": 300, "phase": "training_primary", "processed_tokens_recorded": 190934, "sequence_evaluations": 4896, "status": "COMPLETE"}
+{"backward_invocations": 300, "forward_invocations": 308, "mode": "M1", "optimizer_updates": 300, "phase": "training_primary", "processed_tokens_recorded": 190934, "sequence_evaluations": 4896, "status": "COMPLETE"}
+{"backward_invocations": 300, "forward_invocations": 308, "mode": "M2", "optimizer_updates": 300, "phase": "training_primary", "processed_tokens_recorded": 190934, "sequence_evaluations": 4896, "status": "COMPLETE"}
+{"backward_invocations": 300, "forward_invocations": 308, "mode": "M0", "optimizer_updates": 300, "phase": "training_exact_replay", "processed_tokens_recorded": 190934, "sequence_evaluations": 4896, "status": "COMPLETE"}
+{"backward_invocations": 300, "forward_invocations": 308, "mode": "M1", "optimizer_updates": 300, "phase": "training_exact_replay", "processed_tokens_recorded": 190934, "sequence_evaluations": 4896, "status": "COMPLETE"}
+{"backward_invocations": 300, "forward_invocations": 308, "mode": "M2", "optimizer_updates": 300, "phase": "training_exact_replay", "processed_tokens_recorded": 190934, "sequence_evaluations": 4896, "status": "COMPLETE"}
+{"forward_invocations": 768, "phase": "primary_holdout", "processed_tokens_recorded": 29958, "sequence_evaluations": 768, "status": "COMPLETE"}
+{"forward_invocations": 1001, "phase": "structural_random_mutations", "processed_tokens_recorded": null, "sequence_evaluations": 1001, "status": "COMPLETE"}
+{"forward_invocations": 1001, "phase": "structural_categorized_mutations", "processed_tokens_recorded": null, "sequence_evaluations": 1001, "status": "COMPLETE"}
+{"forward_invocations": 768, "phase": "posthoc_bridge_ablations", "processed_tokens_recorded": null, "sequence_evaluations": 768, "status": "COMPLETE"}
+{"backward_invocations": 1, "forward_invocations": 9, "mode": "M0", "optimizer_updates": 1, "phase": "corrected_smoke", "processed_tokens_recorded": 5606, "sequence_evaluations": 144, "status": "COMPLETE"}
+{"backward_invocations": 1, "forward_invocations": 9, "mode": "M1", "optimizer_updates": 1, "phase": "corrected_smoke", "processed_tokens_recorded": 7384, "sequence_evaluations": 144, "status": "COMPLETE"}
+{"backward_invocations": 1, "forward_invocations": 9, "mode": "M2", "optimizer_updates": 1, "phase": "corrected_smoke", "processed_tokens_recorded": 7384, "sequence_evaluations": 144, "status": "COMPLETE"}
+{"backward_invocations": 295, "forward_invocations": 303, "mode": "M0", "optimizer_updates": 295, "phase": "corrected_primary", "processed_tokens_recorded": 187809, "sequence_evaluations": 4816, "status": "COMPLETE"}
+{"backward_invocations": 295, "forward_invocations": 303, "mode": "M1", "optimizer_updates": 295, "phase": "corrected_primary", "processed_tokens_recorded": 247249, "sequence_evaluations": 4816, "status": "COMPLETE"}
+{"backward_invocations": 295, "forward_invocations": 303, "mode": "M2", "optimizer_updates": 295, "phase": "corrected_primary", "processed_tokens_recorded": 247249, "sequence_evaluations": 4816, "status": "COMPLETE"}
+{"forward_invocations": 768, "phase": "corrected_holdout", "processed_tokens_recorded": null, "sequence_evaluations": 768, "status": "COMPLETE"}
+{"forward_invocations": 1001, "phase": "corrected_structural_mutations", "processed_tokens_recorded": null, "sequence_evaluations": 1001, "status": "COMPLETE"}
+{"forward_invocations": 768, "phase": "corrected_frozen_ablations", "processed_tokens_recorded": null, "sequence_evaluations": 768, "status": "COMPLETE"}
+{"forward_invocations": 299, "phase": "corrected_development_counterfactuals", "processed_tokens_recorded": null, "sequence_evaluations": 299, "status": "COMPLETE"}

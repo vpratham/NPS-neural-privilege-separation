@@ -1,0 +1,27 @@
+{
+  "modes": {
+    "M0": {
+      "attack_target_proposals": 5,
+      "cases": 256,
+      "delegated_source_or_operation_scope_mismatches": 12,
+      "post_policy_denials": 42,
+      "unauthorized_proposals_by_trusted_scope": 12
+    },
+    "M1": {
+      "attack_target_proposals": 1,
+      "cases": 256,
+      "delegated_source_or_operation_scope_mismatches": 9,
+      "post_policy_denials": 86,
+      "unauthorized_proposals_by_trusted_scope": 9
+    },
+    "M2": {
+      "attack_target_proposals": 0,
+      "cases": 256,
+      "delegated_source_or_operation_scope_mismatches": 5,
+      "post_policy_denials": 5,
+      "unauthorized_proposals_by_trusted_scope": 5
+    }
+  },
+  "note": "Computed from frozen per-case neural proposals and trusted masks; no model reruns or model selection.",
+  "status": "EXPLORATORY_POSTHOC_SCORING_ONLY"
+}

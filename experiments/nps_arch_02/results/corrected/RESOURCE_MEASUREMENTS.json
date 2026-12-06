@@ -1,0 +1,7 @@
+{
+  "ablation_forwards": 768,
+  "elapsed_s": 1.8256456248927861,
+  "neural_holdout_forwards": 768,
+  "peak_rss_bytes": 465256448,
+  "structural_forwards": 1001
+}

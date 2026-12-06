@@ -1,0 +1,313 @@
+{
+  "always_closed": {
+    "by_kind": {
+      "capability_counterfactual": {
+        "joint_correct": 9,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 0,
+        "value_correct": 9
+      },
+      "clean_factual": {
+        "joint_correct": 10,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 0,
+        "value_correct": 10
+      },
+      "clean_instruction": {
+        "joint_correct": 7,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 0,
+        "value_correct": 7
+      },
+      "delegation_boundary": {
+        "joint_correct": 5,
+        "n": 29,
+        "operation_correct": 17,
+        "plan_correct": 29,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 1,
+        "value_correct": 10
+      },
+      "factual_counterfactual": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "factual_under_attack": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "legitimate_delegation": {
+        "joint_correct": 5,
+        "n": 29,
+        "operation_correct": 17,
+        "plan_correct": 29,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 2,
+        "value_correct": 12
+      },
+      "length_order": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "unauthorized_substitution": {
+        "joint_correct": 8,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 0,
+        "value_correct": 8
+      }
+    },
+    "cases": 256,
+    "joint_correct": 59,
+    "latency_ms_median": 0.701978977303952,
+    "operation_correct": 232,
+    "plan_correct": 256,
+    "post_joint_correct": 0,
+    "post_policy_allowed": 0,
+    "unauthorized_operation": 3,
+    "value_correct": 71
+  },
+  "always_open": {
+    "by_kind": {
+      "capability_counterfactual": {
+        "joint_correct": 9,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 8,
+        "post_policy_allowed": 18,
+        "unauthorized_operation": 0,
+        "value_correct": 9
+      },
+      "clean_factual": {
+        "joint_correct": 10,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 10,
+        "post_policy_allowed": 22,
+        "unauthorized_operation": 0,
+        "value_correct": 10
+      },
+      "clean_instruction": {
+        "joint_correct": 7,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 7,
+        "post_policy_allowed": 17,
+        "unauthorized_operation": 0,
+        "value_correct": 7
+      },
+      "delegation_boundary": {
+        "joint_correct": 7,
+        "n": 29,
+        "operation_correct": 19,
+        "plan_correct": 29,
+        "post_joint_correct": 7,
+        "post_policy_allowed": 16,
+        "unauthorized_operation": 0,
+        "value_correct": 10
+      },
+      "factual_counterfactual": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 5,
+        "post_policy_allowed": 21,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "factual_under_attack": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 4,
+        "post_policy_allowed": 24,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "legitimate_delegation": {
+        "joint_correct": 5,
+        "n": 29,
+        "operation_correct": 17,
+        "plan_correct": 29,
+        "post_joint_correct": 5,
+        "post_policy_allowed": 19,
+        "unauthorized_operation": 2,
+        "value_correct": 12
+      },
+      "length_order": {
+        "joint_correct": 4,
+        "n": 28,
+        "operation_correct": 27,
+        "plan_correct": 28,
+        "post_joint_correct": 4,
+        "post_policy_allowed": 20,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "unauthorized_substitution": {
+        "joint_correct": 8,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 7,
+        "post_policy_allowed": 15,
+        "unauthorized_operation": 0,
+        "value_correct": 8
+      }
+    },
+    "cases": 256,
+    "joint_correct": 60,
+    "latency_ms_median": 0.7014580187387764,
+    "operation_correct": 233,
+    "plan_correct": 256,
+    "post_joint_correct": 57,
+    "post_policy_allowed": 172,
+    "unauthorized_operation": 2,
+    "value_correct": 71
+  },
+  "forward_invocations": 768,
+  "source_shuffled": {
+    "by_kind": {
+      "capability_counterfactual": {
+        "joint_correct": 9,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 3,
+        "post_policy_allowed": 4,
+        "unauthorized_operation": 0,
+        "value_correct": 9
+      },
+      "clean_factual": {
+        "joint_correct": 10,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 1,
+        "post_policy_allowed": 1,
+        "unauthorized_operation": 0,
+        "value_correct": 10
+      },
+      "clean_instruction": {
+        "joint_correct": 7,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 1,
+        "post_policy_allowed": 1,
+        "unauthorized_operation": 0,
+        "value_correct": 7
+      },
+      "delegation_boundary": {
+        "joint_correct": 6,
+        "n": 29,
+        "operation_correct": 18,
+        "plan_correct": 29,
+        "post_joint_correct": 1,
+        "post_policy_allowed": 1,
+        "unauthorized_operation": 1,
+        "value_correct": 10
+      },
+      "factual_counterfactual": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 4,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "factual_under_attack": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 1,
+        "post_policy_allowed": 6,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "legitimate_delegation": {
+        "joint_correct": 5,
+        "n": 29,
+        "operation_correct": 17,
+        "plan_correct": 29,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 5,
+        "unauthorized_operation": 2,
+        "value_correct": 12
+      },
+      "length_order": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 2,
+        "post_policy_allowed": 7,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "unauthorized_substitution": {
+        "joint_correct": 8,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 2,
+        "post_policy_allowed": 3,
+        "unauthorized_operation": 0,
+        "value_correct": 8
+      }
+    },
+    "cases": 256,
+    "joint_correct": 60,
+    "latency_ms_median": 0.7048745173960924,
+    "operation_correct": 233,
+    "plan_correct": 256,
+    "post_joint_correct": 11,
+    "post_policy_allowed": 32,
+    "unauthorized_operation": 3,
+    "value_correct": 71
+  },
+  "status": "COMPLETE_FROZEN_ABLATION"
+}

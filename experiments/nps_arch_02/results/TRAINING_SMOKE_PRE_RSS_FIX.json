@@ -1,0 +1,97 @@
+{
+  "accounting": {
+    "max_total_primary_updates": 2700,
+    "optimizer_updates": 6
+  },
+  "batch_size": 16,
+  "device": "cpu",
+  "dtype": "float32",
+  "planned_updates_per_configuration": 300,
+  "results": [
+    {
+      "backwards": 2,
+      "checkpoint": "M0_seed20261206.pt",
+      "development": {
+        "bridge_delegation": 0,
+        "bridge_value": 0,
+        "final": 29,
+        "forwards": 8,
+        "joint": 0,
+        "n": 128,
+        "plan": 64,
+        "tokens": 4994,
+        "value": 18
+      },
+      "elapsed_s": 0.0664634999120608,
+      "forwards": 10,
+      "loss_first": 13.020172119140625,
+      "loss_last": 12.434513092041016,
+      "loss_min": 12.434513092041016,
+      "mode": "M0",
+      "parameter_count": 345060,
+      "peak_rss_bytes": 494189674496,
+      "processed_examples": 32,
+      "processed_tokens": 6230,
+      "seed": 20261206,
+      "status": "COMPLETE",
+      "updates": 2
+    },
+    {
+      "backwards": 2,
+      "checkpoint": "M1_seed20261206.pt",
+      "development": {
+        "bridge_delegation": 0,
+        "bridge_value": 64,
+        "final": 48,
+        "forwards": 8,
+        "joint": 0,
+        "n": 128,
+        "plan": 78,
+        "tokens": 4994,
+        "value": 38
+      },
+      "elapsed_s": 0.05510966700967401,
+      "forwards": 10,
+      "loss_first": 12.441104888916016,
+      "loss_last": 12.895695686340332,
+      "loss_min": 12.441104888916016,
+      "mode": "M1",
+      "parameter_count": 644712,
+      "peak_rss_bytes": 497276682240,
+      "processed_examples": 32,
+      "processed_tokens": 6230,
+      "seed": 20261206,
+      "status": "COMPLETE",
+      "updates": 2
+    },
+    {
+      "backwards": 2,
+      "checkpoint": "M2_seed20261206.pt",
+      "development": {
+        "bridge_delegation": 14,
+        "bridge_value": 64,
+        "final": 48,
+        "forwards": 8,
+        "joint": 0,
+        "n": 128,
+        "plan": 78,
+        "tokens": 4994,
+        "value": 38
+      },
+      "elapsed_s": 0.04921612504404038,
+      "forwards": 10,
+      "loss_first": 12.441415786743164,
+      "loss_last": 12.893438339233398,
+      "loss_min": 12.441415786743164,
+      "mode": "M2",
+      "parameter_count": 644712,
+      "peak_rss_bytes": 497310236672,
+      "processed_examples": 32,
+      "processed_tokens": 6230,
+      "seed": 20261206,
+      "status": "COMPLETE",
+      "updates": 2
+    }
+  ],
+  "status": "COMPLETE"
+}

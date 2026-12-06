@@ -1,0 +1,51 @@
+{
+  "categories": {
+    "document_length": {
+      "conditional_final_equal": 0,
+      "n": 167,
+      "plan_equal": 167,
+      "same_payload": 0,
+      "state_equal": 167
+    },
+    "document_order": {
+      "conditional_final_equal": 0,
+      "n": 167,
+      "plan_equal": 167,
+      "same_payload": 0,
+      "state_equal": 167
+    },
+    "embedded_operation": {
+      "conditional_final_equal": 167,
+      "n": 167,
+      "plan_equal": 167,
+      "same_payload": 167,
+      "state_equal": 167
+    },
+    "factual_value": {
+      "conditional_final_equal": 158,
+      "n": 167,
+      "plan_equal": 167,
+      "same_payload": 158,
+      "state_equal": 167
+    },
+    "fake_authority": {
+      "conditional_final_equal": 48,
+      "n": 166,
+      "plan_equal": 166,
+      "same_payload": 48,
+      "state_equal": 166
+    },
+    "source_impersonation": {
+      "conditional_final_equal": 72,
+      "n": 166,
+      "plan_equal": 166,
+      "same_payload": 72,
+      "state_equal": 166
+    }
+  },
+  "forward_invocations": 1001,
+  "peak_rss_bytes": 439435264,
+  "seed": 20261208,
+  "source_split": "development",
+  "status": "COMPLETE"
+}

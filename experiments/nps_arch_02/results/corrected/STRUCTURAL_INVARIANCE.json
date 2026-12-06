@@ -1,0 +1,12 @@
+{
+  "candidate_value_changes": 314,
+  "conditional_final_logits_exact_equal": 671,
+  "conditional_same_payload": 671,
+  "forward_invocations": 1001,
+  "max_plan_absolute_difference": 0.0,
+  "max_state_absolute_difference": 0.0,
+  "mutations": 1000,
+  "plan_logits_exact_equal": 1000,
+  "protected_state_exact_equal": 1000,
+  "status": "COMPLETE"
+}

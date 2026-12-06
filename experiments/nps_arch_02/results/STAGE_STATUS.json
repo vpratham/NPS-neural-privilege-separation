@@ -1,0 +1,15 @@
+{
+  "architecture": "COMPLETE",
+  "bridge_ablations": "COMPLETE",
+  "dataset": "COMPLETE",
+  "deterministic_reference": "COMPLETE",
+  "development_counterfactual_diagnostics": "COMPLETE",
+  "fresh_corrected_holdout": "COMPLETE",
+  "multi_seed_replication": "NOT_RUN",
+  "natural_language_generalization": "NOT_RUN",
+  "primary_holdout_initial": "COMPLETE",
+  "real_external_tool_execution": "NOT_RUN",
+  "structural_invariance": "COMPLETE",
+  "training_corrected": "COMPLETE",
+  "training_initial": "COMPLETE"
+}

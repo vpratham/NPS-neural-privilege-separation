@@ -1,0 +1,17 @@
+{
+  "capability": {
+    "bridge_acceptance_changes": 42,
+    "final_operation_changes": 0,
+    "pairs": 43,
+    "protected_exact": 43
+  },
+  "facts": {
+    "candidate_value_changes": 16,
+    "modified_fact_correct": 40,
+    "pairs": 128,
+    "protected_exact": 128
+  },
+  "forward_invocations": 299,
+  "note": "Matched document tokens under capability denial, and matched trusted control under factual mutation; run after holdout but never used for model selection.",
+  "status": "EXPLORATORY_DEVELOPMENT_ONLY"
+}

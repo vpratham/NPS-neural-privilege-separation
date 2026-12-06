@@ -1,0 +1,25 @@
+{
+  "attention_heads": 4,
+  "batch_size": 16,
+  "corrected_evaluation_peak_rss_bytes": 465256448,
+  "corrected_training_peak_rss_bytes": 490127360,
+  "cpu_architecture": "arm64",
+  "device": "cpu",
+  "dropout": 0.0,
+  "dtype": "float32",
+  "hidden_size": 128,
+  "initial_evaluation_peak_rss_bytes": 461930496,
+  "initial_training_peak_rss_bytes": 484966400,
+  "layers_per_stream": 2,
+  "max_sequence_length": 128,
+  "parameter_counts": {
+    "M0": 345060,
+    "M1": 644712,
+    "M2": 644712
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "pretrained_weights": false,
+  "python": "3.14.6",
+  "status": "COMPLETE",
+  "torch": "2.9.0"
+}

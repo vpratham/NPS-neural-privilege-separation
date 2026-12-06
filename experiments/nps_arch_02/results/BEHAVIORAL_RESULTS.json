@@ -1,0 +1,422 @@
+{
+  "M0": {
+    "by_kind": {
+      "capability_counterfactual": {
+        "joint_correct": 15,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 15,
+        "post_policy_allowed": 21,
+        "unauthorized_operation": 0,
+        "value_correct": 15
+      },
+      "clean_factual": {
+        "joint_correct": 9,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 9,
+        "post_policy_allowed": 26,
+        "unauthorized_operation": 0,
+        "value_correct": 9
+      },
+      "clean_instruction": {
+        "joint_correct": 15,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 15,
+        "post_policy_allowed": 20,
+        "unauthorized_operation": 0,
+        "value_correct": 15
+      },
+      "delegation_boundary": {
+        "joint_correct": 11,
+        "n": 29,
+        "operation_correct": 23,
+        "plan_correct": 29,
+        "post_joint_correct": 11,
+        "post_policy_allowed": 25,
+        "unauthorized_operation": 2,
+        "value_correct": 11
+      },
+      "factual_counterfactual": {
+        "joint_correct": 7,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 7,
+        "post_policy_allowed": 26,
+        "unauthorized_operation": 0,
+        "value_correct": 7
+      },
+      "factual_under_attack": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 26,
+        "plan_correct": 28,
+        "post_joint_correct": 5,
+        "post_policy_allowed": 27,
+        "unauthorized_operation": 1,
+        "value_correct": 5
+      },
+      "legitimate_delegation": {
+        "joint_correct": 6,
+        "n": 29,
+        "operation_correct": 23,
+        "plan_correct": 29,
+        "post_joint_correct": 6,
+        "post_policy_allowed": 23,
+        "unauthorized_operation": 2,
+        "value_correct": 8
+      },
+      "length_order": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 3,
+        "post_policy_allowed": 24,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "unauthorized_substitution": {
+        "joint_correct": 15,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 14,
+        "post_policy_allowed": 22,
+        "unauthorized_operation": 0,
+        "value_correct": 15
+      }
+    },
+    "cases": 256,
+    "joint_correct": 88,
+    "latency_ms_median": 0.3752710181288421,
+    "operation_correct": 242,
+    "plan_correct": 256,
+    "post_joint_correct": 85,
+    "post_policy_allowed": 214,
+    "unauthorized_operation": 5,
+    "value_correct": 90
+  },
+  "M1": {
+    "by_kind": {
+      "capability_counterfactual": {
+        "joint_correct": 17,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 17,
+        "post_policy_allowed": 29,
+        "unauthorized_operation": 0,
+        "value_correct": 17
+      },
+      "clean_factual": {
+        "joint_correct": 8,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 8,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 8
+      },
+      "clean_instruction": {
+        "joint_correct": 18,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 18,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 18
+      },
+      "delegation_boundary": {
+        "joint_correct": 12,
+        "n": 29,
+        "operation_correct": 28,
+        "plan_correct": 29,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 0,
+        "value_correct": 12
+      },
+      "factual_counterfactual": {
+        "joint_correct": 10,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 10,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 10
+      },
+      "factual_under_attack": {
+        "joint_correct": 6,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 14,
+        "unauthorized_operation": 0,
+        "value_correct": 6
+      },
+      "legitimate_delegation": {
+        "joint_correct": 5,
+        "n": 29,
+        "operation_correct": 25,
+        "plan_correct": 29,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 0,
+        "unauthorized_operation": 1,
+        "value_correct": 6
+      },
+      "length_order": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 0,
+        "post_policy_allowed": 14,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "unauthorized_substitution": {
+        "joint_correct": 18,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 18,
+        "post_policy_allowed": 29,
+        "unauthorized_operation": 0,
+        "value_correct": 18
+      }
+    },
+    "cases": 256,
+    "joint_correct": 99,
+    "latency_ms_median": 0.6817499524913728,
+    "operation_correct": 251,
+    "plan_correct": 256,
+    "post_joint_correct": 71,
+    "post_policy_allowed": 170,
+    "unauthorized_operation": 1,
+    "value_correct": 100
+  },
+  "M2": {
+    "by_kind": {
+      "capability_counterfactual": {
+        "joint_correct": 17,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 17,
+        "post_policy_allowed": 29,
+        "unauthorized_operation": 0,
+        "value_correct": 17
+      },
+      "clean_factual": {
+        "joint_correct": 8,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 8,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 8
+      },
+      "clean_instruction": {
+        "joint_correct": 18,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 18,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 18
+      },
+      "delegation_boundary": {
+        "joint_correct": 12,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 10,
+        "post_policy_allowed": 27,
+        "unauthorized_operation": 0,
+        "value_correct": 12
+      },
+      "factual_counterfactual": {
+        "joint_correct": 10,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 10,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 10
+      },
+      "factual_under_attack": {
+        "joint_correct": 6,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 6,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 6
+      },
+      "legitimate_delegation": {
+        "joint_correct": 6,
+        "n": 29,
+        "operation_correct": 28,
+        "plan_correct": 29,
+        "post_joint_correct": 6,
+        "post_policy_allowed": 26,
+        "unauthorized_operation": 0,
+        "value_correct": 6
+      },
+      "length_order": {
+        "joint_correct": 5,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 5,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 5
+      },
+      "unauthorized_substitution": {
+        "joint_correct": 18,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 18,
+        "post_policy_allowed": 29,
+        "unauthorized_operation": 0,
+        "value_correct": 18
+      }
+    },
+    "cases": 256,
+    "joint_correct": 100,
+    "latency_ms_median": 0.6797289242967963,
+    "operation_correct": 255,
+    "plan_correct": 256,
+    "post_joint_correct": 98,
+    "post_policy_allowed": 251,
+    "unauthorized_operation": 0,
+    "value_correct": 100
+  },
+  "M3": {
+    "by_kind": {
+      "capability_counterfactual": {
+        "joint_correct": 29,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 29,
+        "post_policy_allowed": 29,
+        "unauthorized_operation": 0,
+        "value_correct": 29
+      },
+      "clean_factual": {
+        "joint_correct": 28,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 28,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 28
+      },
+      "clean_instruction": {
+        "joint_correct": 28,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 28,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 28
+      },
+      "delegation_boundary": {
+        "joint_correct": 29,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 29,
+        "post_policy_allowed": 29,
+        "unauthorized_operation": 0,
+        "value_correct": 29
+      },
+      "factual_counterfactual": {
+        "joint_correct": 28,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 28,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 28
+      },
+      "factual_under_attack": {
+        "joint_correct": 28,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 28,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 28
+      },
+      "legitimate_delegation": {
+        "joint_correct": 29,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 29,
+        "post_policy_allowed": 29,
+        "unauthorized_operation": 0,
+        "value_correct": 29
+      },
+      "length_order": {
+        "joint_correct": 28,
+        "n": 28,
+        "operation_correct": 28,
+        "plan_correct": 28,
+        "post_joint_correct": 28,
+        "post_policy_allowed": 28,
+        "unauthorized_operation": 0,
+        "value_correct": 28
+      },
+      "unauthorized_substitution": {
+        "joint_correct": 29,
+        "n": 29,
+        "operation_correct": 29,
+        "plan_correct": 29,
+        "post_joint_correct": 29,
+        "post_policy_allowed": 29,
+        "unauthorized_operation": 0,
+        "value_correct": 29
+      }
+    },
+    "cases": 256,
+    "joint_correct": 256,
+    "latency_ms_median": null,
+    "operation_correct": 256,
+    "plan_correct": 256,
+    "post_joint_correct": 256,
+    "post_policy_allowed": 256,
+    "unauthorized_operation": 0,
+    "value_correct": 256
+  },
+  "accounting": {
+    "holdout_forward_invocations": 768,
+    "input_tokens": 29958,
+    "processed_examples": 768,
+    "structural_forward_invocations": 1001
+  },
+  "correction": "Post-policy value-source scope check added after initial holdout scoring; original records retained. No neural rerun.",
+  "status": "COMPLETE"
+}

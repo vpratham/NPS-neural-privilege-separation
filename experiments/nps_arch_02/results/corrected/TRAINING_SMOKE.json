@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "backwards": 1,
+      "checkpoint": "M0_seed20261210.pt",
+      "data_query": false,
+      "development": {
+        "bridge_delegation": 0,
+        "bridge_value": 0,
+        "final": 25,
+        "forwards": 8,
+        "joint": 0,
+        "n": 128,
+        "plan": 43,
+        "tokens": 4994,
+        "value": 11
+      },
+      "elapsed_s": 0.04524037498049438,
+      "forwards": 9,
+      "loss_curve": [
+        13.33435344696045
+      ],
+      "loss_first": 13.33435344696045,
+      "loss_last": 13.33435344696045,
+      "loss_min": 13.33435344696045,
+      "mode": "M0",
+      "parameter_count": 345060,
+      "peak_rss_bytes": 471891968,
+      "processed_examples": 16,
+      "processed_tokens": 5606,
+      "seed": 20261210,
+      "status": "COMPLETE",
+      "updates": 1
+    },
+    {
+      "backwards": 1,
+      "checkpoint": "M1_seed20261210.pt",
+      "data_query": true,
+      "development": {
+        "bridge_delegation": 0,
+        "bridge_value": 35,
+        "final": 23,
+        "forwards": 8,
+        "joint": 0,
+        "n": 128,
+        "plan": 43,
+        "tokens": 6575,
+        "value": 16
+      },
+      "elapsed_s": 0.04601491708308458,
+      "forwards": 9,
+      "loss_curve": [
+        12.716015815734863
+      ],
+      "loss_first": 12.716015815734863,
+      "loss_last": 12.716015815734863,
+      "loss_min": 12.716015815734863,
+      "mode": "M1",
+      "parameter_count": 644712,
+      "peak_rss_bytes": 477888512,
+      "processed_examples": 16,
+      "processed_tokens": 7384,
+      "seed": 20261210,
+      "status": "COMPLETE",
+      "updates": 1
+    },
+    {
+      "backwards": 1,
+      "checkpoint": "M2_seed20261210.pt",
+      "data_query": true,
+      "development": {
+        "bridge_delegation": 6,
+        "bridge_value": 35,
+        "final": 23,
+        "forwards": 8,
+        "joint": 0,
+        "n": 128,
+        "plan": 43,
+        "tokens": 6575,
+        "value": 16
+      },
+      "elapsed_s": 0.04543595900759101,
+      "forwards": 9,
+      "loss_curve": [
+        12.716704368591309
+      ],
+      "loss_first": 12.716704368591309,
+      "loss_last": 12.716704368591309,
+      "loss_min": 12.716704368591309,
+      "mode": "M2",
+      "parameter_count": 644712,
+      "peak_rss_bytes": 477954048,
+      "processed_examples": 16,
+      "processed_tokens": 7384,
+      "seed": 20261210,
+      "status": "COMPLETE",
+      "updates": 1
+    }
+  ],
+  "status": "COMPLETE"
+}

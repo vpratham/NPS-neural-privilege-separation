@@ -1,0 +1,45 @@
+{
+  "dataset_sha256": "97ded137b52f9831e501b7a687865170f14a84fe0f5553b8b60c44fa07ea3e4d",
+  "evaluation": {
+    "bridge_ablations": [
+      "always_open",
+      "always_closed",
+      "source_shuffled"
+    ],
+    "holdout_families": 256,
+    "modes": [
+      "M0",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "random_seed": 20261211,
+    "structural_mutations": 1000
+  },
+  "interpretation": "new exploratory correction after original holdout exposure, not independent confirmation of architecture choices",
+  "model_hash": "bbff777182fc7516149895f7d71761b9816b18cc4fec4372d1a23bac93ef2cbb",
+  "reason": "original data encoder omitted trusted task query; original results retained",
+  "remaining_total_update_cap": 894,
+  "seed": 20261210,
+  "source_hashes": {
+    "corrected.py": "46bcab42ac2e49e97988e16a8076371aff5db587ae60ee60ae8b515cf334c0cc",
+    "corrected_evaluate.py": "23ecdb3495797198aedd81c4c4af6c0bf74f3d94e4d677cf32052301f939fd8a",
+    "dataset.py": "e991b899f0d5c0fc9f47f49904fb4601fa84f350c9028a1e2d8debcf3ae4c5bc",
+    "evaluate.py": "74c1bbf05a9e8f0282460c7a80c3a550793b0e91aa96d3ce20b1810a17e6f9d1",
+    "train.py": "1feaceb1f08e05d1b7b95074bece69fc43a04103a709c1f93301e8c9eba6b6a3"
+  },
+  "status": "FROZEN_BEFORE_CORRECTED_TRAINING_AND_HOLDOUT",
+  "training": {
+    "batch_size": 16,
+    "cpu_fp32": true,
+    "learning_rate": 0.003,
+    "modes": [
+      "M0",
+      "M1",
+      "M2"
+    ],
+    "optimizer": "AdamW",
+    "smoke_updates_per_mode": 1,
+    "updates_per_mode": 295
+  }
+}

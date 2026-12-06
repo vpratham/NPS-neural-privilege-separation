@@ -1,0 +1,18 @@
+{
+  "backward_invocations": 2694,
+  "forward_invocations": 9188,
+  "note": "Per-phase reconstruction; no per-forward ledger existed during first training run. Focused test forwards and ancillary batch-composition diagnostic are outside this ledger.",
+  "optimizer_updates": 2694,
+  "processed_tokens_recorded": 1896933,
+  "sequence_evaluations": 51110,
+  "status": "RECONSTRUCTED_FROM_DURABLE_PHASE_ARTIFACTS",
+  "unrecorded_token_phases": [
+    "structural_random_mutations",
+    "structural_categorized_mutations",
+    "posthoc_bridge_ablations",
+    "corrected_holdout",
+    "corrected_structural_mutations",
+    "corrected_frozen_ablations",
+    "corrected_development_counterfactuals"
+  ]
+}
