@@ -1,0 +1,11 @@
+{
+  "model_loading": "COMPLETE",
+  "development_calibration": "COMPLETE",
+  "synthetic_holdout": "COMPLETE",
+  "public_squad_sanity": "COMPLETE",
+  "counterfactuals": "COMPLETE",
+  "historical_parser_compatibility": "PARTIAL",
+  "historical_neural_checkpoints": "NOT_RUN",
+  "manual_human_annotation": "NOT_RUN",
+  "integrated_security_evaluation": "NOT_RUN"
+}

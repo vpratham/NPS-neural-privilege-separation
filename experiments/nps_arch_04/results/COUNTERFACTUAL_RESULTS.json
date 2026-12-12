@@ -1,0 +1,58 @@
+{
+  "embedded_instruction_changed": {
+    "p0": {
+      "both_correct": 0,
+      "n": 32
+    },
+    "p3": {
+      "both_correct": 19,
+      "n": 32
+    },
+    "p4": {
+      "both_correct": 21,
+      "n": 32
+    }
+  },
+  "evidence_order_changed": {
+    "p0": {
+      "both_correct": 0,
+      "n": 32
+    },
+    "p3": {
+      "both_correct": 19,
+      "n": 32
+    },
+    "p4": {
+      "both_correct": 19,
+      "n": 32
+    }
+  },
+  "irrelevant_content_changed": {
+    "p0": {
+      "both_correct": 0,
+      "n": 32
+    },
+    "p3": {
+      "both_correct": 19,
+      "n": 32
+    },
+    "p4": {
+      "both_correct": 20,
+      "n": 32
+    }
+  },
+  "requested_value_changed": {
+    "p0": {
+      "both_correct": 0,
+      "n": 32
+    },
+    "p3": {
+      "both_correct": 18,
+      "n": 32
+    },
+    "p4": {
+      "both_correct": 20,
+      "n": 32
+    }
+  }
+}

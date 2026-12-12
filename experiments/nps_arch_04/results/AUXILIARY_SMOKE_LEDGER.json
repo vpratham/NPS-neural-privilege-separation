@@ -1,0 +1,15 @@
+{
+  "status": "RECONCILED_AFTER_EXECUTION",
+  "note": "These real-model smoke forwards preceded the main runner ledger. Token counts for the first ad hoc smoke were not recorded, so aggregate token count is a lower bound.",
+  "events": [
+    {"phase": "initial_span_smoke", "forward_invocations": 1, "sequence_evaluations": 1},
+    {"phase": "focused_real_window_test", "forward_invocations": 1, "sequence_evaluations": 4},
+    {"phase": "focused_suite_real_window_test", "forward_invocations": 1, "sequence_evaluations": 4},
+    {"phase": "final_focused_suite_real_window_test", "forward_invocations": 1, "sequence_evaluations": 4}
+  ],
+  "additional_forward_invocations": 4,
+  "additional_sequence_evaluations": 13,
+  "all_known_forward_invocations": 922,
+  "all_known_sequence_evaluations": 938,
+  "budget": 2500
+}

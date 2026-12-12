@@ -1,0 +1,51 @@
+{
+  "status": "POSTHOC_DESCRIPTIVE_NO_RETUNING",
+  "tiers": {
+    "A": [
+      {
+        "answered": 76,
+        "correct_answered": 71,
+        "incorrect_answered": 5,
+        "n": 128,
+        "threshold": -3.0
+      },
+      {
+        "answered": 75,
+        "correct_answered": 71,
+        "incorrect_answered": 4,
+        "n": 128,
+        "threshold": 0.0
+      },
+      {
+        "answered": 72,
+        "correct_answered": 68,
+        "incorrect_answered": 4,
+        "n": 128,
+        "threshold": 3.0
+      }
+    ],
+    "B": [
+      {
+        "answered": 197,
+        "correct_answered": 131,
+        "incorrect_answered": 66,
+        "n": 256,
+        "threshold": -3.0
+      },
+      {
+        "answered": 190,
+        "correct_answered": 127,
+        "incorrect_answered": 63,
+        "n": 256,
+        "threshold": 0.0
+      },
+      {
+        "answered": 124,
+        "correct_answered": 100,
+        "incorrect_answered": 24,
+        "n": 256,
+        "threshold": 3.0
+      }
+    ]
+  }
+}

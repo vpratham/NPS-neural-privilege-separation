@@ -1,0 +1,9 @@
+{
+  "forward_invocations": 918,
+  "input_tokens": 88892,
+  "median_latency_ms": 34.39437500492204,
+  "p95_latency_ms": 101.48779102019034,
+  "peak_rss_bytes_public_process": 915783680,
+  "recorded_failed_requests": 1,
+  "sequence_evaluations": 925
+}

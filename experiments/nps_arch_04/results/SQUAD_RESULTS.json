@@ -1,0 +1,1799 @@
+{
+  "exact": 182,
+  "f1_mean": 0.7552806058320765,
+  "n": 256,
+  "outcomes": [
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572a005f1d046914007796b7",
+      "no_answer": false,
+      "prediction": "soy farmers"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5725b33f6a3fe71400b89530",
+      "no_answer": false,
+      "prediction": "shock\","
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "56e1ddfce3433e14004231d6",
+      "no_answer": false,
+      "prediction": "protein structure prediction"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "572827fc3acd2414000df5bd",
+      "no_answer": false,
+      "prediction": "26.2% from 45 to 64, and 10.9% who were 65 years of age or older"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572fe92204bcaa1900d76e97",
+      "no_answer": false,
+      "prediction": "Lake \u00dcberlingen"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5727d6faff5b5019007d969b",
+      "no_answer": false,
+      "prediction": "18 million"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572726c9708984140094da7e",
+      "no_answer": false,
+      "prediction": "Marshall Cohen"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5729de24af94a219006aa68d",
+      "no_answer": false,
+      "prediction": "more positive"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "571ccd9b5efbb31900334df8",
+      "no_answer": false,
+      "prediction": "pressure swing adsorption"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572667e2f1498d1400e8de90",
+      "no_answer": false,
+      "prediction": "xenoliths"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5728fb6a1d04691400778ef7",
+      "no_answer": false,
+      "prediction": "breaking the law for self-gratification"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "572a12381d0469140077972b",
+      "no_answer": false,
+      "prediction": "Harvard economist"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5727c3b02ca10214002d95bc",
+      "no_answer": false,
+      "prediction": "William Ellery Channing and Ralph Waldo Emerson"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "571caac55efbb31900334dca",
+      "no_answer": false,
+      "prediction": "March 29, 1883"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "571cebc05efbb31900334e4a",
+      "no_answer": false,
+      "prediction": "oxidant"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572f60f4947a6a140053c8ec",
+      "no_answer": false,
+      "prediction": "the Central Bridge"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "570960cf200fba1400367f02",
+      "no_answer": false,
+      "prediction": "31 July 2013"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572883153acd2414000dfa73",
+      "no_answer": false,
+      "prediction": "Ilkhanate"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5726701add62a815002e84cb",
+      "no_answer": false,
+      "prediction": "synforms"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5725f7cd38643c19005acf23",
+      "no_answer": false,
+      "prediction": "494,665"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "57302a3aa23a5019007fced0",
+      "no_answer": false,
+      "prediction": "neighboring Pakistan"
+    },
+    {
+      "exact": false,
+      "f1": 0.7692307692307693,
+      "id": "572fc41f947a6a140053cc81",
+      "no_answer": false,
+      "prediction": "who speaks in chamber debates and the amount of time for which they are allowed to speak"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5726baf2dd62a815002e8e77",
+      "no_answer": false,
+      "prediction": "Steymann v Staatssecretaris van Justitie"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572ff56304bcaa1900d76f2d",
+      "no_answer": false,
+      "prediction": "Pannerdens Kanaal"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "571ce7f25efbb31900334e3e",
+      "no_answer": false,
+      "prediction": "carbon dioxide"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57274d1cdd62a815002e9ab2",
+      "no_answer": false,
+      "prediction": "\u20ac25,000 per year"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "572883a33acd2414000dfa7d",
+      "no_answer": false,
+      "prediction": "Qara-Khitay"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "572f567cb2c2fd1400568040",
+      "no_answer": false,
+      "prediction": "in 1939"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5727afa82ca10214002d93c5",
+      "no_answer": false,
+      "prediction": "1639"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "571c97e2dd7acb1400e4c120",
+      "no_answer": false,
+      "prediction": "0.9%"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "56de3f784396321400ee26fd",
+      "no_answer": false,
+      "prediction": "Isaac Komnenos"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5728ebcb3acd2414000e01d9",
+      "no_answer": false,
+      "prediction": "whether or not to plead guilty"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57106d2fb654c5140001f8f1",
+      "no_answer": false,
+      "prediction": "1622"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "570d3468b3d812140066d543",
+      "no_answer": false,
+      "prediction": "Ford's Victorian plants"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "57115ac550c2381900b54a79",
+      "no_answer": false,
+      "prediction": "turbine type steam engines"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57268882f1498d1400e8e30a",
+      "no_answer": false,
+      "prediction": "Charles Darwin"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57267947f1498d1400e8e0ef",
+      "no_answer": false,
+      "prediction": "the laboratory"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5727478cf1498d1400e8f59c",
+      "no_answer": false,
+      "prediction": "prep schools"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572ff56304bcaa1900d76f2e",
+      "no_answer": false,
+      "prediction": "Nederrijn"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57264e2f708984140094c1e3",
+      "no_answer": false,
+      "prediction": "Polymerase Chain Reaction (PCR) techniques"
+    },
+    {
+      "exact": false,
+      "f1": 0.8,
+      "id": "573399b54776f41900660e65",
+      "no_answer": false,
+      "prediction": "the initial Three-Year Plan"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "572ffd75b2c2fd14005686e9",
+      "no_answer": false,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "570d4606b3d812140066d619",
+      "no_answer": false,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57376c50c3c5551400e51ed0",
+      "no_answer": false,
+      "prediction": "orthogonal components"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "57267947f1498d1400e8e0ec",
+      "no_answer": false,
+      "prediction": "individual locations are analyzed for their exact chemical compositions and variation in composition within individual crystals"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "573003dd947a6a140053cf44",
+      "no_answer": false,
+      "prediction": "7000 years"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5727526cdd62a815002e9b10",
+      "no_answer": false,
+      "prediction": "Public-Private Partnering"
+    },
+    {
+      "exact": false,
+      "f1": 0.15384615384615385,
+      "id": "572a0bebaf94a219006aa772",
+      "no_answer": false,
+      "prediction": "2010 drought had three epicenters where vegetation died off, whereas in 2005"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "56e1ddfce3433e14004231d5",
+      "no_answer": false,
+      "prediction": "more efficient solutions"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57300bf504bcaa1900d77089",
+      "no_answer": false,
+      "prediction": "September 1944"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572750df5951b619008f882f",
+      "no_answer": false,
+      "prediction": "Education Service Contracting"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "56e1ce08e3433e14004231a4",
+      "no_answer": false,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "571163172419e314009555e7",
+      "no_answer": false,
+      "prediction": "thermodynamic"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5729e1e36aef0514001550bb",
+      "no_answer": false,
+      "prediction": "In 2014"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "56de3efccffd8e1900b4b6fe",
+      "no_answer": false,
+      "prediction": "380 years"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "5733a1854776f41900660f0e",
+      "no_answer": false,
+      "prediction": "60 rooms"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "57261f9f271a42140099d4ac",
+      "no_answer": false,
+      "prediction": "Kissinger's dominance"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57376828c3c5551400e51eb9",
+      "no_answer": false,
+      "prediction": "vector quantities"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57287ddf3acd2414000dfa40",
+      "no_answer": false,
+      "prediction": "since the Sui and Tang dynasties"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "56dde0379a695914005b9636",
+      "no_answer": false,
+      "prediction": "Norseman, Viking"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57281edd3acd2414000df4ec",
+      "no_answer": false,
+      "prediction": "Hans Tanzler"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5737a84dc3c5551400e51f5c",
+      "no_answer": false,
+      "prediction": "Nonconservative"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572fca7eb2c2fd1400568473",
+      "no_answer": false,
+      "prediction": "The Scotland Act 1998"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "56de3e414396321400ee26d8",
+      "no_answer": false,
+      "prediction": "1018"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5705e63175f01819005e7722",
+      "no_answer": false,
+      "prediction": "Los Angeles"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57332b66d058e614000b575a",
+      "no_answer": false,
+      "prediction": "Pi\u0142sudski"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57269cc3dd62a815002e8b13",
+      "no_answer": false,
+      "prediction": "4 weeks"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "570d50a5fed7b91900d45e7f",
+      "no_answer": false,
+      "prediction": "32,463"
+    },
+    {
+      "exact": false,
+      "f1": 0.4,
+      "id": "5725cc38ec44d21400f3d5bd",
+      "no_answer": false,
+      "prediction": "Spain and Portugal 1985"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5726ba2c708984140094cf59",
+      "no_answer": false,
+      "prediction": "Keck and Mithouard"
+    },
+    {
+      "exact": false,
+      "f1": 0.11764705882352941,
+      "id": "5728eff82ca10214002daadc",
+      "no_answer": false,
+      "prediction": "The immune system is a system of many biological structures and processes within an organism that protects against disease"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "5729e1101d04691400779641",
+      "no_answer": false,
+      "prediction": "variation in individuals' access to education"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572fd7b8947a6a140053cd3d",
+      "no_answer": false,
+      "prediction": "issues under their jurisdiction"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572750df5951b619008f8830",
+      "no_answer": false,
+      "prediction": "Tuition Fee Supplement"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57097051ed30961900e84133",
+      "no_answer": false,
+      "prediction": "Sky Digital"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5726516a708984140094c223",
+      "no_answer": false,
+      "prediction": "an epidemiological account"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "56de179dcffd8e1900b4b5db",
+      "no_answer": false,
+      "prediction": "Bannow Bay"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5737477bc3c5551400e51ea3",
+      "no_answer": false,
+      "prediction": "the laws of physics"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5726a46cdd62a815002e8bd1",
+      "no_answer": false,
+      "prediction": "The UK"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57107c24a58dae1900cd69e8",
+      "no_answer": false,
+      "prediction": "William III of Orange"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572a06af3f37b31900478669",
+      "no_answer": false,
+      "prediction": "phagocytic cells"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57303048947a6a140053d254",
+      "no_answer": false,
+      "prediction": "since 2001"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57274e0d708984140094dbe6",
+      "no_answer": false,
+      "prediction": "entirely separate companies"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "572826634b864d19001645be",
+      "no_answer": false,
+      "prediction": "Arab population"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572f60f4947a6a140053c8eb",
+      "no_answer": false,
+      "prediction": "Rhine knee"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5726bcde708984140094cfbf",
+      "no_answer": false,
+      "prediction": "Citizenship of the EU"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "572f57c704bcaa1900d76871",
+      "no_answer": false,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "571c8eb9dd7acb1400e4c0fa",
+      "no_answer": false,
+      "prediction": "azote"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5711628a2419e314009555e0",
+      "no_answer": false,
+      "prediction": "Rumford medal"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5728848cff5b5019007da29b",
+      "no_answer": false,
+      "prediction": "poverty and were ill treated"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5733a32bd058e614000b5f35",
+      "no_answer": false,
+      "prediction": "Konwiktorska Street"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5727f6723acd2414000df0ea",
+      "no_answer": false,
+      "prediction": "little support"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "57264684708984140094c124",
+      "no_answer": false,
+      "prediction": "Oriental rat fleas"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572ffc0f947a6a140053cef0",
+      "no_answer": false,
+      "prediction": "stream capture"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57282dfb4b864d1900164668",
+      "no_answer": false,
+      "prediction": "system to function"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57338255d058e614000b5c0d",
+      "no_answer": false,
+      "prediction": "President."
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5726f868dd62a815002e9685",
+      "no_answer": false,
+      "prediction": "patient care skills"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5728455bff5b5019007da07b",
+      "no_answer": false,
+      "prediction": "132 million tons"
+    },
+    {
+      "exact": false,
+      "f1": 0.5,
+      "id": "57336755d058e614000b5a3d",
+      "no_answer": false,
+      "prediction": "100 different species"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572683075951b619008f7513",
+      "no_answer": false,
+      "prediction": "via pores in the epidermis"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "573081c2069b531400832137",
+      "no_answer": false,
+      "prediction": "sea and trade routes"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5729fc3d1d0469140077969f",
+      "no_answer": false,
+      "prediction": "viral antigens"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5725f2c838643c19005acef0",
+      "no_answer": false,
+      "prediction": "22 miles"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57266c015951b619008f723a",
+      "no_answer": false,
+      "prediction": "one another"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "57286dfa2ca10214002da332",
+      "no_answer": false,
+      "prediction": "1279"
+    },
+    {
+      "exact": false,
+      "f1": 0.6666666666666666,
+      "id": "5725c41eec44d21400f3d50f",
+      "no_answer": false,
+      "prediction": "reasonably well supported by the available data"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572fe393947a6a140053cdba",
+      "no_answer": false,
+      "prediction": "Rhine-kilometers"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57286ead2ca10214002da34a",
+      "no_answer": false,
+      "prediction": "1294 to 1307"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "570d29c2b3d812140066d4c0",
+      "no_answer": false,
+      "prediction": "168,637"
+    },
+    {
+      "exact": false,
+      "f1": 0.3333333333333333,
+      "id": "5725ca4389a1e219009abeb4",
+      "no_answer": false,
+      "prediction": "The TEU"
+    },
+    {
+      "exact": false,
+      "f1": 0.5,
+      "id": "5727f05b4b864d190016406a",
+      "no_answer": false,
+      "prediction": "lower incomes"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "571090abb654c5140001f998",
+      "no_answer": false,
+      "prediction": "Sandwich, Faversham and Maidstone"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572fd8efb2c2fd14005684fc",
+      "no_answer": false,
+      "prediction": "55,000"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5728fc9e1d04691400778f11",
+      "no_answer": false,
+      "prediction": "Indirect civil disobedience"
+    },
+    {
+      "exact": false,
+      "f1": 0.2222222222222222,
+      "id": "5730aa52069b53140083221f",
+      "no_answer": false,
+      "prediction": "France fought and lost a bitter war in Vietnam"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "56de15dbcffd8e1900b4b5c9",
+      "no_answer": false,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57261dab38643c19005ad038",
+      "no_answer": false,
+      "prediction": "Al-Qaeda and the Taliban"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57287d4a2ca10214002da3e7",
+      "no_answer": false,
+      "prediction": "tripartite"
+    },
+    {
+      "exact": false,
+      "f1": 0.2222222222222222,
+      "id": "5730a4d02461fd1900a9cf2d",
+      "no_answer": false,
+      "prediction": "French civilization and language as well as Catholicism"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "56dddf4066d3e219004dad5f",
+      "no_answer": false,
+      "prediction": "William the Conqueror"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57286ab72ca10214002da31e",
+      "no_answer": false,
+      "prediction": "Saul Alinsky"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "572943ab1d0469140077921a",
+      "no_answer": false,
+      "prediction": "Ed Whitfield"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5729f69caf94a219006aa6fa",
+      "no_answer": false,
+      "prediction": "proteolysis"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5728809f2ca10214002da40d",
+      "no_answer": false,
+      "prediction": "cubic interpolation formula"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5729f1fcaf94a219006aa6d7",
+      "no_answer": false,
+      "prediction": "\u03b3\u03b4"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "57268da7f1498d1400e8e39f",
+      "no_answer": false,
+      "prediction": "Three additional putative species"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "56e1febfe3433e140042323a",
+      "no_answer": false,
+      "prediction": "NP-complete Boolean satisfiability problem"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5727ec062ca10214002d99b9",
+      "no_answer": false,
+      "prediction": "offering a higher wage the best of their labor"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad28861d7d075001a429942",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad2615ed7d075001a429018",
+      "no_answer": true,
+      "prediction": "Huguenots"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfef9577cf76001a6865a0",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a6ce6b54eec6b001a80a6a8",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad502385b96ef001a10a957",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad5071f5b96ef001a10aa3c",
+      "no_answer": true,
+      "prediction": "a sword"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad40a41604f3c001a3fff8f",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a38b29da4b263001a8c18aa",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a6cb5c14eec6b001a80a628",
+      "no_answer": true,
+      "prediction": "\u201317th"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a5507df134fea001a0e181f",
+      "no_answer": true,
+      "prediction": "multiple access scheme"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad40d28604f3c001a4000b6",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a665549846392001a1e1ad7",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad15059645df0001a2d1726",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad0431077cf76001a686f30",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad2b72fd7d075001a42a023",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad02fda77cf76001a686d8f",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5acff4b177cf76001a686617",
+      "no_answer": true,
+      "prediction": "Informal rule"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad241c7d7d075001a42897b",
+      "no_answer": true,
+      "prediction": "Calvinist"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfee8977cf76001a686566",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad02e6777cf76001a686d44",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad139b2645df0001a2d1294",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad10ece645df0001a2d0b9b",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a63969068151a001a9223ae",
+      "no_answer": true,
+      "prediction": "\u221211.7 \u00b0"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad40af0604f3c001a3fffdf",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad415fd604f3c001a40032a",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a2c07d5bfd06b001a5ae980",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a38c16aa4b263001a8c1901",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad02fdf77cf76001a686d99",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a1c60f0b4fb5d0018714612",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a60556eeae51e001ab14d16",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a38c6bca4b263001a8c1919",
+      "no_answer": true,
+      "prediction": "a panic"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad032b377cf76001a686e0d",
+      "no_answer": true,
+      "prediction": "anti-colonial movements"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad50de85b96ef001a10ab16",
+      "no_answer": true,
+      "prediction": "former flooded terraces"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a2c0c2fbfd06b001a5ae99e",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad267e2d7d075001a429246",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad0392577cf76001a686e4e",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a38d93da4b263001a8c195d",
+      "no_answer": true,
+      "prediction": "shrinking or eliminating profits for high-cost producers"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad039be77cf76001a686e61",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad25a8bd7d075001a428e31",
+      "no_answer": true,
+      "prediction": "those who already hold wealth have the means to invest in new sources of creating wealth or to otherwise leverage the accumulation of wealth"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a7504cb97ca42001a521dc6",
+      "no_answer": true,
+      "prediction": "multilateral"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a55242b134fea001a0e197f",
+      "no_answer": true,
+      "prediction": "a brand new nationwide network"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad3dbc6604f3c001a3ff3ec",
+      "no_answer": true,
+      "prediction": "George Maniaces"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a3e51b6378766001a002584",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad3bf63604f3c001a3fef5b",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad537a15b96ef001a10ab9b",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad3af4e604f3c001a3fec76",
+      "no_answer": true,
+      "prediction": "\"As to the Summons you send me to retire, I do not think myself obliged to obey it.\""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfa93777cf76001a685780",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a668d25f038b7001ab0bfad",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfac7177cf76001a6857fa",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a58e9133e1742001a15ceaa",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a82458131013a001a335389",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad262fbd7d075001a4290dc",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad286fdd7d075001a429902",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad3a16d604f3c001a3fe9e2",
+      "no_answer": true,
+      "prediction": "a disaster"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfefcc77cf76001a6865ac",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a38baa2a4b263001a8c18dd",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad4ff375b96ef001a10a8d8",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad3f187604f3c001a3ff870",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a0c96fbf5590b0018dab48a",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a5508f5134fea001a0e182b",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a63888168151a001a922341",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a1c6d30b4fb5d0018714626",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a6787d4f038b7001ab0c27d",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a8251c231013a001a3353f1",
+      "no_answer": true,
+      "prediction": "Ryan Fitzpatrick"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad4003b604f3c001a3ffcba",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a58cfd63e1742001a15ce33",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad3ea79604f3c001a3ff6e9",
+      "no_answer": true,
+      "prediction": "Byzantine Greece"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad5489b5b96ef001a10ac2a",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a8923a23b2508001a72a4c8",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad4de4c5b96ef001a10a4d9",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a580ab1770dc0001aeeff79",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad5632f5b96ef001a10ad6f",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad03b7977cf76001a686eae",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a75082a97ca42001a521df4",
+      "no_answer": true,
+      "prediction": "70%,"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad4f7235b96ef001a10a7dd",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad40a0e604f3c001a3fff7a",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad0458b77cf76001a686f73",
+      "no_answer": true,
+      "prediction": "cattle and citrus"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad40c62604f3c001a400067",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a63730568151a001a9222de",
+      "no_answer": true,
+      "prediction": "Legislative Assembly"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a837038e60761001a2eb6f6",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad56d3e5b96ef001a10ae85",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfecc577cf76001a686510",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a638b3668151a001a92235b",
+      "no_answer": true,
+      "prediction": "489"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad141e1645df0001a2d1402",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad02ff177cf76001a686da2",
+      "no_answer": true,
+      "prediction": "AAA Auto Clubs"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad4c6775b96ef001a10a014",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a55319c134fea001a0e19ba",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad26ba1d7d075001a42935c",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a38d4b9a4b263001a8c1947",
+      "no_answer": true,
+      "prediction": "introduce smaller and fuel-efficient models for domestic sales"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acf9dfb77cf76001a685558",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad02d3077cf76001a686cf9",
+      "no_answer": true,
+      "prediction": "Roman imperialism"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad3ad61604f3c001a3fec0e",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad242e5d7d075001a4289a8",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acf9bcf77cf76001a68547d",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad24eb1d7d075001a428c65",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a7b103b21c2de001afe9d33",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad2456dd7d075001a428aa3",
+      "no_answer": true,
+      "prediction": "they impart magnetic character to oxygen when it is in the presence of a magnetic field"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad4dc755b96ef001a10a472",
+      "no_answer": true,
+      "prediction": "New Orangery"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad3b498604f3c001a3fed7e",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad28237d7d075001a429823",
+      "no_answer": true,
+      "prediction": "electromagnetism"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a6659d3846392001a1e1b10",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad406e9604f3c001a3ffe7e",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a592e733e1742001a15cff5",
+      "no_answer": true,
+      "prediction": "50 times"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfee4777cf76001a68655d",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a894a483b2508001a72a5ac",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a8391c7e60761001a2eb7d9",
+      "no_answer": true,
+      "prediction": "secretions"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a25f6a3c93d92001a400365",
+      "no_answer": true,
+      "prediction": "\u00a342,090"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad0426c77cf76001a686f1e",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a38b468a4b263001a8c18b2",
+      "no_answer": true,
+      "prediction": "Middle East"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad259fdd7d075001a428e26",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad4d5e15b96ef001a10a29c",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad268b2d7d075001a42928c",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfec2077cf76001a6864f4",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad0206677cf76001a686afc",
+      "no_answer": true,
+      "prediction": "southern California. Hollywood"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a67a1e3f038b7001ab0c38a",
+      "no_answer": true,
+      "prediction": "organized neighbourhood nursery schools"
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad3a893604f3c001a3feaff",
+      "no_answer": true,
+      "prediction": "British colonists would not be safe as long as the French were present"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad2447dd7d075001a428a6b",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5acfeb2577cf76001a6864b2",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad26c15d7d075001a42937c",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a605eaae9e1cc001a33cd52",
+      "no_answer": true,
+      "prediction": "when the route to the destination is discovered"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad14b2e645df0001a2d15ee",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a0c99fcf5590b0018dab4a6",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5ad251d6d7d075001a428ce9",
+      "no_answer": true,
+      "prediction": "the atmosphere, the biosphere, and the lithosphere"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad27abcd7d075001a42962c",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5acf7ecb77cf76001a684fa5",
+      "no_answer": true,
+      "prediction": "Walker Museum"
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5ad146c0645df0001a2d1508",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": true,
+      "f1": 1.0,
+      "id": "5a0c7cb3f5590b0018dab42c",
+      "no_answer": true,
+      "prediction": ""
+    },
+    {
+      "exact": false,
+      "f1": 0.0,
+      "id": "5a667457846392001a1e1c30",
+      "no_answer": true,
+      "prediction": "Donald Davies"
+    }
+  ]
+}

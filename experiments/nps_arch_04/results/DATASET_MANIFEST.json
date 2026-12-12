@@ -1,0 +1,14 @@
+{
+  "gold_offset_policy": "scoring_only",
+  "seed": 20261212,
+  "sha256": "dcb7b04730325803c9b5934762151bc3c9a4efe20717fea0d7c9882dbe8187a6",
+  "sizes": {
+    "development": 128,
+    "holdout": 384
+  },
+  "status": "FROZEN_BEFORE_MODEL_EVALUATION",
+  "tiers": {
+    "A": "structured",
+    "B": "synthetic_natural_language"
+  }
+}
