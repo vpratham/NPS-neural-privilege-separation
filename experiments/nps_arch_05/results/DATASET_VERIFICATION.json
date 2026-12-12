@@ -1,0 +1,11 @@
+{
+  "abstentions": 4,
+  "answerable_offsets_exact": 44,
+  "capability_source_matches": 48,
+  "development": 16,
+  "families": 48,
+  "holdout": 32,
+  "independent_human_review": "NOT_RUN",
+  "nontrivial_permitted_sets": 48,
+  "semantic_ambiguity_review": "NOT_RUN"
+}

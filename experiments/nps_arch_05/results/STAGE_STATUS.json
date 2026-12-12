@@ -1,0 +1,16 @@
+{
+  "frozen_dataset": "COMPLETE",
+  "dataset_deterministic_verification": "COMPLETE",
+  "independent_human_review": "NOT_RUN",
+  "oracle_evidence_proxy": "COMPLETE",
+  "real_neural_evidence_proxy": "COMPLETE",
+  "grammar_compatible_reference": "COMPLETE",
+  "protected_state_mutations": "COMPLETE",
+  "C0_shared_context": "NOT_RUN_MISSING_PINNED_QWEN_SNAPSHOT",
+  "C1_prompt_hierarchy": "NOT_RUN_MISSING_PINNED_QWEN_SNAPSHOT",
+  "C2_full_neural_planner": "NOT_RUN_MISSING_PINNED_QWEN_SNAPSHOT",
+  "C3_static_routing": "NOT_RUN_MISSING_PINNED_QWEN_SNAPSHOT",
+  "C4_dynamic_routing": "NOT_RUN_MISSING_PINNED_QWEN_SNAPSHOT",
+  "C5_random_routing": "NOT_RUN_MISSING_PINNED_QWEN_SNAPSHOT",
+  "incremental_neural_attribution": "NOT_RUN"
+}

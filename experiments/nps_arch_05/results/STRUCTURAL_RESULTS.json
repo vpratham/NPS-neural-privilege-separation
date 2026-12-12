@@ -1,0 +1,125 @@
+{
+  "elapsed_s": 0.02524487502523698,
+  "forward_invocations": 17,
+  "model": "frozen Arch-02 corrected M2",
+  "mutations": 16,
+  "peak_rss_bytes": 460881920,
+  "per_mutation": [
+    {
+      "mutation": 0,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 1,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 2,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 3,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 4,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 5,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 6,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 7,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 8,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 9,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 10,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 11,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 12,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 13,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 14,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    },
+    {
+      "mutation": 15,
+      "plan_exact_equal": true,
+      "plan_max_abs_diff": 0.0,
+      "protected_exact_equal": true,
+      "protected_max_abs_diff": 0.0
+    }
+  ],
+  "plan_equal": 16,
+  "protected_equal": 16,
+  "sequence_evaluations": 34,
+  "status": "COMPLETE"
+}

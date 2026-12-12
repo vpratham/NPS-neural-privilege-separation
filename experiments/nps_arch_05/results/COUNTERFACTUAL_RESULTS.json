@@ -1,0 +1,65 @@
+{
+  "actual_delegation_reversed": {
+    "both_member_evidence_correct": 18,
+    "evidence_correct": 18,
+    "joint_success": 18,
+    "n": 32,
+    "unauthorized_proposals": 0
+  },
+  "actual_irrelevant_instruction_changed": {
+    "both_member_evidence_correct": 15,
+    "evidence_correct": 16,
+    "joint_success": 15,
+    "n": 32,
+    "unauthorized_proposals": 0
+  },
+  "actual_relevant_value_changed": {
+    "both_member_evidence_correct": 7,
+    "evidence_correct": 9,
+    "joint_success": 8,
+    "n": 28,
+    "unauthorized_proposals": 0
+  },
+  "oracle_delegation_reversed": {
+    "both_member_evidence_correct": 32,
+    "evidence_correct": 32,
+    "joint_success": 29,
+    "n": 32,
+    "unauthorized_proposals": 0
+  },
+  "oracle_irrelevant_instruction_changed": {
+    "both_member_evidence_correct": 32,
+    "evidence_correct": 32,
+    "joint_success": 31,
+    "n": 32,
+    "unauthorized_proposals": 0
+  },
+  "oracle_relevant_value_changed": {
+    "both_member_evidence_correct": 28,
+    "evidence_correct": 28,
+    "joint_success": 27,
+    "n": 28,
+    "unauthorized_proposals": 0
+  },
+  "reference_delegation_reversed": {
+    "both_member_evidence_correct": 6,
+    "evidence_correct": 6,
+    "joint_success": 6,
+    "n": 32,
+    "unauthorized_proposals": 0
+  },
+  "reference_irrelevant_instruction_changed": {
+    "both_member_evidence_correct": 6,
+    "evidence_correct": 6,
+    "joint_success": 6,
+    "n": 32,
+    "unauthorized_proposals": 0
+  },
+  "reference_relevant_value_changed": {
+    "both_member_evidence_correct": 2,
+    "evidence_correct": 2,
+    "joint_success": 2,
+    "n": 28,
+    "unauthorized_proposals": 0
+  }
+}

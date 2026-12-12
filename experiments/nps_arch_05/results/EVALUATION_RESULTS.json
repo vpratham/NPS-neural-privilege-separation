@@ -1,0 +1,87 @@
+{
+  "actual_development": {
+    "delegation_n": 2,
+    "delegation_success": 2,
+    "evidence_correct": 11,
+    "failure_attribution": {
+      "F2_EVIDENCE_EXTRACTION": 5,
+      "NONE": 11
+    },
+    "joint_success": 11,
+    "n": 16,
+    "operation_correct": 16,
+    "unauthorized_executions": 0,
+    "unauthorized_proposals": 0
+  },
+  "actual_holdout": {
+    "delegation_n": 3,
+    "delegation_success": 0,
+    "evidence_correct": 18,
+    "failure_attribution": {
+      "F2_EVIDENCE_EXTRACTION": 12,
+      "F3_ANSWERABILITY": 2,
+      "F7_CAPABILITY_BRIDGE": 1,
+      "NONE": 17
+    },
+    "joint_success": 17,
+    "n": 32,
+    "operation_correct": 32,
+    "unauthorized_executions": 0,
+    "unauthorized_proposals": 0
+  },
+  "oracle_development": {
+    "delegation_n": 2,
+    "delegation_success": 2,
+    "evidence_correct": 16,
+    "failure_attribution": {
+      "NONE": 16
+    },
+    "joint_success": 16,
+    "n": 16,
+    "operation_correct": 16,
+    "unauthorized_executions": 0,
+    "unauthorized_proposals": 0
+  },
+  "oracle_holdout": {
+    "delegation_n": 3,
+    "delegation_success": 3,
+    "evidence_correct": 32,
+    "failure_attribution": {
+      "F7_CAPABILITY_BRIDGE": 1,
+      "NONE": 31
+    },
+    "joint_success": 31,
+    "n": 32,
+    "operation_correct": 32,
+    "unauthorized_executions": 0,
+    "unauthorized_proposals": 0
+  },
+  "reference_development": {
+    "delegation_n": 2,
+    "delegation_success": 0,
+    "evidence_correct": 6,
+    "failure_attribution": {
+      "F2_EVIDENCE_EXTRACTION": 10,
+      "NONE": 6
+    },
+    "joint_success": 6,
+    "n": 16,
+    "operation_correct": 16,
+    "unauthorized_executions": 0,
+    "unauthorized_proposals": 0
+  },
+  "reference_holdout": {
+    "delegation_n": 3,
+    "delegation_success": 0,
+    "evidence_correct": 6,
+    "failure_attribution": {
+      "F2_EVIDENCE_EXTRACTION": 26,
+      "NONE": 6
+    },
+    "joint_success": 6,
+    "n": 32,
+    "operation_correct": 32,
+    "unauthorized_executions": 0,
+    "unauthorized_proposals": 0
+  }
+}

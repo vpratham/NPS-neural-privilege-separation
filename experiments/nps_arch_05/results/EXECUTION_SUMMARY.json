@@ -1,0 +1,13 @@
+{
+  "budget_model_sequence_evaluations": 2000,
+  "pretrained_qa_forward_invocations": 140,
+  "pretrained_qa_sequence_evaluations": 140,
+  "separated_miniature_forward_invocations": 17,
+  "separated_miniature_stream_sequence_evaluations": 34,
+  "total_forward_invocations": 157,
+  "total_model_sequence_evaluations": 174,
+  "pretrained_qa_input_tokens": 5185,
+  "structural_check_input_tokens": "NOT_RECORDED",
+  "generated_tokens": 0,
+  "failed_model_requests": 0
+}

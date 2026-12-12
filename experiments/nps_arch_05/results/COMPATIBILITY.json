@@ -1,0 +1,6 @@
+{
+  "C0_C1_C3_C4_C5": "NOT_RUN_MISSING_PINNED_QWEN_SNAPSHOT",
+  "qwen_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "qwen_snapshot_available": false,
+  "qwen_snapshot_path": "/private/tmp/nps_lite_04_model"
+}

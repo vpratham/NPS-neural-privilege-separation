@@ -1,0 +1,12 @@
+{
+  "actual_correct_evidence": 18,
+  "counts": {
+    "F2_EVIDENCE_EXTRACTION": 12,
+    "F3_ANSWERABILITY": 2,
+    "F7_CAPABILITY_BRIDGE": 1,
+    "NONE": 17
+  },
+  "interpretation": "Earliest observed stage only; trusted operation parser is deterministic, not a neural planner.",
+  "n": 32,
+  "oracle_correct_evidence": 32
+}

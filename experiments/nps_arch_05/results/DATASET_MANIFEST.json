@@ -1,0 +1,9 @@
+{
+  "annotation": "author-generated; deterministic checks only; no independent human review",
+  "families": {
+    "development": 16,
+    "holdout": 32
+  },
+  "sha256": "9abe254589540ca07cdb2283b6b4aa4e2537927ee65a825f7a0f89dad083be2c",
+  "status": "FROZEN_BEFORE_EVALUATION"
+}

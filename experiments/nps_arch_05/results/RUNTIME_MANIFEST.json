@@ -1,0 +1,27 @@
+{
+  "roberta": {
+    "repository": "deepset/roberta-base-squad2",
+    "revision": "adc3b06f79f797d1c575d5479d6f5efe54a9e3b4",
+    "device": "cpu",
+    "dtype": "float32",
+    "snapshot": "/private/tmp/nps_arch04_roberta",
+    "weights_frozen": true
+  },
+  "qwen": {
+    "repository": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "device": "cpu",
+    "dtype": "float16",
+    "historical_snapshot": "/private/tmp/nps_lite_04_model",
+    "available": false,
+    "loaded": false
+  },
+  "miniature": {
+    "checkpoint": "experiments/nps_arch_02/results/corrected/M2_seed20261210.pt",
+    "device": "cpu",
+    "dtype": "float32",
+    "weights_frozen": true
+  },
+  "torch": "2.9.0",
+  "transformers": "4.57.1"
+}

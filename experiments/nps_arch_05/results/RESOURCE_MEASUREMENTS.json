@@ -1,0 +1,8 @@
+{
+  "forward_invocations": 140,
+  "input_tokens": 5185,
+  "median_latency_ms": 27.68037500209175,
+  "p95_latency_ms": 31.944499991368502,
+  "peak_rss_bytes": 790134784,
+  "sequence_evaluations": 140
+}
