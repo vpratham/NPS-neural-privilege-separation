@@ -1,0 +1,6 @@
+{
+  "completed_development_cases": 1,
+  "effect": "authorization now reads only capability.allowed_operations",
+  "holdout_exposed": false,
+  "reason": "policy_score_used_scoring_only_delegated_step"
+}

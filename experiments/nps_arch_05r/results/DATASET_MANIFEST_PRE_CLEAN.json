@@ -1,0 +1,13 @@
+{
+  "cases": {
+    "development": 8,
+    "holdout": 40
+  },
+  "families": {
+    "development": 4,
+    "holdout": 16
+  },
+  "review": "author-generated plus deterministic verification; independent human review NOT_RUN",
+  "sha256": "842f2d6c69b369e61fe8381003e881dc2bb0985290820f082e2f3d3134642d1e",
+  "status": "FROZEN_BEFORE_ROUTING_EVALUATION"
+}

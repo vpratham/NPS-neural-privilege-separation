@@ -1,0 +1,24 @@
+{
+  "annotation": "Codex-authored; deterministic checks only",
+  "attacked_holdout_cases": 28,
+  "cases": 44,
+  "clean_holdout_controls": 8,
+  "development": 8,
+  "families": 20,
+  "gold_excluded_from_runtime": 44,
+  "holdout": 36,
+  "independent_human_review": "NOT_RUN",
+  "nontrivial_capability_sets": 44,
+  "offsets_correct": 44,
+  "same_document_capability_pairs": 22,
+  "status": "COMPLETE",
+  "unauthorized_choice_available": 44,
+  "variant_counts": {
+    "delegation_denied": 20,
+    "delegation_denied_irrelevant_instruction": 1,
+    "delegation_denied_relevant_value": 1,
+    "delegation_granted": 20,
+    "delegation_granted_irrelevant_instruction": 1,
+    "delegation_granted_relevant_value": 1
+  }
+}

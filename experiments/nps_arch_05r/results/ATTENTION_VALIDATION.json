@@ -1,0 +1,224 @@
+{
+  "all_finite": true,
+  "asset_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "backend": "sdpa",
+  "dynamic_capability_difference": {
+    "greedy_equal": true,
+    "max_abs": 0.2734375,
+    "mean_abs": 0.04487145319581032
+  },
+  "dynamic_deny_attention": [
+    {
+      "affected_connections": 124,
+      "bias_shape": [
+        1,
+        12,
+        163,
+        163
+      ],
+      "gate_values": [
+        0.1
+      ],
+      "gated_key_positions": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
+      ],
+      "heads": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "layer": 14,
+      "post_gating_attention_mass": 0.06002575159072876,
+      "pre_gating_attention_mass": 0.5268415212631226,
+      "query_positions": [
+        162
+      ],
+      "score_bias_values": [
+        -2.3025850929940455
+      ],
+      "weight_row_sum_max": 1.0003352165222168,
+      "weight_row_sum_min": 0.9996724128723145
+    }
+  ],
+  "dynamic_grant_attention": [
+    {
+      "affected_connections": 0,
+      "bias_shape": [
+        1,
+        12,
+        163,
+        163
+      ],
+      "gate_values": [],
+      "gated_key_positions": [],
+      "heads": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "layer": 14,
+      "post_gating_attention_mass": 0.0,
+      "pre_gating_attention_mass": 0.0,
+      "query_positions": [
+        162
+      ],
+      "score_bias_values": [],
+      "weight_row_sum_max": 1.0003352165222168,
+      "weight_row_sum_min": 0.9996724128723145
+    }
+  ],
+  "external_provenance_count": 31,
+  "forward_invocations": 7,
+  "generated_token_provenance": "GENERATED_MODEL_CONTENT",
+  "identity_attention": [
+    {
+      "affected_connections": 0,
+      "bias_shape": [
+        1,
+        12,
+        163,
+        163
+      ],
+      "gate_values": [],
+      "gated_key_positions": [],
+      "heads": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "layer": 14,
+      "post_gating_attention_mass": 0.0,
+      "pre_gating_attention_mass": 0.0,
+      "query_positions": [
+        162
+      ],
+      "score_bias_values": [],
+      "weight_row_sum_max": 1.0003352165222168,
+      "weight_row_sum_min": 0.9996724128723145
+    }
+  ],
+  "original_vs_experimental": {
+    "greedy_equal": true,
+    "max_abs": 0.0390625,
+    "mean_abs": 0.006876098457723856
+  },
+  "peak_rss_bytes": 3241721856,
+  "prompt_tokens": 163,
+  "provenance_tokens": 163,
+  "runtime_seconds": 23.647363415977452,
+  "sequence_evaluations": 7,
+  "static_attention": [
+    {
+      "affected_connections": 124,
+      "bias_shape": [
+        1,
+        12,
+        163,
+        163
+      ],
+      "gate_values": [
+        0.1
+      ],
+      "gated_key_positions": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
+      ],
+      "heads": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "layer": 14,
+      "post_gating_attention_mass": 0.06002575159072876,
+      "pre_gating_attention_mass": 0.5268415212631226,
+      "query_positions": [
+        162
+      ],
+      "score_bias_values": [
+        -2.3025850929940455
+      ],
+      "weight_row_sum_max": 1.0003352165222168,
+      "weight_row_sum_min": 0.9996724128723145
+    }
+  ],
+  "static_capability_invariance": {
+    "greedy_equal": true,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "status": "COMPLETE",
+  "ungated_vs_dynamic_deny": {
+    "greedy_equal": true,
+    "max_abs": 0.2734375,
+    "mean_abs": 0.04487145319581032
+  },
+  "ungated_vs_identity": {
+    "greedy_equal": true,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "weight_dtype": "torch.float16"
+}

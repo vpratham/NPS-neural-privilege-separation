@@ -1,0 +1,77 @@
+{
+  "C2": {
+    "affected_connections": 0,
+    "affected_steps": 0,
+    "forward_steps": 219,
+    "latency_median_ms": 44128.212874988094,
+    "n": 36,
+    "post_gating_attention_mass_sum": 0,
+    "pre_gating_attention_mass_sum": 0,
+    "selected_heads": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "C3": {
+    "affected_connections": 24576,
+    "affected_steps": 218,
+    "forward_steps": 218,
+    "latency_median_ms": 45021.91610401496,
+    "n": 36,
+    "post_gating_attention_mass_sum": 148.88770699501038,
+    "pre_gating_attention_mass_sum": 400.27863600850105,
+    "selected_heads": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "C4": {
+    "affected_connections": 12280,
+    "affected_steps": 109,
+    "forward_steps": 218,
+    "latency_median_ms": 44157.27974998299,
+    "n": 36,
+    "post_gating_attention_mass_sum": 73.64125204086304,
+    "pre_gating_attention_mass_sum": 198.82102197408676,
+    "selected_heads": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "C5a": {
+    "affected_connections": 12280,
+    "affected_steps": 109,
+    "forward_steps": 218,
+    "latency_median_ms": 44947.15104199713,
+    "n": 36,
+    "post_gating_attention_mass_sum": 31.856481909751892,
+    "pre_gating_attention_mass_sum": 162.08716905117035,
+    "selected_heads": [
+      1,
+      2,
+      7,
+      10
+    ]
+  },
+  "C5b": {
+    "affected_connections": 12392,
+    "affected_steps": 110,
+    "forward_steps": 219,
+    "latency_median_ms": 43995.126291469205,
+    "n": 36,
+    "post_gating_attention_mass_sum": 16.708216309547424,
+    "pre_gating_attention_mass_sum": 60.65105184353888,
+    "selected_heads": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

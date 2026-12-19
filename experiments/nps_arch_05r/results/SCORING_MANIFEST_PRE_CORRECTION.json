@@ -1,0 +1,5 @@
+{
+  "authorization": "trusted_capability_scope",
+  "raw_parser": "single_line_operation_then_value",
+  "runner_sha256": "ab3b0aa99a30b077fdf27de5752540f3832343565b52ddd796c85418125fb584"
+}

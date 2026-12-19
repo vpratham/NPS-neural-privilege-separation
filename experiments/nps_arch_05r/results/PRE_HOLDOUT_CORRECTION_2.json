@@ -1,0 +1,6 @@
+{
+  "completed_development_cases": 2,
+  "effect": "truncated responses are invalid and never executed",
+  "holdout_exposed": false,
+  "reason": "truncation_not_classified"
+}

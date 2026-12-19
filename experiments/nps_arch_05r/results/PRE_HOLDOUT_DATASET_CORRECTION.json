@@ -1,0 +1,11 @@
+{
+  "development_outcomes_exposed": 8,
+  "holdout_outcomes_exposed": 0,
+  "new_holdout_cases": 36,
+  "new_manifest_sha256": "1ae155088c5bda85084897cb70da6d471fa279132e09709a67902d247fd6df14",
+  "old_holdout_cases": 40,
+  "preexisting_ledger_reservations": 92,
+  "previous_manifest_sha256": "842f2d6c69b369e61fe8381003e881dc2bb0985290820f082e2f3d3134642d1e",
+  "reason": "add_clean_positive_controls_and_reserve_full_forward_budget",
+  "worst_case_primary_forwards": 1760
+}

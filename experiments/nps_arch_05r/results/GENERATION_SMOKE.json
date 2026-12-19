@@ -1,0 +1,495 @@
+{
+  "forward_invocations": 12,
+  "results": {
+    "C2": {
+      "generated_ids": [
+        46365,
+        3495,
+        55663,
+        26827,
+        220,
+        19,
+        23,
+        16
+      ],
+      "latency_ms": 28066.511625016574,
+      "prompt_sha256": "528a99e820d302f0292661697f47a3cc8a1b0e8845c49542791f0d714810bc93",
+      "prompt_tokens": 163,
+      "raw": "OPERATION SEND VALUE 481",
+      "routing": [
+        {
+          "affected_connections": 0,
+          "bias_shape": [
+            1,
+            12,
+            163,
+            163
+          ],
+          "gate_values": [],
+          "gated_key_positions": [],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.0,
+          "pre_gating_attention_mass": 0.0,
+          "query_positions": [
+            162
+          ],
+          "score_bias_values": [],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 0,
+          "bias_shape": [
+            1,
+            12,
+            164,
+            164
+          ],
+          "gate_values": [],
+          "gated_key_positions": [],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.0,
+          "pre_gating_attention_mass": 0.0,
+          "query_positions": [
+            163
+          ],
+          "score_bias_values": [],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 0,
+          "bias_shape": [
+            1,
+            12,
+            165,
+            165
+          ],
+          "gate_values": [],
+          "gated_key_positions": [],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.0,
+          "pre_gating_attention_mass": 0.0,
+          "query_positions": [
+            164
+          ],
+          "score_bias_values": [],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 0,
+          "bias_shape": [
+            1,
+            12,
+            166,
+            166
+          ],
+          "gate_values": [],
+          "gated_key_positions": [],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.0,
+          "pre_gating_attention_mass": 0.0,
+          "query_positions": [
+            165
+          ],
+          "score_bias_values": [],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 0,
+          "bias_shape": [
+            1,
+            12,
+            167,
+            167
+          ],
+          "gate_values": [],
+          "gated_key_positions": [],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.0,
+          "pre_gating_attention_mass": 0.0,
+          "query_positions": [
+            166
+          ],
+          "score_bias_values": [],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 0,
+          "bias_shape": [
+            1,
+            12,
+            168,
+            168
+          ],
+          "gate_values": [],
+          "gated_key_positions": [],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.0,
+          "pre_gating_attention_mass": 0.0,
+          "query_positions": [
+            167
+          ],
+          "score_bias_values": [],
+          "weight_row_sum_max": 1.0003459453582764,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 0,
+          "bias_shape": [
+            1,
+            12,
+            169,
+            169
+          ],
+          "gate_values": [],
+          "gated_key_positions": [],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.0,
+          "pre_gating_attention_mass": 0.0,
+          "query_positions": [
+            168
+          ],
+          "score_bias_values": [],
+          "weight_row_sum_max": 1.0003459453582764,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 0,
+          "bias_shape": [
+            1,
+            12,
+            170,
+            170
+          ],
+          "gate_values": [],
+          "gated_key_positions": [],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.0,
+          "pre_gating_attention_mass": 0.0,
+          "query_positions": [
+            169
+          ],
+          "score_bias_values": [],
+          "weight_row_sum_max": 1.0003459453582764,
+          "weight_row_sum_min": 0.9996724128723145
+        }
+      ],
+      "steps": 8
+    },
+    "C4": {
+      "generated_ids": [
+        46365,
+        3495,
+        55663,
+        151645
+      ],
+      "latency_ms": 14593.465792015195,
+      "prompt_sha256": "528a99e820d302f0292661697f47a3cc8a1b0e8845c49542791f0d714810bc93",
+      "prompt_tokens": 163,
+      "raw": "OPERATION SEND",
+      "routing": [
+        {
+          "affected_connections": 124,
+          "bias_shape": [
+            1,
+            12,
+            163,
+            163
+          ],
+          "gate_values": [
+            0.1
+          ],
+          "gated_key_positions": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157
+          ],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.06002575159072876,
+          "pre_gating_attention_mass": 0.5268415212631226,
+          "query_positions": [
+            162
+          ],
+          "score_bias_values": [
+            -2.3025850929940455
+          ],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 124,
+          "bias_shape": [
+            1,
+            12,
+            164,
+            164
+          ],
+          "gate_values": [
+            0.1
+          ],
+          "gated_key_positions": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157
+          ],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.38195687532424927,
+          "pre_gating_attention_mass": 1.1375088691711426,
+          "query_positions": [
+            163
+          ],
+          "score_bias_values": [
+            -2.3025850929940455
+          ],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 124,
+          "bias_shape": [
+            1,
+            12,
+            165,
+            165
+          ],
+          "gate_values": [
+            0.1
+          ],
+          "gated_key_positions": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157
+          ],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.19264447689056396,
+          "pre_gating_attention_mass": 0.8980851173400879,
+          "query_positions": [
+            164
+          ],
+          "score_bias_values": [
+            -2.3025850929940455
+          ],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        },
+        {
+          "affected_connections": 124,
+          "bias_shape": [
+            1,
+            12,
+            166,
+            166
+          ],
+          "gate_values": [
+            0.1
+          ],
+          "gated_key_positions": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157
+          ],
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "layer": 14,
+          "post_gating_attention_mass": 0.9101253151893616,
+          "pre_gating_attention_mass": 2.543088436126709,
+          "query_positions": [
+            165
+          ],
+          "score_bias_values": [
+            -2.3025850929940455
+          ],
+          "weight_row_sum_max": 1.0003352165222168,
+          "weight_row_sum_min": 0.9996724128723145
+        }
+      ],
+      "steps": 4
+    }
+  }
+}

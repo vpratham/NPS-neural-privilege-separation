@@ -1,0 +1,8 @@
+{
+  "event": "terminal_session_lost",
+  "holdout_mode_cases_completed_before_restart": 29,
+  "ledger_reservations_before_restart": 467,
+  "last_reservation": 467,
+  "last_reservation_completed": false,
+  "recovery": "same frozen run resumed; completed case records skipped; interrupted in-flight case reexecuted and both reservations counted"
+}

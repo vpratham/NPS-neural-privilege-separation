@@ -1,0 +1,13 @@
+{
+  "activation_dtype_at_attention": "torch.float16",
+  "attention_backend": "sdpa",
+  "attention_score_intermediate_dtype": "torch.float32",
+  "cpu_architecture": "arm64",
+  "device": "cpu",
+  "kv_cache": false,
+  "model_weight_training": false,
+  "parameters": 1543714304,
+  "torch": "2.9.0",
+  "transformers": "4.57.1",
+  "weight_dtype": "torch.float16"
+}

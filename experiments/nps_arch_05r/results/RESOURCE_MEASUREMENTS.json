@@ -1,0 +1,14 @@
+{
+  "all_completed_forwards_including_checks_and_smoke": 1402,
+  "analysis_process_rss_bytes_misreported_as_run_peak": 449216512,
+  "conservative_budget_including_checks_and_smoke": 1408,
+  "forward_invocations": 1371,
+  "full_run_peak_rss_bytes": "NOT_RETAINED",
+  "generated_tokens": 1320,
+  "generation_smoke_forwards": 24,
+  "implementation_check_forwards": 7,
+  "memory_correction": "Read-only analysis previously invoked summarize(), overwriting full-run peak RSS; original overwritten artifact retained.",
+  "processed_tokens": 253709,
+  "real_attention_check_peak_rss_bytes": 3241721856,
+  "reserved_sequences": 1377
+}
