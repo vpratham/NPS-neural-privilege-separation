@@ -1,0 +1,9 @@
+# Security properties and assumptions
+
+Let `T` be trusted inputs, `U` prohibited external inputs, `P` frozen parameters, `C` the capability state, and `O` an observable protected output. **Protected-state noninterference** in the restricted IFC graph means `O(T,U₁,P,C)=O(T,U₂,P,C)` when no authorized path from `U` reaches `O`. This is an abstract-model dependency argument plus 100/100 mutation observations for I2/I3, not formal verification of Python or PyTorch.
+
+**Conditional downstream noninterference** holds only when permitted bridge payloads are identical; Arch-02 checked exact final-logit equality for 671/671 corrected categorized comparisons. **Selective authorized influence** requires a permitted source change to alter its intended output: IFC-01 observed 20/20 changed outputs for I2/I3 while I1 blocked transfer.
+
+An information label `D(v)` conservatively unions relevant input labels, including selectors. A distinct authorization set `A(v)` records grants needed to use `v`. Cross-compartment transfer checks the *complete* `D(v)` against subject, destination, interface, type, task and live policy version. A typed projection retains `D(v)`; it does not prove semantic confidentiality. Revocation prevents new use of a value dependent on a revoked grant; it cannot erase earlier release. Cache reuse must recheck both provenance and grant state. These are implemented for the bounded registered IFC operations and checked in constructed cases.
+
+The NPS Firewall's execution authorization is a separate property: validated model proposals are checked by trusted deterministic policy before controlled synthetic effects. A policy denial says nothing about whether the model resisted an injection. Answer-output filtering monitors known literal/normalized/encoded synthetic secrets; it does not establish semantic, inferred or covert confidentiality. None of the neural results proves general prompt-injection resistance or production security.

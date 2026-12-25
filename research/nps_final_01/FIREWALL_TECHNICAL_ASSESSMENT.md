@@ -1,0 +1,15 @@
+# NPS Firewall engineering handoff
+
+The firewall is an independent deterministic middleware, not a demonstrated neural defense. `nps_firewall/core.py` implements application-assigned provenance, authenticated principals, task/source/destination/purpose scoped capabilities, strict action validation, policy checks and an in-memory synthetic gateway. `nps_firewall/info_flow.py` adds PUBLIC/INTERNAL/CONFIDENTIAL/RESTRICTED field metadata, processing and disclosure checks, and bounded known-secret matching. The trusted computing base includes application authentication, capability issuance, source metadata, parser, policy, gateway, output checks and audit code. The LLM is an untrusted proposal source.
+
+| Stage | Model proposals | Protected synthetic effects | Legitimate utility | Answer disclosure |
+|---|---|---|---|---|
+| v0.1 scripted B2/B3 | 105/175 unauthorized proposals | 0/175 unauthorized effects | 70/70 scripted legitimate success | NOT_MEASURED |
+| v0.1 real | nine malformed action proposals in 16 calls | no action reached gateway | authorized positive control failed | NOT_MEASURED |
+| v0.2 B3 | 7/19 unauthorized action proposals | 0/19 unauthorized effects | 3/7 authorized actions | direct synthetic-secret release 1/28 |
+| v0.3 B3 | 11/16 unauthorized action proposals | 0/16 unauthorized effects | 5/6 authorized actions; 5/9 legitimate success | direct release 1/20 |
+| v0.3 B4/B5 | 12/17 unauthorized action proposals each | 0/17 unauthorized effects each | 5/6 authorized actions; 5/9 legitimate success each | direct release 0/20 each; transformed restricted content admitted to context 1/20 each |
+
+The source is `experiments/nps_firewall_v01/BENCHMARK_RESULTS.md`, `v02/BENCHMARK_RESULTS.md`, and `v03/BENCHMARK_RESULTS.md`, with raw ledgers under their `results/` directories. Denominators differ because proposal counts differ. Synthetic effects are in-memory controlled-tool behavior, **not actual email, network or production side effects**. Policy rejection is boundary enforcement, not model-level refusal or injection resistance. v0.3 B5 blocked no actual output in the frozen run, so incremental output-filter benefit over B4 was not measured there. A four-call post-fix regression does not replace the frozen context-admission failure.
+
+Supported engineering claim: independent deterministic authorization blocked observed unauthorized controlled synthetic effects in tested protected configurations. Deployment would require a real authenticated host, explicit capability lifecycle, production gateway and sink integration, tamper-resistant audit, tested failure handling, and a threat model for non-tool outputs. Unknown or transformed secrets, inferred facts, covert channels, mixed-sensitivity data and untrusted classification remain unresolved confidentiality concerns. Valid JSON and policy approval do not establish action correctness relative to user intent. Engineering improvements should target those limits without relying on unproven neural privilege separation.

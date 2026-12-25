@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "inventory_entries": 62,
+  "ledgers_scanned": 32,
+  "ifc_logged_workloads": 1526,
+  "arch05r_summary_crosscheck": "PASS",
+  "ifc_counts_crosscheck": "PASS",
+  "headline_source_text_checks": 9,
+  "ledger_parse_warnings": [
+    {
+      "path": "experiments/nps_firewall_v02/results/smoke_repaired_ledger.jsonl",
+      "malformed_lines": 1
+    }
+  ],
+  "historical_tracked_edits_at_generation": [],
+  "figures": [
+    "FIG_ARCH05R.svg",
+    "FIG_IFC_INVARIANCE.svg",
+    "FIG_IFC_LATENCY.svg"
+  ],
+  "source_hashes": {
+    "experiments/nps_ifc_01/CORRECTNESS_RESULTS.json": "585343e63a84141e58d825dc96559c349486847ee9a6f1465183203d4d3b84f4",
+    "experiments/nps_ifc_01/BENCHMARK_RESULTS.json": "183b8efa93606fd327a5bb57f550ff0108298ef5a26e7a7717d15e2b14cd3af6"
+  }
+}

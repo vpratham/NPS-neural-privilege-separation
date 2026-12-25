@@ -1,0 +1,5 @@
+# Final research decision
+
+**B — VALUABLE NEGATIVE-RESULTS RESEARCH.** The claim matrix supports narrow positive facts: communicated authority is decodable; actual attention computation can be gated; protected graph state and bounded tensor dependencies can be isolated and tracked; deterministic authorization blocked observed unauthorized synthetic effects. It does **not** support authority-specific neural protection, an incremental dynamic-routing benefit, reliable semantic extraction, or a unique CNEG computational property beyond optimized conventional isolation.
+
+The scientifically differentiated deliverable is a transparent empirical failure-analysis sequence, not a new defensive mechanism. Its publication form should be an exploratory/negative-results manuscript with explicit nonconfirmatory scope. End the tested neural privilege-separation mechanism track. Preserve the deterministic firewall as an independent engineering artifact, with production deployment gated on separate security and confidentiality validation. Do not start Arch-06 or IFC-02 from this consolidation.

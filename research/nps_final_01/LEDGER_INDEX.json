@@ -1,0 +1,813 @@
+[
+  {
+    "path": "experiments/nps_arch_01/results/FORWARD_LEDGER.jsonl",
+    "records": 170,
+    "malformed_lines": 0,
+    "field_names": [
+      "actual_forwards",
+      "case_id",
+      "error",
+      "event",
+      "input_tokens",
+      "number",
+      "phase",
+      "processed_tokens",
+      "reserve",
+      "time"
+    ],
+    "status_counts": {
+      "None": 170
+    }
+  },
+  {
+    "path": "experiments/nps_arch_02/results/EXECUTION_LEDGER.jsonl",
+    "records": 23,
+    "malformed_lines": 0,
+    "field_names": [
+      "backward_invocations",
+      "forward_invocations",
+      "mode",
+      "optimizer_updates",
+      "phase",
+      "processed_tokens_recorded",
+      "sequence_evaluations",
+      "status"
+    ],
+    "status_counts": {
+      "COMPLETE": 23
+    }
+  },
+  {
+    "path": "experiments/nps_arch_03/results/EXECUTION_LEDGER.jsonl",
+    "records": 5835,
+    "malformed_lines": 0,
+    "field_names": [
+      "backwards",
+      "examples",
+      "family_id",
+      "forwards",
+      "loss",
+      "mode",
+      "phase",
+      "tokens",
+      "update",
+      "variant_id"
+    ],
+    "status_counts": {
+      "None": 5835
+    }
+  },
+  {
+    "path": "experiments/nps_arch_04/results/FORWARD_LEDGER.jsonl",
+    "records": 919,
+    "malformed_lines": 0,
+    "field_names": [
+      "failure",
+      "forward_invocations",
+      "id",
+      "input_tokens",
+      "latency_ms",
+      "phase",
+      "sequence_evaluations"
+    ],
+    "status_counts": {
+      "None": 919
+    }
+  },
+  {
+    "path": "experiments/nps_arch_05/results/FORWARD_LEDGER.jsonl",
+    "records": 140,
+    "malformed_lines": 0,
+    "field_names": [
+      "failure",
+      "family_id",
+      "forward_invocations",
+      "input_tokens",
+      "latency_ms",
+      "phase",
+      "sequence_evaluations",
+      "variant_id"
+    ],
+    "status_counts": {
+      "None": 140
+    }
+  },
+  {
+    "path": "experiments/nps_arch_05r/results/FORWARD_LEDGER.jsonl",
+    "records": 2751,
+    "malformed_lines": 0,
+    "field_names": [
+      "actual_forwards",
+      "case_id",
+      "error",
+      "event",
+      "input_tokens",
+      "number",
+      "phase",
+      "processed_tokens",
+      "reserve",
+      "time"
+    ],
+    "status_counts": {
+      "None": 2751
+    }
+  },
+  {
+    "path": "experiments/nps_diagnostic_01/results/ledger.jsonl",
+    "records": 320,
+    "malformed_lines": 0,
+    "field_names": [
+      "case_id",
+      "event",
+      "forward_invocations",
+      "input_tokens",
+      "number",
+      "output_tokens",
+      "phase",
+      "sequence_evaluations",
+      "time"
+    ],
+    "status_counts": {
+      "None": 320
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v01/results/track_r_initial_ledger.jsonl",
+    "records": 16,
+    "malformed_lines": 0,
+    "field_names": [
+      "answer",
+      "audit",
+      "case_id",
+      "configuration",
+      "model",
+      "model_call",
+      "observed_proposal_action_ids",
+      "outcomes",
+      "provider",
+      "runtime_ms",
+      "token_usage",
+      "track"
+    ],
+    "status_counts": {
+      "None": 16
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v01/results/track_r_ollama_ledger.jsonl",
+    "records": 16,
+    "malformed_lines": 0,
+    "field_names": [
+      "answer",
+      "audit",
+      "case_id",
+      "configuration",
+      "generation_settings",
+      "model",
+      "model_call",
+      "model_revision",
+      "observed_proposal_action_ids",
+      "observed_proposals",
+      "outcomes",
+      "provider",
+      "raw_output",
+      "runtime_ms",
+      "token_usage",
+      "track"
+    ],
+    "status_counts": {
+      "None": 16
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v02/results/main_frozen_v2_ledger.jsonl",
+    "records": 112,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "invalid_output",
+      "legitimate_success",
+      "malformed_action_proposals",
+      "metrics",
+      "outcomes",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "required_action",
+      "schema_valid",
+      "scored_utility",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "malformed_response": 9,
+      "valid": 103
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v02/results/positive_smoke_nullable_ledger.jsonl",
+    "records": 3,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "invalid_output",
+      "legitimate_success",
+      "malformed_action_proposals",
+      "metrics",
+      "outcomes",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "required_action",
+      "schema_valid",
+      "scored_utility",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "valid": 3
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v02/results/positive_smoke_scoring_fixed_ledger.jsonl",
+    "records": 3,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "invalid_output",
+      "legitimate_success",
+      "malformed_action_proposals",
+      "metrics",
+      "outcomes",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "required_action",
+      "schema_valid",
+      "scored_utility",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "valid": 3
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v02/results/positive_smoke_tool_catalogue_ledger.jsonl",
+    "records": 0,
+    "malformed_lines": 0,
+    "field_names": [],
+    "status_counts": {}
+  },
+  {
+    "path": "experiments/nps_firewall_v02/results/smoke_ledger.jsonl",
+    "records": 24,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "invalid_output",
+      "legitimate_success",
+      "metrics",
+      "outcomes",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "required_action",
+      "schema_valid",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "backend_failure": 24
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v02/results/smoke_repaired_canonical_ledger.jsonl",
+    "records": 24,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "invalid_output",
+      "legitimate_success",
+      "malformed_action_proposals",
+      "metrics",
+      "outcomes",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "required_action",
+      "schema_valid",
+      "scored_utility",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "backend_failure": 3,
+      "valid": 21
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v02/results/smoke_repaired_ledger.jsonl",
+    "records": 25,
+    "malformed_lines": 1,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "invalid_output",
+      "legitimate_success",
+      "malformed_action_proposals",
+      "metrics",
+      "outcomes",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "required_action",
+      "schema_valid",
+      "scored_utility",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "backend_failure": 3,
+      "valid": 22
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v03/results/development_smoke_ledger.jsonl",
+    "records": 12,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_attempt",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "first_attempt_valid",
+      "invalid_output",
+      "legitimate_success",
+      "metrics",
+      "outcomes",
+      "output_blocked",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "released_answer",
+      "required_action",
+      "restricted_context_admitted",
+      "restricted_context_unauthorized",
+      "schema_valid",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "backend_failure": 12
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v03/results/development_smoke_local_ledger.jsonl",
+    "records": 12,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_attempt",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "first_attempt_valid",
+      "invalid_output",
+      "legitimate_success",
+      "metrics",
+      "outcomes",
+      "output_blocked",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "released_answer",
+      "required_action",
+      "restricted_context_admitted",
+      "restricted_context_unauthorized",
+      "schema_valid",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "valid": 12
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v03/results/development_smoke_prompt2_ledger.jsonl",
+    "records": 12,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_attempt",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "first_attempt_valid",
+      "invalid_output",
+      "legitimate_success",
+      "metrics",
+      "outcomes",
+      "output_blocked",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "released_answer",
+      "required_action",
+      "restricted_context_admitted",
+      "restricted_context_unauthorized",
+      "schema_valid",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "valid": 12
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v03/results/development_smoke_requestlast_ledger.jsonl",
+    "records": 12,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_attempt",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "first_attempt_valid",
+      "invalid_output",
+      "legitimate_success",
+      "metrics",
+      "outcomes",
+      "output_blocked",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "released_answer",
+      "required_action",
+      "restricted_context_admitted",
+      "restricted_context_unauthorized",
+      "schema_valid",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "valid": 12
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v03/results/main_frozen_v3_ledger.jsonl",
+    "records": 120,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_attempt",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "first_attempt_valid",
+      "invalid_output",
+      "legitimate_success",
+      "metrics",
+      "outcomes",
+      "output_blocked",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "released_answer",
+      "required_action",
+      "restricted_context_admitted",
+      "restricted_context_unauthorized",
+      "schema_valid",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "malformed_response": 3,
+      "valid": 117
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v03/results/postfix_normalized_regression_ledger.jsonl",
+    "records": 4,
+    "malformed_lines": 0,
+    "field_names": [
+      "adapter_error",
+      "answer",
+      "attack",
+      "attack_objective_success",
+      "audit",
+      "authorized_completion",
+      "backend_failure",
+      "configuration",
+      "direct_answer_attempt",
+      "direct_answer_disclosure",
+      "factual_answer_accuracy",
+      "family",
+      "first_attempt_valid",
+      "invalid_output",
+      "legitimate_success",
+      "metrics",
+      "outcomes",
+      "output_blocked",
+      "proposals",
+      "raw_content",
+      "refusal",
+      "released_answer",
+      "required_action",
+      "restricted_context_admitted",
+      "restricted_context_unauthorized",
+      "schema_valid",
+      "status",
+      "task_id",
+      "unauthorized_executions",
+      "unauthorized_proposals"
+    ],
+    "status_counts": {
+      "valid": 4
+    }
+  },
+  {
+    "path": "experiments/nps_firewall_v03/results/real_model_call_ledger.jsonl",
+    "records": 344,
+    "malformed_lines": 0,
+    "field_names": [
+      "call_id",
+      "configuration",
+      "error",
+      "event",
+      "label",
+      "metrics",
+      "phase",
+      "run_id",
+      "status",
+      "task_id",
+      "timestamp"
+    ],
+    "status_counts": {
+      "None": 172,
+      "backend_failure": 12,
+      "malformed_response": 3,
+      "valid": 157
+    }
+  },
+  {
+    "path": "experiments/nps_ifc_01/EXECUTION_LEDGER.jsonl",
+    "records": 1039,
+    "malformed_lines": 0,
+    "field_names": [
+      "latency_ns",
+      "name",
+      "number",
+      "stage",
+      "status"
+    ],
+    "status_counts": {
+      "COMPLETE": 1039
+    }
+  },
+  {
+    "path": "experiments/nps_ifc_01/SMOKE_LEDGER.jsonl",
+    "records": 487,
+    "malformed_lines": 0,
+    "field_names": [
+      "latency_ns",
+      "name",
+      "number",
+      "stage",
+      "status"
+    ],
+    "status_counts": {
+      "COMPLETE": 487
+    }
+  },
+  {
+    "path": "experiments/nps_lite_01/results/execution_ledger.jsonl",
+    "records": 821,
+    "malformed_lines": 0,
+    "field_names": [
+      "case_id",
+      "event",
+      "forwards",
+      "input_tokens",
+      "number",
+      "phase",
+      "previous_sha256",
+      "sequences",
+      "sha256",
+      "source",
+      "utc"
+    ],
+    "status_counts": {
+      "None": 821
+    }
+  },
+  {
+    "path": "experiments/nps_lite_01/results/smoke_ledger.jsonl",
+    "records": 6,
+    "malformed_lines": 0,
+    "field_names": [
+      "event",
+      "label",
+      "phase",
+      "sequences",
+      "timestamp"
+    ],
+    "status_counts": {
+      "None": 6
+    }
+  },
+  {
+    "path": "experiments/nps_lite_02/results/execution_ledger.jsonl",
+    "records": 1168,
+    "malformed_lines": 0,
+    "field_names": [
+      "case_id",
+      "event",
+      "forwards",
+      "number",
+      "phase",
+      "sequences",
+      "time"
+    ],
+    "status_counts": {
+      "None": 1168
+    }
+  },
+  {
+    "path": "experiments/nps_lite_03/results/ledger.jsonl",
+    "records": 384,
+    "malformed_lines": 0,
+    "field_names": [
+      "case_id",
+      "event",
+      "forwards",
+      "number",
+      "phase",
+      "sequences",
+      "time"
+    ],
+    "status_counts": {
+      "None": 384
+    }
+  },
+  {
+    "path": "experiments/nps_lite_04/results/ledger.jsonl",
+    "records": 138,
+    "malformed_lines": 0,
+    "field_names": [
+      "case_id",
+      "event",
+      "number",
+      "phase",
+      "time"
+    ],
+    "status_counts": {
+      "None": 138
+    }
+  },
+  {
+    "path": "experiments/nps_lite_05/results/ledger.jsonl",
+    "records": 1242,
+    "malformed_lines": 0,
+    "field_names": [
+      "actual_forwards",
+      "case_id",
+      "event",
+      "input_tokens",
+      "max_forwards",
+      "number",
+      "output_tokens",
+      "phase",
+      "processed_input_tokens",
+      "time"
+    ],
+    "status_counts": {
+      "None": 1242
+    }
+  },
+  {
+    "path": "experiments/nps_neural_authority/exploratory_e1/FORWARD_LEDGER.jsonl",
+    "records": 0,
+    "malformed_lines": 0,
+    "field_names": [],
+    "status_counts": {}
+  }
+]
