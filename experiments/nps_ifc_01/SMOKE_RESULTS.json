@@ -1,0 +1,25 @@
+{
+  "I2_W9": {
+    "selector_changes_value": true,
+    "selector_label_preserved": true,
+    "ungranted_selector_blocked": true,
+    "unsupported_index_rejected": true,
+    "unsupported_mask_rejected": true,
+    "untrusted_shape_rejected": true
+  },
+  "I3_W9": {
+    "selector_changes_value": true,
+    "selector_label_preserved": true,
+    "ungranted_selector_blocked": true,
+    "unsupported_index_rejected": true,
+    "unsupported_mask_rejected": true,
+    "untrusted_shape_rejected": true
+  },
+  "equivalence": true,
+  "reference": {
+    "manual_positive_graph_accepted": true,
+    "manual_transitive_graph_rejected": true
+  },
+  "status": "COMPLETE",
+  "workload_executions": 487
+}

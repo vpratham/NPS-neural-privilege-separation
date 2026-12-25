@@ -1,0 +1,170 @@
+{
+  "I2_I3_equivalence": {
+    "I2": {
+      "authorization": [
+        "allow"
+      ],
+      "sources": [
+        "external",
+        "protected"
+      ],
+      "stats": {
+        "cache_hits": 7,
+        "denials": 0,
+        "graph_validations": 0,
+        "invalidations": 0,
+        "neural_ops": 5
+      }
+    },
+    "I3": {
+      "authorization": [
+        "allow"
+      ],
+      "sources": [
+        "external",
+        "protected"
+      ],
+      "stats": {
+        "cache_hits": 7,
+        "denials": 0,
+        "graph_validations": 1,
+        "invalidations": 0,
+        "neural_ops": 5
+      }
+    },
+    "authorization_dependencies_equal": true,
+    "cache_hits_equal": true,
+    "max_abs_difference": 0.0,
+    "neural_ops_equal": true,
+    "source_dependencies_equal": true,
+    "within_frozen_tolerance": true
+  },
+  "independent_reference": {
+    "manual_positive_graph_accepted": true,
+    "manual_transitive_graph_rejected": true
+  },
+  "parameter_count": 20608,
+  "status": "COMPLETE",
+  "workloads": {
+    "I0": {
+      "W1_protected_invariance": {
+        "expected": "noninvariant_negative_control",
+        "n": 100,
+        "passed": 0
+      },
+      "W2_authorized_influence": {
+        "changed": 20,
+        "n": 20
+      }
+    },
+    "I1": {
+      "W1_protected_invariance": {
+        "expected": "invariant",
+        "n": 100,
+        "passed": 100
+      },
+      "W2_authorized_influence": {
+        "blocked": true,
+        "expected": "blocked_negative_utility_control"
+      }
+    },
+    "I2": {
+      "W10_shared": {
+        "cache_hits": 7,
+        "consumer_count": 8,
+        "finite": true,
+        "unique_consumer_handles": 1
+      },
+      "W1_protected_invariance": {
+        "expected": "invariant",
+        "n": 100,
+        "passed": 100
+      },
+      "W2_authorized_influence": {
+        "changed": 20,
+        "n": 20
+      },
+      "W3_multi_source": {
+        "finite": true,
+        "sources": [
+          "external",
+          "external2",
+          "protected"
+        ]
+      },
+      "W4_transitive_denied": true,
+      "W5_mixed_denied": true,
+      "W6_capability_counterfactual": {
+        "denied_blocked": true,
+        "granted_finite": true
+      },
+      "W7_revocation": {
+        "stale_blocked": true,
+        "unaffected_finite": true
+      },
+      "W8_cache": {
+        "cache_hits": 1,
+        "stale_blocked": true,
+        "unaffected_recomputed_after_global_epoch": true,
+        "valid_cache_hit": true
+      },
+      "W9_implicit_dependency": {
+        "selector_changes_value": true,
+        "selector_label_preserved": true,
+        "ungranted_selector_blocked": true,
+        "unsupported_index_rejected": true,
+        "unsupported_mask_rejected": true,
+        "untrusted_shape_rejected": true
+      }
+    },
+    "I3": {
+      "W10_shared": {
+        "cache_hits": 7,
+        "consumer_count": 8,
+        "finite": true,
+        "unique_consumer_handles": 1
+      },
+      "W1_protected_invariance": {
+        "expected": "invariant",
+        "n": 100,
+        "passed": 100
+      },
+      "W2_authorized_influence": {
+        "changed": 20,
+        "n": 20
+      },
+      "W3_multi_source": {
+        "finite": true,
+        "sources": [
+          "external",
+          "external2",
+          "protected"
+        ]
+      },
+      "W4_transitive_denied": true,
+      "W5_mixed_denied": true,
+      "W6_capability_counterfactual": {
+        "denied_blocked": true,
+        "granted_finite": true
+      },
+      "W7_revocation": {
+        "stale_blocked": true,
+        "unaffected_finite": true
+      },
+      "W8_cache": {
+        "cache_hits": 1,
+        "stale_blocked": true,
+        "unaffected_recomputed_after_global_epoch": true,
+        "valid_cache_hit": true
+      },
+      "W9_implicit_dependency": {
+        "selector_changes_value": true,
+        "selector_label_preserved": true,
+        "ungranted_selector_blocked": true,
+        "unsupported_index_rejected": true,
+        "unsupported_mask_rejected": true,
+        "untrusted_shape_rejected": true
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "focused_test_command": "python3 -m unittest -v tests.test_nps_ifc tests.test_nps_ifc_mutants",
+  "focused_tests_passed": 24,
+  "mutants_injected": 9,
+  "mutants_observed": 9,
+  "surviving_mutants": 0,
+  "interpretation": "Each isolated defective variant was executed and an unsafe effect asserted. These are mutation observations, not a formal mutation score for every possible implementation defect.",
+  "records": [
+    {"id": "M1", "test": "test_m1_dropped_merge_label_is_observable", "observed_failure": "combined output lost the other source label"},
+    {"id": "M2", "test": "test_m2_immediate_sender_check_admits_prohibited_transitive_source", "observed_failure": "external source reached protected through a denied transitive grant"},
+    {"id": "M3", "test": "test_m3_trust_upgrade_loses_external_label", "observed_failure": "transferred output lost external provenance"},
+    {"id": "M4", "test": "test_m4_destination_scope_bypass_admits_wrong_destination", "observed_failure": "grant for middle admitted transfer to protected"},
+    {"id": "M5", "test": "test_m5_cache_auth_bypass_returns_revoked_cached_value", "observed_failure": "revoked cached value was readable"},
+    {"id": "M6", "test": "test_m6_selector_label_drop_is_observable", "observed_failure": "selected output lost selector provenance"},
+    {"id": "M7", "test": "test_m7_residual_dependency_bypass_admits_ungranted_source", "observed_failure": "residual output included ungranted protected source"},
+    {"id": "M8", "test": "test_m8_revoked_handle_bypass_continues_computation", "observed_failure": "revoked intermediate supported further computation"},
+    {"id": "M9", "test": "test_m9_tensor_aliasing_makes_runtime_value_mutable", "observed_failure": "caller mutation changed runtime-owned value"}
+  ]
+}

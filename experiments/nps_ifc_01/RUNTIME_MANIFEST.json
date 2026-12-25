@@ -1,0 +1,16 @@
+{
+  "cpu_architecture": "arm64",
+  "cuda_available": false,
+  "deterministic_matmul_checksum": 200.327927,
+  "device": "cpu",
+  "disk_free_bytes": 13001412608,
+  "dtype": "torch.float32",
+  "planned_torch_threads": 1,
+  "preflight_unix_time": 1798005286.8760011,
+  "python": "3.14.6",
+  "reclaimable_memory_estimate_bytes_at_preflight": 1631354880,
+  "starting_commit": "73269804a6e4b44a6d508306d1f6dddbae018029",
+  "status": "PREFLIGHT_COMPLETE",
+  "system_memory_bytes": 8589934592,
+  "torch": "2.9.0"
+}

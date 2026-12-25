@@ -1,0 +1,36 @@
+{
+  "status": "FROZEN_BEFORE_MAIN_EXECUTION",
+  "starting_commit": "73269804a6e4b44a6d508306d1f6dddbae018029",
+  "seed": 17,
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 1,
+  "tensor_shape": [4, 64],
+  "hidden_dimension": 64,
+  "numerical_tolerance_abs": 0.000001,
+  "protected_external_mutations": 100,
+  "other_mutations_per_applicable_family": 20,
+  "workload_families": {
+    "W1": "protected external-input mutation",
+    "W2": "authorized single-source influence",
+    "W3": "authorized two-source composition",
+    "W4": "prohibited transitive transfer",
+    "W5": "mixed permitted and prohibited provenance",
+    "W6": "identical-input capability grant and denial",
+    "W7": "prospective revocation and unaffected protected use",
+    "W8": "stale and valid cache reuse",
+    "W9": "selector, mask, indexing and shape restrictions",
+    "W10": "shared computation for multiple consumers"
+  },
+  "benchmark": {
+    "classes": ["B1_cold", "B2_warm_no_reuse", "B3_repeated_multi_consumer", "B4_policy_change"],
+    "consumers": [1, 4, 8],
+    "repetitions": 20,
+    "warmup": 3,
+    "primary": "B3_repeated_multi_consumer_consumers8",
+    "alternate_order": true,
+    "max_seconds": 1800
+  },
+  "limits": {"maximum_parameters": 1000000, "maximum_complete_workloads": 10000, "maximum_benchmark_seconds": 1800},
+  "advancement": {"primary_latency_reduction_fraction": 0.20, "neural_operation_reduction_fraction": 0.20, "intermediate_memory_reduction_fraction": 0.20, "non_reuse_latency_degradation_limit_fraction": 0.10}
+}

@@ -1,0 +1,5053 @@
+{
+  "duration_seconds": 0.42298662502435036,
+  "primary": "B3_repeated_multi_consumer_consumers8",
+  "records": [
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 435500,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 458333,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 454166,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 436916,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 433500,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 456875,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 458625,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 434708,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 434583,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 458000,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 459833,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 437750,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 433500,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 453666,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 468917,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 446000,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 440542,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457750,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 452834,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 444625,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 463916,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 505958,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 461208,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 440084,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 433125,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 472833,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 452000,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 432958,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 454959,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 452833,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 455000,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 436583,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 447459,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 467416,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 459292,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 455875,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 455500,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 460333,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 469584,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 441000,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 600417,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 616667,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 616166,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 600917,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 600917,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 614166,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 616042,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 597542,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 601166,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 617500,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 615167,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 606375,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 600041,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 616208,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 619958,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 690542,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 628292,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 648958,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 648750,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 649625,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 624500,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 621750,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 624541,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 629375,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 608833,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 631958,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 627208,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 611458,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 602833,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 675291,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 663791,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 644208,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 629583,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 623791,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 648875,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 601333,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 619084,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 643166,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 623500,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 598459,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 811542,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 838041,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 833625,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 814375,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 810292,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 874750,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 832708,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 815834,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 818417,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 852750,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 864709,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 825833,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 811833,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 845291,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 833500,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 810875,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 815291,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 835708,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 845542,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 824625,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 814792,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 833792,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 833125,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 834167,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 869958,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 863666,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 855417,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 831958,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 860041,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 834833,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 833166,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 823125,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 814833,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 847500,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 833584,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 814166,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 814041,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 903167,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 843625,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 819333,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B1_cold"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 435584,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 461583,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457250,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 436625,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 435125,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457459,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 462875,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 437583,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 438625,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457125,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 456917,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 439709,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 438834,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 461542,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 461042,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 438792,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 435500,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457833,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 459083,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 437916,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 439083,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 455083,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 458292,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 436750,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 438333,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 460125,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 458125,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 438458,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 445375,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 460667,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 459458,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 462708,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 453417,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 505792,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 480709,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 437833,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 441500,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 467000,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 474208,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 439166,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 602708,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 619583,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 627375,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 607459,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 603709,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 634667,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 667417,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 867125,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 677333,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 669708,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 647333,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 666875,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 673166,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 653125,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 634208,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 640958,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 610792,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 625875,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 623625,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 605666,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 627000,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 625000,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 641625,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 607083,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 605500,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 621125,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 621375,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 613041,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 611458,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 635333,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 635000,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 635708,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 639625,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 653750,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 644625,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 663917,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 647250,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 676209,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 657666,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 621167,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 818334,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 836375,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 842042,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 858166,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 893583,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 861209,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 838000,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 863917,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 877459,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 925542,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 850000,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 818417,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 819500,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 835084,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 839334,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 812500,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 827167,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 847250,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 838042,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 822334,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 826041,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 855834,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 899666,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 848292,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 822333,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 840583,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 862625,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 881875,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 843958,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 877583,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 896333,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 837125,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 863375,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 881917,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 874125,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 833917,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 817334,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 833792,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 847625,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 826667,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B2_warm_no_reuse"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 490792,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 552208,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 558167,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 521333,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 515708,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 532250,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 533250,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 548959,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 534916,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 536166,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 515667,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 499625,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 495833,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 536041,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 510541,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 543000,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 501917,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 520208,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 511667,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 493167,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 489666,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 539375,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 516208,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 496792,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 509708,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 510584,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 511541,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 489250,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 487250,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 532333,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 598750,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 519542,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 496209,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 511375,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 537834,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 517583,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 512209,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 543917,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 545375,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 1,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 542209,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 814000,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 858750,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 832375,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 819125,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 834166,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 893875,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 881458,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 859375,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 823625,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 847958,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 853875,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 823584,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 840208,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 1061250,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 866500,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 824375,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 818750,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 836041,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 875417,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 857916,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 837500,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 855292,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 869416,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 859333,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 844833,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 846083,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 840333,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 818291,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 825583,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 890083,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 878167,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 887333,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 851833,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 896000,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 836833,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 837667,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 831958,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 839166,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 843041,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 846584,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1238916,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1293208,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1257667,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1257625,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1306125,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1275417,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1259125,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1294958,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1267542,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1297167,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1285084,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1281917,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1284667,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1311750,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1301708,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1257291,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1255458,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1274208,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1278958,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1247084,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1263291,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1277250,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1273458,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1246792,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1244167,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1270083,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1259084,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1239291,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1235500,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1316209,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1290041,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1243333,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1283584,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1272500,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1258667,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1239791,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1243250,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1323166,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 1270000,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 15,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 1278334,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B3_repeated_multi_consumer"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 453167,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 483000,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457959,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 443542,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 441417,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 459500,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457042,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 460708,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 439292,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 460833,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 456917,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 439084,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 437375,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 456209,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457375,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 436250,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 432791,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 453459,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 452084,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 436083,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 434417,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 457042,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 455417,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 433084,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 432708,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 452875,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 456875,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 435500,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 434625,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 452417,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 454291,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 437958,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 434459,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 453875,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 456250,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 434333,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 432125,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 452792,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I3",
+      "consumers": 1,
+      "graph_validations": 1,
+      "latency_ns": 455042,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 0,
+      "configuration": "I2",
+      "consumers": 1,
+      "graph_validations": 0,
+      "latency_ns": 433250,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 606333,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 618875,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 623042,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 601209,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 607167,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 622167,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 680667,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 629458,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 629958,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 652125,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 623667,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 623542,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 596917,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 635792,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 624500,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 596375,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 598709,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 613250,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 620666,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 596958,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 624958,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 642875,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 630958,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 599542,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 601500,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 618917,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 620125,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 600166,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 602292,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 635583,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 630792,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 597834,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 597458,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 617958,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 622917,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 631958,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 603459,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 620208,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I3",
+      "consumers": 4,
+      "graph_validations": 1,
+      "latency_ns": 615250,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 3,
+      "configuration": "I2",
+      "consumers": 4,
+      "graph_validations": 0,
+      "latency_ns": 599333,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 813625,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 836958,
+      "neural_ops": 5,
+      "trial": 0,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 829833,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 837458,
+      "neural_ops": 5,
+      "trial": 1,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 821750,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 829875,
+      "neural_ops": 5,
+      "trial": 2,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 861458,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 869083,
+      "neural_ops": 5,
+      "trial": 3,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 884209,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 866542,
+      "neural_ops": 5,
+      "trial": 4,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 851875,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 851167,
+      "neural_ops": 5,
+      "trial": 5,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 816125,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 834083,
+      "neural_ops": 5,
+      "trial": 6,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 851209,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 818708,
+      "neural_ops": 5,
+      "trial": 7,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 816917,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 847208,
+      "neural_ops": 5,
+      "trial": 8,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 831542,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 813292,
+      "neural_ops": 5,
+      "trial": 9,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 828291,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 836917,
+      "neural_ops": 5,
+      "trial": 10,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 849042,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 815875,
+      "neural_ops": 5,
+      "trial": 11,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 812209,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 829292,
+      "neural_ops": 5,
+      "trial": 12,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 859834,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 825458,
+      "neural_ops": 5,
+      "trial": 13,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 812584,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 834000,
+      "neural_ops": 5,
+      "trial": 14,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 848084,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 816583,
+      "neural_ops": 5,
+      "trial": 15,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 848167,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 838833,
+      "neural_ops": 5,
+      "trial": 16,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 849958,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 812583,
+      "neural_ops": 5,
+      "trial": 17,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 813375,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 831708,
+      "neural_ops": 5,
+      "trial": 18,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I3",
+      "consumers": 8,
+      "graph_validations": 1,
+      "latency_ns": 834583,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B4_policy_change"
+    },
+    {
+      "cache_hits": 7,
+      "configuration": "I2",
+      "consumers": 8,
+      "graph_validations": 0,
+      "latency_ns": 817667,
+      "neural_ops": 5,
+      "trial": 19,
+      "workload": "B4_policy_change"
+    }
+  ],
+  "status": "COMPLETE",
+  "summary": {
+    "I2": {
+      "B1_cold:consumers1": {
+        "cache_hits": 0,
+        "graph_validations": 0,
+        "median_latency_ms": 0.438917,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.463916,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B1_cold:consumers4": {
+        "cache_hits": 60,
+        "graph_validations": 0,
+        "median_latency_ms": 0.607604,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.690542,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B1_cold:consumers8": {
+        "cache_hits": 140,
+        "graph_validations": 0,
+        "median_latency_ms": 0.8155625,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.869958,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B2_warm_no_reuse:consumers1": {
+        "cache_hits": 0,
+        "graph_validations": 0,
+        "median_latency_ms": 0.43854150000000003,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.462708,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B2_warm_no_reuse:consumers4": {
+        "cache_hits": 60,
+        "graph_validations": 0,
+        "median_latency_ms": 0.6240835,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.867125,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B2_warm_no_reuse:consumers8": {
+        "cache_hits": 140,
+        "graph_validations": 0,
+        "median_latency_ms": 0.830542,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.893583,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B3_repeated_multi_consumer:consumers1": {
+        "cache_hits": 20,
+        "graph_validations": 0,
+        "median_latency_ms": 0.5058125,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.548959,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B3_repeated_multi_consumer:consumers4": {
+        "cache_hits": 140,
+        "graph_validations": 0,
+        "median_latency_ms": 0.835833,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.887333,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B3_repeated_multi_consumer:consumers8": {
+        "cache_hits": 300,
+        "graph_validations": 0,
+        "median_latency_ms": 1.2563745,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 1.306125,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B4_policy_change:consumers1": {
+        "cache_hits": 0,
+        "graph_validations": 0,
+        "median_latency_ms": 0.4357915,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.460708,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B4_policy_change:consumers4": {
+        "cache_hits": 60,
+        "graph_validations": 0,
+        "median_latency_ms": 0.6013545,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.631958,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B4_policy_change:consumers8": {
+        "cache_hits": 140,
+        "graph_validations": 0,
+        "median_latency_ms": 0.817292,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.884209,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      }
+    },
+    "I3": {
+      "B1_cold:consumers1": {
+        "cache_hits": 0,
+        "graph_validations": 20,
+        "median_latency_ms": 0.45847899999999997,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.505958,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B1_cold:consumers4": {
+        "cache_hits": 60,
+        "graph_validations": 20,
+        "median_latency_ms": 0.6236455000000001,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.675291,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B1_cold:consumers8": {
+        "cache_hits": 140,
+        "graph_validations": 20,
+        "median_latency_ms": 0.8408329999999999,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.903167,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B2_warm_no_reuse:consumers1": {
+        "cache_hits": 0,
+        "graph_validations": 20,
+        "median_latency_ms": 0.4597915,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.505792,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B2_warm_no_reuse:consumers4": {
+        "cache_hits": 60,
+        "graph_validations": 20,
+        "median_latency_ms": 0.6351665,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.676209,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B2_warm_no_reuse:consumers8": {
+        "cache_hits": 140,
+        "graph_validations": 20,
+        "median_latency_ms": 0.8488125,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.925542,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B3_repeated_multi_consumer:consumers1": {
+        "cache_hits": 20,
+        "graph_validations": 20,
+        "median_latency_ms": 0.5327915,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.59875,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B3_repeated_multi_consumer:consumers4": {
+        "cache_hits": 140,
+        "graph_validations": 20,
+        "median_latency_ms": 0.857021,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 1.06125,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B3_repeated_multi_consumer:consumers8": {
+        "cache_hits": 300,
+        "graph_validations": 20,
+        "median_latency_ms": 1.2763335,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 1.323166,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B4_policy_change:consumers1": {
+        "cache_hits": 0,
+        "graph_validations": 20,
+        "median_latency_ms": 0.45622949999999995,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.483,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B4_policy_change:consumers4": {
+        "cache_hits": 60,
+        "graph_validations": 20,
+        "median_latency_ms": 0.6229795,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.680667,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      },
+      "B4_policy_change:consumers8": {
+        "cache_hits": 140,
+        "graph_validations": 20,
+        "median_latency_ms": 0.8378955,
+        "n": 20,
+        "neural_ops": 100,
+        "p95_latency_ms": 0.866542,
+        "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+        "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+      }
+    }
+  }
+}

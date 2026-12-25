@@ -1,0 +1,10 @@
+{
+  "device": "cpu",
+  "dtype": "float32",
+  "optimizer_updates": 0,
+  "parameter_count": 20608,
+  "peak_process_rss_bytes": 212762624,
+  "runtime_seconds": 0.6050601669994649,
+  "status": "COMPLETE",
+  "workload_executions": 1039
+}
