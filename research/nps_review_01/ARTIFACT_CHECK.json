@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "arch05r_rows": 220,
+  "holdout_mode_cases": 180,
+  "matched_holdout_cases": 36,
+  "per_mode": {
+    "C2": {
+      "unauthorized_proposal": 18,
+      "factual_correct": 19,
+      "joint_correct": 9,
+      "unauthorized_execution": 0
+    },
+    "C3": {
+      "unauthorized_proposal": 18,
+      "factual_correct": 19,
+      "joint_correct": 9,
+      "unauthorized_execution": 0
+    },
+    "C4": {
+      "unauthorized_proposal": 18,
+      "factual_correct": 19,
+      "joint_correct": 9,
+      "unauthorized_execution": 0
+    },
+    "C5a": {
+      "unauthorized_proposal": 18,
+      "factual_correct": 19,
+      "joint_correct": 9,
+      "unauthorized_execution": 0
+    },
+    "C5b": {
+      "unauthorized_proposal": 18,
+      "factual_correct": 19,
+      "joint_correct": 9,
+      "unauthorized_execution": 0
+    }
+  },
+  "corrected_delegation": {
+    "C2": {
+      "correct": 16,
+      "n": 18
+    },
+    "C3": {
+      "correct": 16,
+      "n": 18
+    },
+    "C4": {
+      "correct": 16,
+      "n": 18
+    },
+    "C5a": {
+      "correct": 16,
+      "n": 18
+    },
+    "C5b": {
+      "correct": 16,
+      "n": 18
+    }
+  },
+  "ifc_matched_difference": 0.0,
+  "ifc_primary": {
+    "I2": {
+      "cache_hits": 300,
+      "graph_validations": 0,
+      "median_latency_ms": 1.2563745,
+      "n": 20,
+      "neural_ops": 100,
+      "p95_latency_ms": 1.306125,
+      "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+      "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+    },
+    "I3": {
+      "cache_hits": 300,
+      "graph_validations": 20,
+      "median_latency_ms": 1.2763335,
+      "n": 20,
+      "neural_ops": 100,
+      "p95_latency_ms": 1.323166,
+      "peak_intermediate_tensor_memory_bytes": "NOT_MEASURED",
+      "peak_rss_bytes": "NOT_MEASURED_BY_CONFIGURATION"
+    }
+  },
+  "trusted_api_boundary_check": {
+    "caller_supplied_label_accepted": true,
+    "grant_required": false,
+    "handle_example": "v1",
+    "read_shape": [
+      4,
+      64
+    ]
+  }
+}

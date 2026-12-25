@@ -1,0 +1,24 @@
+# Adversarial methodology review
+
+Categories: **A** invalidates a particular result/claim; **B** limits interpretation; **C** limits generalization; **D** adequately addressed for the narrow claim; **E** unresolved from artifacts.
+
+| Issue | Category | Evidence and effect |
+|---|---|---|
+| Original firewall v0.1 “175 unauthorized effects” sentence | A | `BENCHMARK_RESULTS.md` counts 175 fixtures and 105 unauthorized proposals. The original manuscript numerator was false; corrected without changing the boundary result. |
+| IFC trusted-caller assumption | A for untrusted-API capability claim; B for trusted-graph result | `nps_ifc/core.py` lets `put` accept caller labels and `read` lacks recipient policy. `ARTIFACT_CHECK.json` shows a caller can label a tensor protected with no grant. The supported threat model must restrict API access. |
+| Model task competence and headroom | B/C | Lite-01 authorized baseline 27/48; Lite-02 conflict factual 4/8; Arch-05R only 1/8 clean joint controls, 0/18 capability pairs. Null results do not test a capable model across arbitrary attacks. |
+| Answer labels, option and source position | B then D for Lite-05's narrow balance check | Diagnostic-01 identified source-position/answer-identity confound; Lite-05 factorial counterbalance fixed individual factors, but interactions and one-token format remain. |
+| Dataset independence | B | Later stages responded to earlier failures. “Separately versioned” does not mean statistical independence; Lite-05 and Arch-05R are exploratory, not independent replication. |
+| Sample size and uncertainty | B/C | Lite-05 holdout eight families; Arch-05R 36 cases in paired families. No pooled population or universal null inference is justified. |
+| Randomized-control validity | B | Lite-02 random changed 4/24 choices. Lite-05 three random directions and same/wrong-span controls had zero transitions. Arch-05R randomized-head and shuffled-provenance modes were matched on inputs but may differ in realized attention mass; they do not match all causal pathways. |
+| Intervention specificity | B | Lite-01 marker decoding is not a distinct authority mechanism; Lite-02 answer/marker transfer remains possible; Arch-05R gates whole source and cannot isolate mixed instructions. |
+| Numerical precision and generation settings | B; diagnosed | Diagnostic-01 matched BF16/FP16 inputs showed materially different clean factual behavior and a repetition-penalty mismatch. Lite-05 used CPU FP16 and checked raw/generate agreement; earlier results remain presentation specific. |
+| Arch-05R matched comparison | D for matched case scores; B for causal generalization | `PER_CASE_OUTCOMES.jsonl` contains 220 rows: 40 development and **180 holdout mode-cases**, 36 cases × five modes, no duplicates. Prompt hashes match across modes. Each mode has 18/36 unauthorized proposals, 19/36 factual, 9/36 joint, 0/36 unauthorized synthetic executions. Actual attention/logit changes are separately recorded. |
+| Arch-05R delegation correction | B | Original aggregate 15/16 changed to corrected 16/18 for every mode; this does not create a dynamic advantage. The revised manuscript identifies the correction. |
+| Arch-05R forward accounting | B | Findings report 1,371 completed runner forwards, 1,377 reservations and 31 extra smoke/check forwards; the final per-case `steps` sum is 1,320. Do not infer full run counts from final-case rows alone. |
+| IFC benchmark fairness | D for measured matched graph; B/C beyond it | I2/I3 share weights, ops, cache opportunities, labels and grant rules. I3 adds graph precheck. Primary B3 was prespecified. W3–W10 one case per mode and missing per-mode memory narrow assurance. |
+| IFC mutation and verifier scope | B | Nine tests execute bypasses/private-state corruption and assert unsafe effects, rather than showing the unchanged suite kills nine mutants. Declaration verifier shares initial runtime metadata and grant registry. |
+| Post-exposure corrections and multiple comparisons | B | Arch-02 corrected trainer and post-hoc ablations, Lite-05 failed holdout attempt, Arch-05R scoring correction, firewall v0.3 post-fix calls are preserved but are not untouched confirmation. No cross-stage aggregate p-value is defensible. |
+| Missing measurements | E for memory advancement | IFC per-mode peak RSS and peak intermediate memory unmeasured; no negative memory conclusion follows. |
+
+**Arch-05R conclusion:** tested source-level soft-attention interventions produced no demonstrated incremental *scored* behavioral benefit under the recorded conditions. The result does not show that all attention interventions fail. **IFC-01 conclusion:** I2 and I3 agreed on the tested computations and security checks; no exhaustive equivalence or memory comparison is available. These conclusions are narrower than an impossibility result.
